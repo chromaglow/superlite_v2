@@ -10,7 +10,7 @@ import type {
 } from "./types/config";
 
 export const identity: Identity = {
-  name: "Ezra Stjärna-Shively",
+  name: "Ezra Shively Stjärna",
   logo: "/profile.jpg",
   email: "armyofme@ezrashively.com",
 };
@@ -71,7 +71,7 @@ export const socialLinks: SocialLink[] = [
 // Home (/)
 export const homePageContent: HomePageContent = {
   seo: {
-    title: "Ezra Stjärna-Shively | Director TPM · AI/ML Automation · Seattle",
+    title: "Ezra Shively Stjärna | Director TPM · AI/ML Automation · Seattle",
     description:
       "Director-level TPM who removed 600K+ labor hours via AI/ML automation. AWS Bedrock, global operations, open to Director & VP roles in Seattle.",
     image: identity.logo,
@@ -86,7 +86,7 @@ export const homePageContent: HomePageContent = {
 // About (/about)
 export const aboutPageContent: AboutPageContent = {
   seo: {
-    title: "About | Ezra Stjärna-Shively - Director TPM · AI/ML Automation · Seattle",
+    title: "About | Ezra Shively Stjärna - Director TPM · AI/ML Automation · Seattle",
     description:
       "Director-level TPM with 600K+ labor hours removed via AI/ML automation. AWS Bedrock, global operations leadership, open to Director & VP roles in Seattle.",
     image: identity.logo,
@@ -106,11 +106,11 @@ export const aboutPageContent: AboutPageContent = {
 <p>Currently: consulting through Army of Me LLC, operating Tiny Food Foundry, and open to Director TPM, VP Technical Operations, and Senior Program Management roles in Seattle, EU relocation, or remote. Reach out at armyofme@ezrashively.com or on LinkedIn.</p>`,
     image_l: {
       url: "/profile.jpg",
-      alt: "Ezra Stjärna-Shively",
+      alt: "Ezra Shively Stjärna",
     },
     image_r: {
       url: "/profile.jpg",
-      alt: "Ezra Stjärna-Shively",
+      alt: "Ezra Shively Stjärna",
     },
   },
   work: {
@@ -186,7 +186,7 @@ export const aboutPageContent: AboutPageContent = {
 // Lab (/lab)
 export const projectsPageContent: ProjectPageContent = {
   seo: {
-    title: "The Lab | Ezra Stjärna-Shively",
+    title: "The Lab | Ezra Shively Stjärna",
     description: "Automation systems, AI/ML tools, physical prototypes, and operational programs - built end-to-end.",
     image: identity.logo,
   },
@@ -197,7 +197,7 @@ export const projectsPageContent: ProjectPageContent = {
 // Pugs (/pugs) — hidden from nav, linked via QR code
 export const pugsPageContent = {
   seo: {
-    title: "Found a Pug? | Ezra Stjärna-Shively",
+    title: "Found a Pug? | Ezra Shively Stjärna",
     description: "You found one of Ezra's pugs! Here's everything you need to get them home safely.",
     image: identity.logo,
   },
@@ -228,7 +228,7 @@ export const pugsPageContent = {
 // Thinking (/thinking)
 export const blogPageContent: BlogPageContent = {
   seo: {
-    title: "Thinking | Ezra Stjärna-Shively",
+    title: "Thinking | Ezra Shively Stjärna",
     description: "Writing on AI/ML automation, technical program management, and building systems that scale.",
     image: identity.logo,
   },
@@ -238,7 +238,7 @@ export const blogPageContent: BlogPageContent = {
 // Work With Me (/work-with-me)
 export const workWithMePageContent: WorkWithMePageContent = {
   seo: {
-    title: "Work With Me | Ezra Stjärna-Shively",
+    title: "Work With Me | Ezra Shively Stjärna",
     description: "Army of Me LLC. AI/ML automation. Consulting and brand builds from zero. Product design, brand identity, and operations transformation.",
     image: identity.logo,
   },

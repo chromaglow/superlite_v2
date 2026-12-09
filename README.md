@@ -1,4 +1,4 @@
-# Ezra Stjärna-Shively Portfolio
+# Ezra Shively Stjärna Portfolio
 
 [![Deploy to GitHub Pages](https://github.com/chromaglow/superlite/actions/workflows/deploy.yml/badge.svg)](https://github.com/chromaglow/superlite/actions/workflows/deploy.yml)
 
