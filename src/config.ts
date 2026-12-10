@@ -26,7 +26,7 @@ export const navBarLinks: NavBarLink[] = [
   },
   {
     title: "Resume",
-    url: "/assets/ezra-stjarna-shively-resume.pdf",
+    url: "/assets/ezra-shively-stjarna-resume.pdf",
     external: true,
   },
   {
