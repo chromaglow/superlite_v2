@@ -2,7 +2,7 @@
 
 ## Project
 
-Personal site for Ezra Shively-Stjärna. A consulting/portfolio page built in Astro, deployed to GitHub Pages at `/superlite_v2/`.
+Personal site for Ezra Shively-Stjärna. A consulting/portfolio page built in Astro, deployed to GitHub Pages at https://ezrashively.com (the site root, since 2026-06-10).
 
 Design philosophy: **good design is as little design as possible.** Every decision is defensible by that principle.
 
@@ -106,7 +106,7 @@ Key design decisions from the mockup:
 
 - **All page content** lives in `src/config.ts` exports — never hardcoded in `.astro` files
 - **Types** in `src/types/config.ts` — follow existing patterns (`AboutPageContent`, `ResumeItem`)
-- **Base path** is `/superlite_v2/` on all URLs and asset references
+- **Base path** is `/` (none). The site moved to ezrashively.com on 2026-06-10; never add `/superlite_v2/` to URLs or asset references
 - **Deploy**: `npm run build` then `git push` — GitHub Actions handles the rest. Vercel is NOT connected.
 - **Layout.astro** wraps all existing pages — `/work-with-me` uses its own standalone layout (no Layout.astro, no nav bar by design)
 - `WorkWithMePageContent` type uses `opening: string[]` (array of beats) and `services: ServiceItem[]`
