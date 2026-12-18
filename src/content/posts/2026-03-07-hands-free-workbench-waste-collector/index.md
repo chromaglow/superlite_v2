@@ -1,6 +1,6 @@
 ---
 title: "Hands-Free Workbench Waste Collector"
-description: "Hands-Free Workbench Waste Collector - Minimize workbench clutter with this custom trash bin that seamlessly integrates with your setup for a tidy workspace."
+description: "A 3D printed bin that hangs off the edge of my workbench and funnels print debris in. Four versions so far."
 pubDate: 2026-03-07T21:54:00.000Z
 datePosted: '2026-03-09'
 author: "Ezra"
@@ -11,27 +11,15 @@ image:
 tags: ["hands-free", "workbench", "waste-collector", "custom-trash-bin", "design-process", "iterative-design", "workspace-organization", "productivity-enhancement", "project"]
 ---
 
-# Hands-Free Workbench Waste Collector
+The contradiction of the maker world is that you make things yourself to get them exactly how you want them, and to save time, money or materials, and the waste from doing it piles up right in front of you. People assume it's a tiny and trivial amount. Support removal, infill, backing paper, the offcuts from building a jig, it all accretes into a drift of detritus on the bench.
 
 &nbsp;
 
-I'm constantly faced with the challenge of managing the inevitable mess that comes with my work. From removing supports and infill to building jigs, the core of creating is often a waste intensive affair. In search of a solution to this problem, I decided to create a custom trash bin that would seamlessly integrate with my workbench setup.
+So I needed a workbench waste bin. Space is at a perpetual premium in my prototype lab. It had to have a minimal footprint with enough capacity to corral the clutter, and those two fight each other. For easy access and quick cleanup, I designed a bin that slots over the edge of the desk. The mess never gets to build up, I sweep errant material straight in as I pull supports or clean up a part.
 
 &nbsp;
 
-The goals for this project were to minimize the footprint on my workstation while maximizing the capacity to corral the waste and debris generated during construction. The solution I devised was a trash bin that hugs the edge of my workbench, with arms extending onto the desk itself to help funnel any errant materials into the container.
-
-&nbsp;
-
-As I explored different design approaches, I found that the more angular and chamfered second version, printed without the need for support structures, actually didn't quite align with my personal preferences. When it came to the hands-on experience, I actually gravitated more towards the curved version, which had a more organic and visually appealing aesthetic.
-
-&nbsp;
-
-This project has been an iterative process, and I foresee one more version in the works. By constantly refining the design and addressing the practical challenges of my workspace, I'm confident that I'll land on a final solution that not only helps me tame the chaos of my maker activities but also seamlessly integrates into the overall flow and aesthetic of my workbench setup.
-
-&nbsp;
-
-The beauty of this project lies in its simplicity and functionality. By leveraging a few key design principles and a thorough understanding of my own needs, I was able to create a custom tool that enhances my productivity and keeps my workstation clean and organized.
+It works. Waste goes straight in the bin without my having to move from where I'm working. I've experimented with a few different shapes across four versions, and I'll post V5 when it arrives. This thing has yet to reach its final evolution.
 
 ## Reference Images
 

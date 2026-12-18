@@ -1,10 +1,6 @@
 ---
-title: A Custom Case For My EDC Collection
-description: >-
-  Discover topics like knives, DIY, Art, lasercut, collection, and the magic of
-  the internet at Imgur, a community powered entertainment destination. Lift
-  your spirits with funny jokes, trending memes, entertaining gifs, inspiring
-  stories, viral videos, and so much more from users like R3ver.
+title: "A Custom Case For My EDC Collection"
+description: "A discount-store shadow box rebuilt as a magnetic display case for my pocket knives, with a gilded back that glows under a museum light."
 pubDate: '2024-04-22'
 author: Ezra
 type: project
@@ -15,47 +11,23 @@ tags:
   - project
 ---
 
-# Showcasing the Mastery of Everyday Carry
+I have a predilection for pocket knives. I collect EDC, and it's a carefully curated collection of the knives I find particularly pleasing to the senses. Often collections like this sit in a drawer where they're not appreciated. I wanted to find space for mine in the lab, where I could admire it every day.
 
 &nbsp;
 
-As an avid enthusiast of pocket knives and other precision-crafted objects, I've always been captivated by the intricate design and mechanical elegance that goes into their creation. These compact tools are not merely functional; they are works of art, reflecting the pinnacle of human ingenuity and craftsmanship.
+So I built a display case. I started with a shadow box frame from the discount store and removed the glass. I replaced the backboard with 20 gauge cold rolled steel and designed magnetic holders for each knife, so I can arrange and rearrange where every knife sits on the backboard.
 
 &nbsp;
 
-## Curating a Cohesive Collection
+I needed one holder design small and elegant enough, and versatile enough, to hold every knife in the collection. I started with sketches, moved to cardboard models to test the form, then tested magnets to find the size strong enough to hold. I built the final holders from layers of walnut ply with the magnet hidden inside, finished them in shellac, and put cork on the back so they don't scratch the backboard.
 
 &nbsp;
 
-Building a collection of pocket knives and similar objects is a deeply personal endeavor, as each piece represents a unique blend of form and function. The allure lies in the careful selection of materials, the meticulous attention to detail, and the seamless integration of design and utility. Each item in my collection is a testament to the skill and artistry of its creators, a reflection of the human ingenuity that goes into their design and execution.
+Then I gilded the backboard in gold leaf. I wanted the case to feel special, with the haloed, numinous glow of a reliquary. Under the museum light the gold reflects back over the whole collection.
 
 &nbsp;
 
-## Designing a Flexible and Visually Striking Display
-
-&nbsp;
-
-As my collection grew, I faced the challenge of showcasing these objects in a manner that truly did them justice. The solution came in the form of a custom-designed display system that would allow me to arrange and rearrange as I saw fit.
-
-&nbsp;
-
-At the heart of this project was the creation of a versatile and visually striking presentation. I opted for a metallic backboard, upon which I devised a magnetic system of adjustable holders. This not only allows for easy rearrangement but also adds an element of playfulness and delight to the overall display.
-
-&nbsp;
-
-## Elevating the Aesthetic with Gilded Accents
-
-&nbsp;
-
-To further elevate the aesthetic, I decided to incorporate a touch of decadence. I gilded the backboard with a layer of gold leaf, imbuing the piece with a warm, glowing radiance when illuminated. This attention to detail and the use of premium materials elevates the display from a mere functional storage solution to a work of art in its own right.
-
-&nbsp;
-
-## The Result: A Harmonious Blend of Form and Function
-
-&nbsp;
-
-The result is a harmonious blend of form and function, where my collection and other meticulously crafted objects are celebrated and showcased in a manner that reflects my passion for good design. 
+It's done, and it looks sharp.
 
 ## Reference Images
 
@@ -118,7 +90,7 @@ The result is a harmonious blend of form and function, where my collection and o
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/moving_into_fusion_360.webp" alt="Moving sketches into fusion 360" />
-    <figcaption>Moving into fusion 360</figcaption>
+    <figcaption>Moving into Fusion 360</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/then_illustrator.webp" alt="Then into illustrator" />
@@ -154,11 +126,11 @@ The result is a harmonious blend of form and function, where my collection and o
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/staging_for_guilding.webp" alt="Getting ready for gilding?" />
-    <figcaption>Staging for guilding</figcaption>
+    <figcaption>Staging for gilding</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/pva_and_isopropyl_alcohol.webp" alt="Pva and isopropyl alcohol make a good gilding solution" />
-    <figcaption>PVA and isopropyl alcohol guilding fluid</figcaption>
+    <figcaption>PVA and isopropyl alcohol gilding fluid</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/gilding_tip.webp" alt="Gilding tip in Gold leaf" />
@@ -206,7 +178,7 @@ The result is a harmonious blend of form and function, where my collection and o
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/readying_for_shellac_to_p.webp" alt="Readying for shellac to protect the Walnut ply" />
-    <figcaption>Readying for shellac to protect the Walnut ply</figcaption>
+    <figcaption>Readying for shellac to protect the walnut ply</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/shellac_application.webp" alt="Shellac application" />

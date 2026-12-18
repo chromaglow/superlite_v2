@@ -1,6 +1,6 @@
 ---
-title: "Winter Coasters: A Fusion of Laser-Cut Felt and Wood"
-description: "Laser-cut felt and wood coasters, crafted with winter in mind. Unique designs, unexpected challenges, and a thoughtful creative journey."
+title: "A Set of One"
+description: "I planned a set of laser-cut wool felt snowflake coasters as Christmas gifts in 2021. I made one."
 pubDate: 2021-11-08T23:29:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,19 +10,23 @@ image:
 tags: ["laser-cut-felt", "snowflake-coasters", "winter-themed", "felt-crafting", "laser-cutter-troubleshooting", "gift-giving", "material-considerations", "project-planning", "project"]
 ---
 
-## Laser-Cut Felt Snowflake Coasters: 
+I planned a set of snowflake coasters as Christmas gifts in 2021. I made one. Nobody got coasters that year.
 
 &nbsp;
 
-In November 2021 I set out to create a unique set of winter-themed coasters as Christmas gifts. My initial vision involved crafting intricate snowflake designs using layers of felt, with a cutout top layer set against a solid backing. However, I quickly encountered an unexpected challenge: the overwhelming odor of burning felt when using a laser cutter.
+I was inspired by the material. Wool felt is beautiful and soft and absorbent, so the idea was layers of it, a snowflake cut out of the top layer on the laser with a solid layer behind so the pattern shows, all sitting in a ring of 3 mm wood with cork on the bottom.
 
 &nbsp;
 
-Determined to bring my design to life, I delved into troubleshooting the issue. I meticulously adjusted the laser cutter settings, experimenting with various power and speed combinations in an effort to minimize the burning. Despite my best efforts, the unpleasant odor persisted. I realized laser-cutting felt in the quantity I needed for gift-giving was simply not a viable option. In the end I only produced one unit that I use everyday. 
+Burning wool is acrid and cloying, and it lingers. I'm no stranger to hazardous environments that need fastidious PPE discipline. I've spent years in wood and metal shops, and every machine in my office vents through tubes and junctions I printed, with inline fans. It made no difference. This was on my Glowforge, which I backed early and waited an extra 18 months for. Amongst other things it didn't deliver on, it certainly wasn't airtight. I tried every power and speed combination I could think of and the smell didn't care. There is no price in the world worth cutting natural wool on a laser.
 
 &nbsp;
 
-While I may have to revisit this project in the future, perhaps with the help of a specialized felt-cutting service. This experience reinforced the importance of carefully considering the materials and techniques involved in a project.
+I love the one I finished. It's gorgeous, I use it every day, and it gets compliments.
+
+&nbsp;
+
+At some point I'll find someone online who can die cut the felt, or who'll do the laser cutting and ship it to me at a reasonable cost. Until then the set stays at one.
 
 ## Reference Images
 
