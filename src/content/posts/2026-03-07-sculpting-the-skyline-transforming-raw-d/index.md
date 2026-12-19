@@ -1,9 +1,6 @@
 ---
-title: 'Sculpting the Skyline: Transforming Raw Data into 3D Decor'
-description: >-
-  Sculpting the Skyline: Transforming Raw Data into 3D Decor. Explore the
-  technical journey of mapping Manhattan in 3D, leveraging Blender and GIS data
-  to create a detailed, immersive urban landscape.
+title: "Manhattan Didn't Fit on the Build Plate"
+description: "A 3D printed map of Manhattan and its neighbors, built in Blender from Google and GIS data and printed in tiles. It came out 2.74 meters long."
 pubDate: '2024-10-16T00:00:00.000Z'
 datePosted: '2026-03-07'
 author: Ezra
@@ -24,31 +21,19 @@ tags:
   - project
 ---
 
-# Mapping Manhattan in 3D: A Technical Exploration
+I'd been looking for an excuse to build a 3D map for a long time. New York was the obvious pick. My family's from there, and I was in the middle of Low Life by Luc Sante. My father was born in Queens. He raised me in Ohio, then went back to retire after 65 years away.
 
 &nbsp;
 
-As a long-standing item on my to-do list, creating a detailed 3D map of Manhattan and its surrounding boroughs has been a project I've been eager to tackle. I've long had an appreciation and love for the city, its layout and the history of Central park. My father was born in Queens and raised me in Ohio before returning there to retire after 65 years away. This endeavor holds personal significance, allowing me to revisit and explore the urban landscape.
+I learned Blender for this, pulled the city in from Google's map data and laid GIS data over it. Then I went through it piecemeal, roads, bridges, tunnels and buildings, pulling each one up from a flat outline into a solid.
 
 &nbsp;
 
-The process involved a multi-faceted approach, requiring the mastery of various tools and techniques. First, I delved into learning Blender, a powerful 3D modeling and animation software, to serve as the foundation for this project. With Blender's robust capabilities, I was able to import data from Google Maps and overlay it with GIS (Geographic Information System) data, allowing me to accurately represent the intricate details of the city's infrastructure.
+The red circle in the third photo is my build plate, to scale. So I trimmed and capped the edges and cut the whole thing into tiles that would fit.
 
 &nbsp;
 
-One of the key challenges was the ability to select and transform individual elements, such as roads, bridges, tunnels, and various structures, from their 2D representations to fully-fledged 3D models. This process involved careful data manipulation and precise modeling techniques to ensure the final 3D map captured the nuances of the urban landscape.
-
-&nbsp;
-
-After meticulously shaping the 3D map, the next step was to refine and prepare it for 3D printing. This entailed cutting and trimming the map to fit within the constraints of the print bed, as well as splitting the model into individual tiles for efficient printing and assembly. By leveraging slicer software, I was able to generate the necessary instructions for the 3D printer to fabricate each tile accurately.
-
-&nbsp;
-
-The culmination of this project was the successful 3D printing and assembly of the individual tiles, resulting in a comprehensive and visually stunning 3D representation of Manhattan and its surrounding areas. This process not only allowed me to explore my personal connection to the city but also pushed the boundaries of 3D mapping and digital fabrication.
-
-&nbsp;
-
-Through this technical endeavor, I've gained valuable insights into the intricacies of 3D modeling, data manipulation, and the integration of various tools and technologies to bring a complex urban landscape to life. This project serves as a testament to the power of combining creativity, technical expertise, and a deep understanding of one's surroundings to produce innovative and meaningful works.
+I printed test pieces in translucent black, silver grey, silk black and white, then settled on the white and grey of an architect's model. The tallest buildings are 100 mm, and end to end it's 2.74 meters.
 
 ## Reference Images
 
@@ -75,7 +60,7 @@ Through this technical endeavor, I've gained valuable insights into the intricac
   </figure>
   <figure>
     <img src="/posts/2026-03-07-sculpting-the-skyline-transforming-raw-d/looking_toward_brooklyn_u.webp" alt="Screenshot 2026-03-06 143630" />
-    <figcaption>Looking toward Brooklyn upper East side</figcaption>
+    <figcaption>Looking south over the Upper East Side toward Midtown</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-03-07-sculpting-the-skyline-transforming-raw-d/options_from_the_printed_.webp" alt="PXL_20240918_230335073" />
