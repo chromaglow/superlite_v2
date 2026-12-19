@@ -11,7 +11,7 @@ image:
 tags: ["hands-free", "workbench", "waste-collector", "custom-trash-bin", "design-process", "iterative-design", "workspace-organization", "productivity-enhancement", "project"]
 ---
 
-The contradiction of the maker world is that you make things yourself to get them exactly how you want them, and to save time, money or materials, and the waste from doing it piles up right in front of you. People assume it's a tiny and trivial amount. Support removal, infill, backing paper, the offcuts from building a jig, it all accretes into a drift of detritus on the bench.
+The contradiction of the maker world is that you make things yourself to get them exactly how you want them, and to save time, money or materials, and the waste from doing it piles up right in front of you. People assume it’s a tiny and trivial amount. Support removal, infill, backing paper, the offcuts from building a jig, it all accretes into a drift of detritus on the bench.
 
 &nbsp;
 
@@ -19,7 +19,7 @@ So I needed a workbench waste bin. Space is at a perpetual premium in my prototy
 
 &nbsp;
 
-It works. Waste goes straight in the bin without my having to move from where I'm working. I've experimented with a few different shapes across four versions, and I'll post V5 when it arrives. This thing has yet to reach its final evolution.
+It works. Waste goes straight in the bin without my having to move from where I’m working. I’ve experimented with a few different shapes across four versions, and I’ll post V5 when it arrives.
 
 ## Reference Images
 

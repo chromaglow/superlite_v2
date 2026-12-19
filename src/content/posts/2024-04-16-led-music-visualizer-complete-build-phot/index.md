@@ -21,23 +21,23 @@ tags:
   - project
 ---
 
-I wanted an LED display with a minimal, high design aesthetic, something that could sit next to my hi-fi gear without looking like a raver owns it. I also wanted it alive and interactive, with access at the root level so I could program anything I want.
+I wanted an LED display with a minimal, high design aesthetic, something that could sit next to my hi-fi gear without looking like a raver owns it. I also wanted it to be interactive, with access at the root level so I could program anything I want.
 
 &nbsp;
 
-Instead of buying a ready-made matrix, I went through the tribulations of Sisypheanly soldering 567 LEDs by hand, in 21 columns on a sheet of chipboard, because I wanted to understand how all of it worked, the power as much as the data. The first few rows took forever and the rest weren't much faster.
+Instead of buying a ready-made matrix, I went through the tribulations of Sisypheanly soldering 567 LEDs by hand, in 21 columns on a sheet of chipboard, because I wanted to understand how all of it worked, the power as much as the data. The first few rows took forever then I got going and the rest took just as long.
 
 &nbsp;
 
-The real education was power. I learned the baseline things, how to calculate a load and where the fuses go, so I can run any pattern I write and know it's safe.
+The real education was about power. I learned how to calculate a load and where the fuses go, so I can know it’s safe.
 
 &nbsp;
 
-It sits behind a diffuser now, about 20 by 16 inches, and reacts to the stereo. The ESP32 that drives it runs JavaScript, and I control it from any device on the same network. I wrote my own scrolling marquee for it and set it to read out the entire Blade Runner screenplay.
+It sits behind an optical diffuser and is 20 by 16 inches. The way it reacts to the stereo is mesmerizing. The ESP32 that drives it runs JavaScript, and I can control it from any web based device on the same network. Just for kicks I wrote my own scrolling marquee for it and set it to read out the entire Blade Runner screenplay.
 
 &nbsp;
 
-Next time I'll buy a pre-built matrix. All those solder joints will be lost in time, like tears in rain.
+Next time I’ll buy a pre-built matrix. All those solder joints will be lost in time, like tears in rain.
 
 ## Reference Images
 

@@ -26,11 +26,11 @@ tags:
   - project
 ---
 
-If necessity is the mother of invention, then I'd say play is the father, and this project had both parents.
+If necessity is the mother of invention, then I’d say play is the father, and this project had both parents.
 
 &nbsp;
 
-The necessity was that Bambu's AMS had no dryer, and I already owned an external one. Following the maker tradition of working forty hours to save fifty dollars, I resolved to make a custom adapter between my Creality filament dryer and my Bambu AMS. The play was getting it to fit, and it was devilishly hard. They needed to join together as if they came from the same factory. It was an exercise in old-school reverse engineering. Measure, copy, print, iterate. A fit either works or it doesn't, and it took about 15 tries before mine did.
+The necessity was that Bambu’s AMS had no dryer, and I already owned an external one. Following the maker tradition of working forty hours to save fifty dollars, I resolved to make a custom adapter between my Creality filament dryer and my Bambu AMS. The play was getting it to fit, and it was devilishly hard. They needed to join together as if they came from the same factory. It was an exercise in old-school reverse engineering. Measure, copy, print, iterate. A fit either works or it doesn’t, and it took about 15 tries before mine did.
 
 ## Reference Images
 

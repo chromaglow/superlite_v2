@@ -25,19 +25,15 @@ tags:
   - project
 ---
 
-Give someone a hammer and everything looks like a nail. Give a maker a laser cutter and everything looks like a coaster. Anyone who's been to a Maker Faire has experienced the shared maker delusion, that one day each of us will become a coaster baron. I'm no exception.
+Give someone a hammer and everything looks like a nail. Give a maker a laser cutter and everything looks like a coaster. Anyone who’s been to a Maker Faire has experienced the shared maker delusion... One day you might become a coaster baron, assembling a vast fortune from simply stopping stubborn drink rings on furniture.
 
 &nbsp;
 
-I'd already been maker incepted with coasters when curiosity led me to pirate vexillology, the study of their flags. There was no single Jolly Roger. The flags are all different, each with an idiosyncratic history.
+I’d already been incepted with the maker coaster delusion when curiosity led me to pirate vexillology, the study of flags. There was no single Jolly Roger. The flags are all different, each with an idiosyncratic history.
 
 &nbsp;
 
-I wanted the world to see real pirate flags. But when drinks are in hand, people tend to forget things. Instead of putting the information on the coaster bottom, I made a hidden pull-out with each flag's history, like treasure. Much more on brand for pirates.
-
-&nbsp;
-
-Arrrrrrr you ready to not leave rings on the furniture?
+I wanted the world to see real pirate flags. But when drinks are in hand, people tend to forget things. Instead of putting the information on the coaster bottom, I made a hidden pull-out with each flag’s history, like treasure. Much more on brand for pirates.
 
 ## Reference Images
 

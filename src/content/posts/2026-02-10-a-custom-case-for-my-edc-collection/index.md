@@ -11,7 +11,7 @@ tags:
   - project
 ---
 
-I have a predilection for pocket knives. I collect EDC, and it's a carefully curated collection of the knives I find particularly pleasing to the senses. Often collections like this sit in a drawer where they're not appreciated. I wanted to find space for mine in the lab, where I could admire it every day.
+I have a predilection for pocket knives. I collect EDC, and it’s a carefully curated collection of the knives I find particularly pleasing to the senses. Often collections like this sit in a drawer where they’re not appreciated. I wanted to find space for mine in the lab, where I could admire it every day.
 
 &nbsp;
 
@@ -19,15 +19,11 @@ So I built a display case. I started with a shadow box frame from the discount s
 
 &nbsp;
 
-I needed one holder design small and elegant enough, and versatile enough, to hold every knife in the collection. I started with sketches, moved to cardboard models to test the form, then tested magnets to find the size strong enough to hold. I built the final holders from layers of walnut ply with the magnet hidden inside, finished them in shellac, and put cork on the back so they don't scratch the backboard.
+I needed one holder design small and elegant enough, and versatile enough, to hold every knife in the collection. I started with sketches, moved to cardboard models to test the form, then tested magnets to find the size strong enough to hold. I built the final holders from layers of walnut ply with the magnet hidden inside, finished them in shellac, and put cork on the back so they don’t scratch the backboard.
 
 &nbsp;
 
 Then I gilded the backboard in gold leaf. I wanted the case to feel special, with the haloed, numinous glow of a reliquary. Under the museum light the gold reflects back over the whole collection.
-
-&nbsp;
-
-It's done, and it looks sharp.
 
 ## Reference Images
 

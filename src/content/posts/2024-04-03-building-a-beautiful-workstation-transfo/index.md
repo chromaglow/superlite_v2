@@ -24,19 +24,19 @@ tags:
   - project
 ---
 
-I've worked from home for the better part of the last decade, and I spend more time at my desk than anywhere else. I was at an architectural salvage lot when I came across a trove of live-edge slabs, and I was struck by inspiration on the spot.
+I’ve worked from home for the better part of the last decade, and I spend a lot of time at my desk. I was at an architectural salvage lot when I came across a trove of live-edge slabs, and was struck by inspiration on the spot.
 
 &nbsp;
 
-I narrowed them down to a few finalists, and the winner was a nine-foot slab of English elm, a venerable 225 years old. That makes the tree a seedling around 1799, the year Napoleon took power in France.
+Of the finalists, the winner was a nine-foot slab of English elm, a venerable 225 years old. The tree was  a seedling around 1799, the year Napoleon took power in France.
 
 &nbsp;
 
-After running it through the helical planer, I built the finish up in coats of sensuously silky shellac. Both sides were so gorgeous it felt like a crime to choose one to be the top.
+After a run  through the helical planer, I built the finish up in coats of sensuously silky shellac. Both sides were gorgeous. It felt like a crime to choose one to be the top.
 
 &nbsp;
 
-It brings warmth and light into the room in a way I couldn't have anticipated. Cord management is next, and I'll have to bring my A game.
+It brings warmth and light into the room in a way I couldn’t have anticipated. Cord management is next, and I’ll have to bring my A game.
 
 &nbsp;
 

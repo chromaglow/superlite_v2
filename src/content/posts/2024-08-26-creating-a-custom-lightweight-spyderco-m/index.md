@@ -11,7 +11,7 @@ image:
 tags: ["spyderco", "mannix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-mannix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
 ---
 
-Infill is the part of a 3D print nobody's supposed to see, or even know is there. It's the load-bearing walls of the house. Be strategic about where they go and a part can be mostly air and still be strong.
+Infill is the part of a 3D print nobody’s supposed to see, or even know is there. It’s the load-bearing walls of the house. Be strategic about where they go and a part can be mostly air and still be strong.
 
 &nbsp;
 
@@ -19,11 +19,11 @@ My Spyderco Manix 2 is a favorite and a ponderous one, G10 over stainless steel.
 
 &nbsp;
 
-Then I kept printing. I have tactical black, tactical red, tactical orange, tactical yellow and tactical gray. There's also a tactical rainbow.
+Then I kept printing. I have tactical black, tactical red, tactical orange, tactical yellow and tactical gray. There’s also a tactical rainbow.
 
 &nbsp;
 
-The knife is 15 grams lighter. It has nothing to hide.
+The knife is 15 grams lighter.
 
 ## Reference Images
 

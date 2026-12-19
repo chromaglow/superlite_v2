@@ -34,23 +34,23 @@ tags:
   - project
 ---
 
-I love fountain pens and mechanical pencils, and I've long been intrigued by what happened to writing instruments when the work moved onto screens. Every kind of pen has its premium makers. The stylus you use on a touch screen or a Wacom has none, and that absence seemed conspicuous to me.
+I love desk accoutrements, fountain pens included. Every kind of pen has its premium makers. The stylus you use on a touch screen or a Wacom, not so much. That absence piqued my interest.
 
 &nbsp;
 
-Flare is my concept for that brand, and for its first stylus. I envision it in inset silver inlay, the resins used in traditional fountain pens, and the composites used in sailing.
+Flare is my concept for a high design stylus brand. I envision it   composed of silver inlay, the resins used in traditional fountain pens, and the composites used in sailing.
 
 &nbsp;
 
-I set myself three requirements. It had to be ambidextrous, it had to be premium in both look and feel, and I wanted it drawn from sailing, so I studied the sexy and sinuous curvature of sailboats until the form came out of them. The name comes from the flare of the bow, the most visually dramatic spot on a boat, where the lines rise and sweep outward from the water.
+I set three design requirements. It had to be ambidextrous, it had to be premium in both look and feel, and I wanted it drawn from sailing. I steadfastly studied the sexy and sinuous curvature of sailboats until the form emerged. The name comes from the flare of the bow, the dramatic spot on a boat, where the lines sweep up and out from the water.
 
 &nbsp;
 
-I took it from a concept sketch to a form. It's weighted to rest dramatically on a desk, because an instrument like this should be as exciting to see as it is to hold.
+It’s weighted to rest dramatically on a desk, because an instrument like this should be as exciting to see as it is to hold.
 
 &nbsp;
 
-It's still a concept, but it has its tagline. Tack Through Your Day.
+It’s still a concept, but it has its tagline. Tack Through Your Day.
 
 ## Reference Images
 

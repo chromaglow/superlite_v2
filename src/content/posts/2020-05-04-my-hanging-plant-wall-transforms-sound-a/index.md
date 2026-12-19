@@ -10,7 +10,7 @@ image:
 tags: ["plant-wall", "acoustics", "modular-design", "low-maintenance", "customization", "felt-backboard", "3d-printed-brackets", "flexible-customization", "modular", "acoustically-optimized", "audio-optimization", "project"]
 ---
 
-I'd wanted a plant wall forever. I would have loved to build a living wall, the kind with felt pockets and a drip system, but it wasn't the best option for where I was living. I'm also a longtime audiophile, and I'd been looking for a while for a way to reduce the reflections off the wall behind my stereo. When my mind cross-pollinated the two, the solution seemed obvious.
+I’d wanted a plant wall forever. I would have loved to build a living wall, the kind with felt pockets and a drip system, but it wasn’t the best option for where I was living. I’m also a longtime audiophile, and I’d been looking for a while for a way to reduce the reflections off the wall behind my stereo. So I put the two together.
 
 &nbsp;
 
@@ -23,10 +23,6 @@ The first ones were retro geometric holders for air plants, held on with magnets
 &nbsp;
 
 I made decent progress in correcting the room. More than anything I learned about sound reflections, and about what felt and varied surfaces can do as opposed to mass loading.
-
-&nbsp;
-
-The idea of a redux is still growing on me.
 
 ## Reference Images
 

@@ -10,23 +10,25 @@ image:
 tags: ["small-form-factor", "studio-workstation", "amd-ryzen", "ddr5-memory", "nvme-ssd", "nvidia-rtx", "cpu-cooling", "cable-management", "quiet-operation", "high-performance", "project"]
 ---
 
-It was finally time to replace my computer after eight years. The previous one managed to last until the microscopic window after the pandemic when prices came back down to MSRP or below, even for graphics cards and RAM. That was complete luck.
+It was finally time to replace my computer after eight years. The previous one managed to last until the microscopic window after the pandemic when prices came back down to MSRP or below. Even a couple years later I can’t believe how little I paid for a serious graphics card and beefy RAM. That was complete luck by the way.
 
 &nbsp;
 
-I needed a workstation that was just that, an actual workstation. I wanted it as minimal as possible, something that fades into the background of the studio. You don't see it, you don't hear it.
+I needed a workstation that was just that, an actual workstation. I wanted it as minimal as possible, something that fades into the background of the studio. You don’t see it, you don’t hear it.
 
 &nbsp;
 
-It turns out small form factor computers and cases have come a long way, so I shopped around and settled on this combination. The case is 26 liters and there's an RTX 4080 Super in it, so it's bigger on the inside.
+Small form factor hardware and cases have come a long way, so I shopped around and settled on this combination. The case is 26 liters and there’s an RTX 4080 Super in it, so it’s bigger on the inside.
 
 &nbsp;
 
-It hasn't let me down yet.
+It hasn’t let me down yet.
 
 &nbsp;
 
 **Build summary**
+
+&nbsp;
 
 - Case: Lian Li A3 (13.4 × 6.7 × 14.1")
 - CPU: AMD Ryzen 9 7900X3D (12-core, 3D V-Cache)

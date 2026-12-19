@@ -20,23 +20,19 @@ tags:
   - project
 ---
 
-I love Mondrian. His work is beautiful and abstract, and it's obvious to me how it lends itself to being crafted into fine jewelry. Composition with Red, Blue and Yellow is one of my favorites, and I looked at it and saw it tessellated in gemstones right away. Cufflinks like that didn't exist, and I was certainly going to make them.
+I love Mondrian. His work is beautiful and abstract, and it’s obvious to me how it lends itself to being crafted into fine jewelry. Composition with Red, Blue and Yellow is one of my favorites, and I immediately wanted to make a cufflink version in gemstones.
 
 &nbsp;
 
-The proper version would be platinum, with each stone custom cut to fit its cell, real jewelry. Past that, stained glass. But I have a laser and I know how to use it, and Lexan is beautiful. From five feet away it's indistinguishable from the real thing, and it makes a functional prototype.
+The proper version would be platinum, with each stone cut to fit. Past that, stained glass was a runner up. So I went with what I had, my laser and Lexan, for a proof of concept.
 
 &nbsp;
 
-I started with a quick sketch, moved it into Fusion, and had to rework the detail for how small they are. Then I used the laser cutter as a mill, which is not what it's for. A laser cuts through a sheet, but by controlling power, speed and the number of passes I could take the plastic down a layer at a time and get each piece to the thickness I needed. The margin is minuscule. Too much power and the plastic melts, too fast and not enough comes off, too slow and the piece warps.
+I started with a quick sketch, moved it into Fusion, and had to rework the detail many times to learn the scale. Next I used the laser cutter as a mill. A laser cuts through a sheet, but by controlling power, speed and the number of passes I could remove Lexan a layer at a time and get each piece to the thickness I needed. The minuscule margin was maddening at first. Too much power and the plastic melts, too fast and not enough comes off, too slow and the piece warps.
 
 &nbsp;
 
-I learned a lot working that small. I worked out the exact kerf of the laser so the pieces tension fit together, then assembled them with tweezers and an X-Acto, one infinitesimal panel at a time. The color panels sit at different heights, which sharpens the detail. This felt like watchmaker's work.
-
-&nbsp;
-
-Nothing about them was off the cuff.
+I learned a lot working at such a small scale. I worked out the exact kerf of the laser so the pieces tension fit together, then assembled them with tweezers and an X-Acto, one infinitesimal panel at a time. The color panels sit at different heights, which sharpens the detail. This felt like watchmaker’s work.
 
 ## Reference Images
 
