@@ -1,6 +1,6 @@
 ---
-title: "Transforming Medical Imaging to Tangible Solutions: Point-of-Care 3D Printing"
-description: "Transforming medical imaging to 3D printed solutions for point-of-care treatment. Discover how one pet owner leveraged 3D printing to aid in veterinary planning and care."
+title: "Edie’s Skull, 1:1"
+description: "A real-size print of my dog Edie’s skull, made from her CT so I could understand her surgery."
 pubDate: 2026-01-05T22:59:00.000Z
 datePosted: '2026-03-10'
 author: "Ezra"
@@ -11,37 +11,19 @@ image:
 tags: ["medical-3d-printing", "point-of-treatment", "dicom-medical-imaging", "3d-slicer", "anatomical-models", "customized-surgical-guides-and-splints", "specialized-surgical-instruments", "dicom", "customized-surgical-guides", "dicom-format", "medical-care-delivery", "project"]
 ---
 
-# Bringing Medical 3D Printing to the Point of Treatment
+When my dog Edie was diagnosed out of nowhere with a very rare cancer in her skull, she needed radical surgery.  I was having a hard time  understanding what her doctors were going to do.
 
 &nbsp;
 
-I've recently discovered an exciting application of 3D printing technology in the medical field. This journey began when my beloved dog, Edie, was diagnosed with an aggressive form of cancer in a sensitive area of her maxillary jaw. 
+I’d been working with DICOM data in 3D Slicer for years, so I asked for her CT. I isolated her skull and printed a real-size copy to see what they were working with and how tight the tolerances were. I wanted to make the best decision for her quality of life. If the surgery was going to be something that would leave her unhappy, I wasn’t going to put her through it.
 
 &nbsp;
 
-Wanting to fully understand the situation and help the veterinary team plan the best course of treatment, I leveraged my familiarity with the DICOM medical imaging format. I obtained Edie's scan data and imported it into the 3D Slicer research tool, commonly used for segmentation and analysis of medical samples. This allowed me to create an accurate, one-to-one 3D model of Edie's skull, which I could then bring to our discussions with the surgical team.
+I printed a second copy for her surgeon who was over the moon excited.
 
 &nbsp;
 
-Having this detailed visual representation was invaluable. It enabled us to clearly see the size and location of the issue, allowing the veterinarians to plan the surgery with precision. Beyond just this particular case, I realized the tremendous potential for 3D printing to revolutionize medical care.
-
-&nbsp;
-
-Through my research, I've identified three key areas where 3D printing can make a significant impact at the point of treatment:
-
-&nbsp;
-
-1. **Anatomical Models**: Creating highly accurate, patient-specific 3D models for pre-surgical planning and practice, leading to better outcomes.
-2. **Customized Surgical Guides and Splints**: Designing personalized tools to assist during complex procedures, improving efficiency and reducing complications.
-3. **Specialized Surgical Instruments**: Fabricating custom instruments tailored to the unique needs of each case, enhancing the surgeon's capabilities.
-
-&nbsp;
-
-Driven by this experience with Edie and my passion for technology, I'm now working to establish a local medical 3D printing service. By bridging the gap between cutting-edge 3D printing capabilities and the specific needs of healthcare providers in my region, I aim to revolutionize the way medical care is delivered.
-
-&nbsp;
-
-This endeavor has become more than just an interest - it's a true calling. I'm excited to leverage my engineering expertise and the power of additive manufacturing to positively impact the lives of patients, both human and canine, in my community and beyond.
+It opened up an idea for a business I’d love to start with the right partner, printing models like this for doctors. A model helps a surgeon see the problem and practice on it. Past that there’s a need for custom surgical assist jigs that mount to the patient’s own bone, so screws go exactly where they’re supposed to.
 
 ## Reference Images
 

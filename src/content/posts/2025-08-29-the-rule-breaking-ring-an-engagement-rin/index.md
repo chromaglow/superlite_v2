@@ -1,6 +1,6 @@
 ---
-title: 'The Rule-Breaking Ring: An Engagement Ring that Dances On Your Hand'
-description: ''
+title: "A Diamond That Won’t Sit Still"
+description: "An anniversary ring commission with a 5 carat champagne diamond that slides and spins in its channel."
 pubDate: '2025-08-29T01:22:00.000Z'
 author: Ezra
 type: project
@@ -11,109 +11,23 @@ tags:
   - project
 ---
 
-Designing an Engagement Ring That Breaks the Rules
+I took a few jewelry design classes in college and spent a lot of time with the jewelry kids, so I knew enough to be a danger, not enough to be dangerous. The geometric jewelry and the Mondrian cufflinks had tuned up my skills at that scale, so I took this one on, an anniversary gift commission. I don’t do anything conventionally.
 
 &nbsp;
 
-This project started with curiosity.
+Every ring I’d seen, however intricate or expensive, holds its stone still. I wanted one you could see from every side, and I figured if it could move, it would throw even more fire.
 
 &nbsp;
 
-I kept asking myself how I could let a stone be seen from every side. Not just from the top. Not just from the profile. Every angle. And then the next thought followed naturally. If the stone could move inside the ring, it would not only be visible from all sides, it would throw even more fire.
+The center is a 5 carat cushion cut champagne diamond, VVS, C4 on the champagne scale. It sits in a channel that lets it slide side to side and spin. Too tight and it binds, too loose and you lose it, and at this scale a fraction of a millimeter decides which. The first versions were blunt and geometric, almost brutalist, and the edges softened as it went. It took simulation and round after round of printed prototypes before a test cast in sterling silver.
 
 &nbsp;
 
-That was the spark.
+The trap with anything mechanical is hardware that takes over, like braided steel cable where the turnbuckles end up bigger than the idea. This one stays slim. One carat white diamonds sit on either side, with a melee diamond under the shank that only the wearer knows about.
 
 &nbsp;
 
-This was about novelty for me. It was about doing something fun and doing something I had never seen before. No matter how intricate or expensive a ring is, the stone is almost always fixed in place. I wanted to break that rule.
-
-&nbsp;
-
-Learning the Scale of Fine Jewelry
-
-&nbsp;
-
-Designing at the scale of fine jewelry forced me to level up quickly. Tolerances are unforgiving. Wall thickness, casting shrinkage, stone seating, and clearances all matter. A fraction of a millimeter determines whether something functions or fails.
-
-&nbsp;
-
-I had to understand nominal tolerances in a way that was not theoretical. The channel needed to allow motion without compromising security. Too tight and the stone would bind. Too loose and it would introduce risk. Every surface and dimension had to be intentional.
-
-&nbsp;
-
-The Moving Centerpiece
-
-&nbsp;
-
-At the center is a 5 carat cushion cut VVS C4 champagne diamond. Selecting and understanding this stone was part of the education. Cushion geometry, clarity grading, and the subtle warmth of a C4 champagne tone all influenced how it interacts with light and how it needed to be supported structurally.
-
-&nbsp;
-
-Instead of locking it in place, the diamond sits inside a precision engineered channel that allows it to move horizontally and spin.
-
-&nbsp;
-
-The movement feels effortless, but it is controlled. The retention geometry physically prevents the stone from escaping while still giving it freedom to shift and rotate. What looks playful required simulation, prototyping, and repeated refinement.
-
-&nbsp;
-
-As the diamond moves, it catches and throws light differently each time. The cushion facets flash in unpredictable ways. The champagne tone deepens and brightens depending on angle. The ring never presents the same face twice.
-
-&nbsp;
-
-Supporting Details
-
-&nbsp;
-
-On either side of the center stone sit one carat white diamonds that create contrast and visual balance. Beneath the shank, hidden from casual view, is a round melee diamond. A quiet detail meant for the wearer alone.
-
-&nbsp;
-
-Even in a rule breaking design, discipline matters.
-
-&nbsp;
-
-Geometry That Rewards Attention
-
-&nbsp;
-
-The ring’s geometry shifts as you rotate it. Planes sharpen. Edges reveal themselves. Proportions change depending on the viewing angle. It is designed to be explored.
-
-&nbsp;
-
-The motion of the stone and the shifting architecture of the band work together to create something that feels alive.
-
-&nbsp;
-
-Why This Project Matters
-
-&nbsp;
-
-This may be the project I am most proud of in my entire design career.
-
-&nbsp;
-
-Not because it is expensive.
-Not because it is complex.
-
-&nbsp;
-
-Because it is bold.
-
-&nbsp;
-
-It started with a simple idea and refused to shrink when the engineering became difficult. It forced me to merge playfulness with precision and curiosity with discipline.
-
-&nbsp;
-
-In the end, it became exactly what I set out to build.
-
-&nbsp;
-
-A ring that does not just sit there.
-It moves.
+It looks good from every angle, and it fidgets. As far as I know it’s the first $5,000 fidget ring.
 
 ## Reference Images
 

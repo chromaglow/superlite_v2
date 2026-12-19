@@ -1,6 +1,6 @@
 ---
-title: "Seamless Sound: A Minimalist Wall-Mounted Speaker Solution"
-description: "Seamless Sound: A Minimalist Wall-Mounted Speaker Solution. Customize a 3D printed speaker shelf to discreetly mount your network stereo speaker for optimal sound quality."
+title: "A Shelf for a 4 Kilogram Speaker"
+description: "A 3D printed wall shelf for the bedroom stereo that hides every cord and puts the sound where it belongs."
 pubDate: 2025-08-06T16:30:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,34 +10,15 @@ image:
 tags: ["minimalist-wall-mounted-speaker", "custom-speaker-shelf", "diy-audio-project", "3d-printed-shelf", "concealed-power-cord", "audiophile-setup", "diy-audiophile-project", "3d-printed-speaker-shelf", "concealed-power-cord-design", "minimalist-speaker-setup", "custom-speaker-placement", "project"]
 ---
 
-## Designing a Custom Minimalist Wall-Mounted Speaker Shelf
+This one was pure function. The bedroom stereo, a Naim Mu-so Qb 2, needed a spot near an outlet where the sound would fill the room, and I wanted the cord hidden.
 
 &nbsp;
 
-As an audiophile and DIY enthusiast, I recently tackled the challenge of creating a custom wall-mounted shelf to house my network stereo speaker in my bedroom. The placement of the speaker was critical, needing to be positioned just right for optimal sound quality while also being in close proximity to the power outlet.
+I measured the speaker and the wall and designed a shelf in Fusion 360, as slim as I could get it, with the cord routed out of sight. The catch is weight. The Qb 2 is a hefty 4 kilograms, so the shelf had to hold it without sagging.
 
 &nbsp;
 
-To achieve this, I carefully took measurements of the speaker's dimensions and the available wall space. I then designed the shelf to discreetly conceal the power cord while keeping the overall profile as minimal and unobtrusive as possible. This was no easy feat, considering the speaker weighed a hefty 4 kilograms.
-
-&nbsp;
-
-I decided to 3D print the shelf using white matte PLA on my Bambu Lab H2D printer. The advantages of this approach were numerous:
-
-&nbsp;
-
-1. **Customization**: By designing the shelf myself, I could tailor it perfectly to the speaker's size and the wall space, ensuring a seamless, clean installation.
-2. **Concealment**: The 3D printed design allowed me to incorporate features that would hide the power cord, making the shelf appear almost floating on the wall.
-3. **Aesthetics**: The matte white finish of the PLA complemented the speaker's sleek appearance, creating a cohesive and visually appealing setup.
-
-&nbsp;
-
-Printing the shelf was not without its challenges, however. Due to the speaker's substantial weight, I had to ensure the design was structurally sound to prevent any sagging or failure. This involved carefully calculating the load-bearing capacity and reinforcing the shelf accordingly.
-
-&nbsp;
-
-The final result is a minimalist, custom-designed wall-mounted speaker shelf that seamlessly integrates with my bedroom's decor. The concealed power cord and unobtrusive profile create a clean, modern look, while the sturdy construction securely holds the speaker in place.
-
+I printed it in white matte PLA on my Bambu Lab H2D. It matches the speaker, and no cord anywhere.
 
 ## Reference Images
 

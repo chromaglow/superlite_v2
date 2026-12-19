@@ -1,6 +1,6 @@
 ---
-title: "Hexbar Bracket: Maximizing Home Gym Storage Space"
-description: "Maximize home gym storage with a compact, wall-mounted hexbar bracket. Robust design keeps heavy equipment secure while aligning with a sleek, futuristic aesthetic."
+title: "The Most Awkward Thing I Own"
+description: "A one-day wall bracket that stands my 56 pound hexbar on end, printed in PETG in a cassette futurism style."
 pubDate: 2025-07-25T17:23:00.000Z
 datePosted: '2026-03-04'
 author: "Ezra"
@@ -11,28 +11,11 @@ image:
 tags: ["compact-storage-solution", "heavy-hexbar", "wall-mounted-solution", "3d-printed-bracket", "cassette-futurism", "alien-inspired-design", "compact-storage", "1-day-design-challenge", "project"]
 ---
 
-## A Compact Storage Solution for a Heavy Hexbar
+My hexbar is the most awkward item in the known universe to store. It weighs 56 pounds, and one end is so small it won’t stand in a corner. Lying on the floor, it eats the room. It needed a rack.
 
 &nbsp;
 
-For this "1 Day Design Challenge," I set out to find a smart way to store my heavy, 25-kilogram hexbar used for weightlifting.
-
-&nbsp;
-
-The bars bulky size and substantial mass made it a potential safety hazard if it were to topple over, and leaving it on the floor was not a viable option as it would consume too much valuable floor space. I knew I needed to come up with a robust, wall-mounted solution to keep the bar upright and secure against the wall.
-
-&nbsp;
-
-Using Solidworks, I designed a custom bracket that would provide a sturdy and stable mount for the heavy equipment. The key design considerations were to ensure a secure and discreet installation, while also aligning with the "cassette futurism" aesthetic I've been cultivating, which draws inspiration from the iconic 1979 film "Alien" – characterized by broad, rounded shapes, chamfers, and simplified forms.
-
-&nbsp;
-
-The bracket featured countersunk holes to accommodate drywall screws, allowing for a flush, secure, and visually appealing installation. To bring this solution to life, I 3D printed the bracket using PETG. As a final touch, I added small plastic plugs to cover the screw heads, creating a seamless and cohesive finish.
-
-&nbsp;
-
-The entire project, from ideation to execution, was completed in half a day. The resulting storage solution not only saves valuable floor space but also ensures the heavy hexbar is easily accessible, secure, and visually integrated into my living space.
-
+The smallest footprint was standing it on one end, secured to the wall, so I gave myself a day. I designed the bracket in SolidWorks in the cassette futurism style I’ve been working in, the broad rounded shapes and chamfers of the hardware in Alien (1979), and made it print in PETG. Countersunk holes route drywall screws and are rendered invisible with plugs to fill them after mounting.
 
 ## Reference Images
 

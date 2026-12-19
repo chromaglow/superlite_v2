@@ -1,6 +1,6 @@
 ---
-title: "## Geometric Laser Cut Jewelry: Fusing Modernism and Nature"
-description: "Geometric Laser Cut Jewelry: Fusing Modernism and Nature. Embrace simplicity and let the inherent beauty of the materials shine through with this minimalist yet striking jewelry collection."
+title: "Topo Lines in Gold Leaf"
+description: "Layered jewelry cut from veneer-thin hardwoods, a study in minimalism and Pacific Northwest topography, with gold leaf accents."
 pubDate: 2024-04-20T03:34:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,27 +10,19 @@ image:
 tags: ["jewelry", "geometric-forms", "laser-cut", "midcentury-modern", "wood-design", "topographic-patterns", "minimalist", "materials", "triangles", "rectangles", "organic-forms", "depth-and-movement", "gold-leaf", "luxury", "warm-tones", "industrial-feel", "natural-and-man-made", "pacific-northwest", "precise-cuts", "craftsmanship", "modernist-aesthetics", "organic-beauty", "project"]
 ---
 
-For my latest jewelry collection, I wanted to capture this unique blend of influences through the medium of laser-cut geometric forms.
+This started as a study in minimalism. I was intrigued by the positive and negative space you get when shapes overlap, whether on the same layer or stacked into something semi-topographic. There’s so much topography here in the Pacific Northwest that it was an inspiration.
 
 &nbsp;
 
-Drawn to the clean lines and warm tones of midcentury modern wood design, as well as the captivating topographic patterns of local maps, I set out to create a series of minimalist yet striking jewelry pieces. The goal was simple: embrace simplicity and let the inherent beauty of the materials shine through.
+The material is hardwood about a sixteenth of an inch thick, the kind that gets used as veneer: walnut, maple, birch, pine and more. Making the Mondrian cufflinks had already taught me to run my lasers as a mill, so I knew I could handle the scale.
 
 &nbsp;
 
-Over three intense weeks, I experimented with a range of geometric shapes, from triangles and rectangles to more organic, undulating forms. Carefully selecting the placement and orientation of these shapes, I worked to evoke a sense of depth and movement, as if the pieces were constantly in flux.
+Part of it was planned. I spent the week trying shapes, triangles and rectangles first, then looser, undulating ones. The rest was process, moving pieces around until they looked right. That was most of the point. I wanted to make pretty things.
 
 &nbsp;
 
-The use of gold leaf accents was a deliberate choice, adding a touch of luxury and warmth to balance the cool, industrial feel of the laser-cut material. This interplay of natural and man-made elements is a recurring theme in my work, reflecting the duality of the Pacific Northwest landscape.
-
-&nbsp;
-
-Achieving precise, clean laser cuts was no easy task. I had to do extensive testing and fine-tune the equipment settings to get it right. Integrating the delicate gold leaf without compromising the structural integrity of the pieces also demanded a high level of craftsmanship – I broke more than a few prototypes before nailing the technique.
-
-&nbsp;
-
-But these challenges only served to strengthen my resolve and push the boundaries of what's possible with laser-cut jewelry. The end result is a collection that seamlessly blends modernist aesthetics with the organic beauty of the natural world – a true reflection of my design philosophy and the inspiration I draw from my Pacific Northwest home.
+The gold leaf was the hard part. Gilding something this delicate without weakening it took practice, and I broke more than a few prototypes getting it down.
 
 ## Reference Images
 

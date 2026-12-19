@@ -1,9 +1,6 @@
 ---
-title: 'One Day Project: Weyland-Yutani Water Bottle Sleeve & Stand'
-description: >-
-  Protect your Memo water bottle with a custom TPU sleeve and stand! This
-  one-day project creates a sleek, functional accessory that safeguards your
-  bottle and keeps it standing upright.
+title: "Weyland-Yutani Everything"
+description: "A one-piece TPU sleeve that lets my flat Memo bottle stand up, clip on and land without a scratch."
 pubDate: '2026-04-04T11:13:00.000Z'
 datePosted: '2026-04-04'
 author: Ezra
@@ -32,31 +29,15 @@ tags:
   - project
 ---
 
-# Weyland-Yutani Everything: A TPU Sleeve For My Memo Water Bottle
+I love my Memo bottle. It’s flat, like someone took a 2 liter, cut off the top and bottom thirds and kept the slice in the middle, and it slides into a bag perfectly. Being that minimal, it can’t stand up, and there’s no way to attach it to anything.
 
 &nbsp;
 
-I wanted to create a custom protective sleeve for my Memo brand slim water bottle. This sleek and futuristic bottle is perfect for travel, fitting neatly into a sling bag. But I found that its slim design meant it couldn't stand upright on its own. I wanted to find a solution that would both protect the bottle and allow it to stand stably.
+So I lofted a TPU sleeve in SolidWorks that runs the length of the bottle without adding bulk. A small edge at the bottom becomes a foot when you slide the sleeve down, and the bottle stands. The same edge is mirrored at the top as a bumper, so the bottle hovers about an eighth of an inch off the table and never gets scratched. A loop clips it to the carabiner on my bag. The ridges and indented Weyland-Yutani logos are angled so it all prints in one piece with no supports.
 
 &nbsp;
 
-I wanted to create a sleeve that would not only safeguard the bottle from scratches and impacts but also enable it to stand upright when set down. To achieve this, I turned to SolidWorks to design a tailored TPU sleeve.
-
-&nbsp;
-
-Using calipers, I took precise measurements of the water bottle, ensuring the sleeve would fit snugly and seamlessly. In SolidWorks, I created a lofted design that would slide over the bottle and sit just above the bottle's base, allowing it to slide down and create a stabilizing foot when placed on a surface.
-
-&nbsp;
-
-Beyond the functional aspects, I wanted the sleeve to complement the overall aesthetics by drawing inspiration from the Weyland-Yutani Corporation from the Alien franchise. The gray TPU material provides a nice contrast to the white powder-coated bottle, and I added subtle ridges and indented Weyland logos to the sleeve to create a cohesive and visually appealing look.
-
-&nbsp;
-
-One of the key challenges in this project was ensuring the sleeve could be printed in a single piece without the need for support structures. By carefully designing the angles and profiles of the ridges and logos, I was able to create a seamless and efficient print that avoided any complicated post-processing steps.
-
-&nbsp;
-
-While I'm proud of the initial version of the TPU sleeve, I'm already considering ways to refine and improve it. Future iterations may include design variations, such as reduced coverage area or strategically placed cutouts, to further enhance the usability and aesthetic appeal of the final product.
+The grey in the photos was the test print. It came out so well that I reprinted it in white, and now everybody thinks it’s part of the bottle.
 
 ## Reference Images
 
