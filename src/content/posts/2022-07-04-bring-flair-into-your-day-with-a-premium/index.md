@@ -1,6 +1,6 @@
 ---
-title: Bring Flare Into Your Day With A Premium Sailing-Inspired Stylus
-description: Bring Flair Into Your Day With A Premium Sailing-Inspired Stylus
+title: "Flare, a Stylus Drawn From Sailboats"
+description: "Fountain pens have their premium makers and the stylus has none. Flare is my concept for one, drawn from the lines of sailboats."
 pubDate: '2022-07-04T21:22:00.000Z'
 datePosted: '2026-03-04'
 author: Ezra
@@ -34,43 +34,23 @@ tags:
   - project
 ---
 
-# Flare: A Premium Stylus For The Tech-lover With Everything 
+I love fountain pens and mechanical pencils, and I've long been intrigued by what happened to writing instruments when the work moved onto screens. Every kind of pen has its premium makers. The stylus you use on a touch screen or a Wacom has none, and that absence seemed conspicuous to me.
 
 &nbsp;
 
-I have always loved fountain pens, mechanical pencils, and other writing instruments, I've been intrigued by the transition from traditional tools to the digital realm. I've often wondered why no brand has emerged to offer a truly premium experience for using a stylus on a touch screen, Wacom tablet, or drawing tablet.
+Flare is my concept for that brand, and for its first stylus. I envision it in inset silver inlay, the resins used in traditional fountain pens, and the composites used in sailing.
 
 &nbsp;
 
-As a designer and artist, I deeply understand the importance of having a strong connection with the tools of our craft. The physical object that touches your hand is an extension of your own creativity. This project was an exploration of creating a brand that could deliver that exceptional experience.
+I set myself three requirements. It had to be ambidextrous, it had to be premium in both look and feel, and I wanted it drawn from sailing, so I studied the sexy and sinuous curvature of sailboats until the form came out of them. The name comes from the flare of the bow, the most visually dramatic spot on a boat, where the lines rise and sweep outward from the water.
 
 &nbsp;
 
-## Inspired by Sailing
+I took it from a concept sketch to a form. It's weighted to rest dramatically on a desk, because an instrument like this should be as exciting to see as it is to hold.
 
 &nbsp;
 
-The key design challenges for this project were to create a stylus that would be ambidextrous, premium in both look and feel, and inspired by the elegance and excitement of sailing. After studying the architecture and curvature of sailboats, I settled on calling this stylus "Flare," a reference to the upward curve of the bow.
-
-&nbsp;
-
-## Crafting a Premium Experience
-
-&nbsp;
-
-The Flare stylus is designed to be a delight to hold and use, with a seamless fusion of form and function. The sleek, ergonomic shape fits comfortably in the hand, while the premium materials and construction ensure a smooth, responsive experience on your digital canvas.
-
-&nbsp;
-
-Whether you're a professional designer, a passionate artist, or a curious maker, The Flare is engineered to elevate your creative process. By combining cutting-edge technology with timeless design principles, this stylus offers a truly exceptional tool for your digital workflow.
-
-&nbsp;
-
-## Elevate Your Creativity
-
-&nbsp;
-
-I wanted to experience the joy of a thoughtfully designed instrument that becomes an extension of your own hand. I envision it being made of inset silver inlay, traditional fountain pen resins  and  composite materials used in sailing. It aims to be a joy to hold in the hand and exciting to see on a desk. Express your ideas with precision and elegance.
+It's still a concept, but it has its tagline. Tack Through Your Day.
 
 ## Reference Images
 

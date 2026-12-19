@@ -1,6 +1,6 @@
 ---
-title: "Creating a Custom Lightweight Spyderco Mannix 2 with Custom Scales"
-description: "Creating a Custom Lightweight Spyderco Mannix 2 with Custom Scales - Lightening the Mannix 2 with custom scales to create a personalized, visually appealing, and lightweight everyday carry tool."
+title: "Nothing to Hide"
+description: "Printed replacement scales for my Spyderco Manix 2 that take 15 grams off the knife and come in any color I have loaded."
 pubDate: 2024-08-26T03:19:00.000Z
 datePosted: '2026-03-10'
 author: "Ezra"
@@ -11,47 +11,19 @@ image:
 tags: ["spyderco", "mannix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-mannix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
 ---
 
-# Lightening the Spyderco Mannix 2 with Custom Scales
+Infill is the part of a 3D print nobody's supposed to see, or even know is there. It's the load-bearing walls of the house. Be strategic about where they go and a part can be mostly air and still be strong.
 
 &nbsp;
 
-I've long been fascinated by the engineering and customization possibilities of everyday carry tools. The Spyderco Mannix 2, with its robust construction and capable design, has long been one of my favorite folding knives. However, the stock G10 and stainless steel build resulted in a relatively heavy overall weight, which prompted me to take on a customization project.
+My Spyderco Manix 2 is a favorite and a ponderous one, G10 over stainless steel. I wanted it lighter and I wanted it to last, which is where product design and material science came in handy. I modeled a replacement scale to the factory pattern and used the infill to tune the weight. Then I printed it in translucent filament, so the thing that makes it light is also the ornament.
 
 &nbsp;
 
-## Tackling Two Key Challenges
+Then I kept printing. I have tactical black, tactical red, tactical orange, tactical yellow and tactical gray. There's also a tactical rainbow.
 
 &nbsp;
 
-1. **Aesthetic Customization**: I set out to create a personalized look for my Mannix 2, while maintaining the distinctive scale pattern. This involved experimenting with a variety of materials, colors, and textures to achieve a unique and visually appealing result.
-
-&nbsp;
-
-2. **Weight Reduction**: By thoughtfully selecting and layering different scale materials, I aimed to significantly reduce the overall weight of the knife without compromising its sturdy construction. This would make the Mannix 2 more comfortable and practical for everyday carry.
-
-&nbsp;
-
-## A Layered Approach to Customization
-
-&nbsp;
-
-To achieve these goals, I explored the use of various 3D printing filaments to create custom scales. Through a process of trial and error, I developed a layered approach that not only captured the look I was going for but also substantially lightened the knife.
-
-&nbsp;
-
-The first step was to carefully reverse-engineer the Mannix 2's scale pattern, ensuring a perfect fit for the custom materials. I then sourced and shaped the various materials, carefully layering them to create a visually appealing and functionally optimized scale design.
-
-&nbsp;
-
-## Personalized Aesthetics and Reduced Weight
-
-&nbsp;
-
-The resulting custom scales feature a diverse range of materials, including translucent options that reveal glimpses of the internal structure, as well as more solid, opaque designs. The variety of textures and colors adds a touch of personalization, allowing me to tailor the knife's aesthetics to my own preferences.
-
-&nbsp;
-
-Importantly, the careful selection and layering of these custom materials resulted in a significant weight reduction, making the Mannix 2 much more comfortable and practical for everyday carry. This was a deeply satisfying project, combining my love for pocket knives, engineering, and the joy of customization.
+The knife is 15 grams lighter. It has nothing to hide.
 
 ## Reference Images
 

@@ -1,6 +1,6 @@
 ---
-title: "Kitchen Problems 01: Kicking off a new design project series"
-description: "Kitchen Problems 01: A Discreet Trivets Holder - Solve countertop clutter with a simple magnetic holder that keeps cork trivets organized and accessible near the stove."
+title: "Kitchen Problems 01: The Wandering Trivets"
+description: "A cassette futurist trivet rack that mounts to the side of the fridge with rare-earth magnets."
 pubDate: 2024-09-22T06:04:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,27 +10,11 @@ image:
 tags: ["kitchen-problems", "trivets-holder", "magnetic-storage", "retro-futuristic", "problem-solving", "retro-futuristic-design", "everyday-annoyances", "user-centered-solution", "cooking-workflow", "kitchen-organization", "project"]
 ---
 
-Kitchen Problems 01: A Discreet Trivets Holder
+My cork trivets kept wandering all over the counter while I was cooking. So I made a cassette futurist trivet rack that mounts to the side of the fridge. It uses rare-earth magnets, because I have a magnetic personality.
 
 &nbsp;
 
-As a frequent home cook, I'm all too familiar with the small annoyances that gradually accumulate around the kitchen. One such issue is the storage and accessibility of ubiquitous cork trivets - the same heat-resistant coasters found in many homes. While essential for protecting surfaces from hot cookware, these trivets have a tendency to get lost or scattered, creating clutter on the countertop.
-
-&nbsp;
-
-To address this problem, I devised a simple yet effective magnetic holder that mounts neatly to the side of the refrigerator, just steps away from the stovetop. By leveraging the power of rare-earth magnets, this compact unit allows me to easily retrieve the trivets when needed, then stow them discreetly in the narrow space between the fridge and cabinets when not in use.
-
-&nbsp;
-
-The design process began with basic geometric shapes, inspired by the retro-futuristic aesthetic of cassette futurism. This constraint helped me arrive at a visually understated yet functional solution, one that seamlessly integrates into the kitchen environment without drawing unnecessary attention.
-
-&nbsp;
-
-Practical innovation often arises from observing and addressing the minor frustrations of daily life. By engineering a convenient storage system for these ubiquitous kitchen tools, I've been able to streamline my cooking workflow and maintain a tidier countertop. This project is a testament to the value of designing for the small yet meaningful details that can make a big difference in our routines.
-
-&nbsp;
-
-Looking ahead, I'm eager to apply this problem-solving mindset to other areas of the kitchen, identifying additional opportunities to enhance efficiency and organization. The ability to transform everyday annoyances into elegant, user-centered solutions is a hallmark of great design - one that I hope to continue exploring through future iterations of my "Kitchen Problems" series.
+Contained at last.
 
 ## Reference Images
 

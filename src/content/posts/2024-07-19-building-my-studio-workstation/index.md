@@ -1,6 +1,6 @@
 ---
-title: "Building My Studio Workstation"
-description: "Building My Studio Workstation — The Small Form Factor Beast. Compact 13.4 x 6.7 x 14.1 inch Lian Li A3 chassis, AMD Ryzen 9 7900X3D, 64GB DDR5 at 6000MHz, dual 1TB Crucial Gen4 M.2 SSDs."
+title: "The TARDIS"
+description: "After eight years it was time for a new computer. This one is a small form factor workstation built to fade into the background of the studio."
 pubDate: 2024-07-19T17:47:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,46 +10,33 @@ image:
 tags: ["small-form-factor", "studio-workstation", "amd-ryzen", "ddr5-memory", "nvme-ssd", "nvidia-rtx", "cpu-cooling", "cable-management", "quiet-operation", "high-performance", "project"]
 ---
 
-Building My Studio Workstation — The Small Form Factor Beast
-This one’s been a long time coming. I finally pulled the trigger on a dedicated workstation for the studio, and since I document the things I build here, it felt right to log this one too — even if software and silicon isn’t quite the same as a laser-cut enclosure or a 3D-printed part.
+It was finally time to replace my computer after eight years. The previous one managed to last until the microscopic window after the pandemic when prices came back down to MSRP or below, even for graphics cards and RAM. That was complete luck.
 
 &nbsp;
 
-The constraint I set for myself: keep it small. The Lian Li A3 caught my eye — 13.4 × 6.7 × 14.1 inches, which is genuinely compact for what I was trying to fit inside it. The chassis does a lot of the heavy lifting on airflow if you work with it instead of against it, so component placement mattered from the start.
+I needed a workstation that was just that, an actual workstation. I wanted it as minimal as possible, something that fades into the background of the studio. You don't see it, you don't hear it.
 
 &nbsp;
 
-The Components
-For the processor I went with the AMD Ryzen 9 7900X3D — 12 cores, 3D V-Cache, and no regrets. Paired it with 64GB of DDR5 at 6000MHz, which removes RAM from the list of things I ever need to think about. Storage is a pair of 1TB Crucial Gen4 M.2 SSDs — one for the OS and apps, one for project files and assets.
+It turns out small form factor computers and cases have come a long way, so I shopped around and settled on this combination. The case is 26 liters and there's an RTX 4080 Super in it, so it's bigger on the inside.
 
 &nbsp;
 
-The GPU is an ASUS TUF Gaming RTX 4080, which was the tightest part of the fit. It cleared the case, but barely — exactly enough room for airflow to do its job without any creative modification. Cooling is handled by an NZXT Kraken Elite 360mm AIO on the CPU, with Noctua NF-P12 redux fans rounding out the case airflow.
-Tying it all together on the motherboard side is an MSI MAG B850M Mortar — a solid AM5 mATX board that fits the compact build philosophy without sacrificing connectivity. Power comes from a Corsair 750W Gold ATX 3.0 unit.
+It hasn't let me down yet.
 
 &nbsp;
 
-Cable Management and Fit
-Cable management in a case this size is where you either win or lose the build. Velcro and zip ties throughout, everything routed before the GPU went in. The result is clean enough that I’m not embarrassed to have it on the bench.
+**Build summary**
 
-&nbsp;
-
-The Result
-The machine is quiet, fast, and handles whatever I throw at it — video work, 3D modeling, generative stuff. Mostly it just gets out of the way, which is exactly what a good tool should do.
-
-&nbsp;
-
-Build Summary
-Case: Lian Li A3 (13.4 × 6.7 × 14.1")
-CPU: AMD Ryzen 9 7900X3D (12-core, 3D V-Cache)
-RAM: 64GB DDR5 @ 6000MHz
-Storage: 2× 1TB Crucial Gen4 M.2 SSD
-GPU: ASUS TUF Gaming RTX 4080
-Motherboard: MSI MAG B850M Mortar (AM5 mATX)
-CPU Cooler: NZXT Kraken Elite 360mm AIO
-Case Fans: Noctua NF-P12 redux
-PSU: Corsair 750W Gold ATX 3.0
-
+- Case: Lian Li A3 (13.4 × 6.7 × 14.1")
+- CPU: AMD Ryzen 9 7900X3D (12-core, 3D V-Cache)
+- RAM: 64GB DDR5 @ 6000MHz
+- Storage: 2× 1TB Crucial Gen4 M.2 SSD
+- GPU: ASUS TUF Gaming RTX 4080 Super
+- Motherboard: MSI MAG B850M Mortar (AM5 mATX)
+- CPU cooler: NZXT Kraken Elite 360mm AIO
+- Case fans: Noctua NF-P12 redux
+- PSU: Corsair 750W Gold ATX 3.0
 
 ## Reference Images
 
@@ -96,6 +83,6 @@ PSU: Corsair 750W Gold ATX 3.0
   </figure>
   <figure>
     <img src="/posts/2024-07-19-building-my-studio-workstation/done__4080_super_barely_f.webp" alt="Done! 4080 super barely fits. Used the space perfectly down to the millimeter" />
-    <figcaption>Done! 4080 super barely fits. Used the space perfectly down to the millimeter</figcaption>
+    <figcaption>Done! 4080 Super barely fits. Used the space perfectly down to the millimeter</figcaption>
   </figure>
 </div>

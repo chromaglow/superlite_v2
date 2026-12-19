@@ -1,11 +1,6 @@
 ---
-title: >-
-  From Sketch to Style: Laser-Milled Mondrian Cufflinks, a Triumph of Precision
-  and Passion
-description: >-
-  From Sketch to Style: Laser-Milled Mondrian Cufflinks, a Triumph of Precision
-  and Passion. Combining engineering and art, explore the creation of custom
-  Mondrian-inspired cufflinks through laser-cutting precision.
+title: "Mondrian in Miniature"
+description: "I love Mondrian, and cufflinks of Composition with Red, Blue and Yellow didn't exist. I cut a pair from Lexan, using a laser cutter as a mill."
 pubDate: '2018-07-07T17:48:00.000Z'
 author: Ezra
 type: project
@@ -25,29 +20,23 @@ tags:
   - project
 ---
 
-# Laser-Crafted Mondrian-Inspired Cufflinks: Bridging Engineering and Art
-&nbsp;
-
-As a designer with a passion for user experience and a background in art history, I embarked on a personal project to create a set of custom Mondrian-inspired cufflinks. This journey combined my technical skills with my appreciation for the Bauhaus movement and the iconic work of Piet Mondrian.
+I love Mondrian. His work is beautiful and abstract, and it's obvious to me how it lends itself to being crafted into fine jewelry. Composition with Red, Blue and Yellow is one of my favorites, and I looked at it and saw it tessellated in gemstones right away. Cufflinks like that didn't exist, and I was certainly going to make them.
 
 &nbsp;
 
-The primary challenge in this project was working at an incredibly small scale and harnessing the precision of a laser cutter to meticulously engrave layers of Lexan plastic. Cutting away material with a laser, layer by layer, required a delicate balancing act. Too much power would cause the plastic to melt, while moving too fast would result in insufficient material removal, and going too slow would lead to warping.
+The proper version would be platinum, with each stone custom cut to fit its cell, real jewelry. Past that, stained glass. But I have a laser and I know how to use it, and Lexan is beautiful. From five feet away it's indistinguishable from the real thing, and it makes a functional prototype.
 
 &nbsp;
 
-To overcome these obstacles, I had to fine-tune the laser settings with utmost care, adjusting power, speed, and the depth of each pass to achieve the desired result. It was a meticulous process, demanding patience and a keen eye for detail, but the end product was a testament to the triumph of careful engineering and a deep appreciation for the artistic movement that inspired it.
+I started with a quick sketch, moved it into Fusion, and had to rework the detail for how small they are. Then I used the laser cutter as a mill, which is not what it's for. A laser cuts through a sheet, but by controlling power, speed and the number of passes I could take the plastic down a layer at a time and get each piece to the thickness I needed. The margin is minuscule. Too much power and the plastic melts, too fast and not enough comes off, too slow and the piece warps.
 
 &nbsp;
 
-Through this project, I not only honed my technical skills but also paid homage to the Bauhaus movement and the renowned work of Piet Mondrian. The clean lines, bold colors, and geometric patterns that define Mondrian's iconic style were meticulously recreated in the cufflinks, making them a striking and functional tribute to this artistic legacy.
+I learned a lot working that small. I worked out the exact kerf of the laser so the pieces tension fit together, then assembled them with tweezers and an X-Acto, one infinitesimal panel at a time. The color panels sit at different heights, which sharpens the detail. This felt like watchmaker's work.
 
 &nbsp;
 
-By bridging my engineering expertise with my fascination for art history, I was able to craft a unique and meaningful piece that showcases my technical abilities while reflecting my deep appreciation for the Bauhaus movement and the enduring influence of Piet Mondrian. This project was not just about creating a set of custom cufflinks; it was a personal exploration that allowed me to merge my passions and create a tangible representation of the intersection between engineering and art.
-
-
- 
+Nothing about them was off the cuff.
 
 ## Reference Images
 
@@ -118,7 +107,7 @@ By bridging my engineering expertise with my fascination for art history, I was 
   </figure>
   <figure>
     <img src="/posts/2018-07-07-from-sketch-to-style-laser-milled-mondri/adjusting_fitment_with_xa.webp" alt="Cufflink assembly" />
-    <figcaption>Adjusting fitment with Xacto</figcaption>
+    <figcaption>Adjusting fitment with X-Acto</figcaption>
   </figure>
   <figure>
     <img src="/posts/2018-07-07-from-sketch-to-style-laser-milled-mondri/looking_good_so_far.webp" alt="Cufflink assembly" />

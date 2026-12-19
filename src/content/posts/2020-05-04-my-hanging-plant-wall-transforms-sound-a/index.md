@@ -1,6 +1,6 @@
 ---
-title: "My Hanging Plant Wall Transforms Sound and Style"
-description: "As an audiophile, I've designed a custom, modular plant wall that not only enhances the acoustics of my living space, but also aligns with my aesthetic preferences. The low-maintenance, flexible solution transforms both sound and style."
+title: "A Plant Wall Behind My Stereo"
+description: "A wall of F10 felt behind my stereo that took some of the bounce out of the room, with a universal system for hanging air plants on it."
 pubDate: 2020-05-04T23:15:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,64 +10,23 @@ image:
 tags: ["plant-wall", "acoustics", "modular-design", "low-maintenance", "customization", "felt-backboard", "3d-printed-brackets", "flexible-customization", "modular", "acoustically-optimized", "audio-optimization", "project"]
 ---
 
-# Crafting the Plant Wall: A Modular, Acoustically-Optimized Solution
+I'd wanted a plant wall forever. I would have loved to build a living wall, the kind with felt pockets and a drip system, but it wasn't the best option for where I was living. I'm also a longtime audiophile, and I'd been looking for a while for a way to reduce the reflections off the wall behind my stereo. When my mind cross-pollinated the two, the solution seemed obvious.
 
 &nbsp;
 
-As an audio enthusiast, I've long sought to enhance the acoustics of my living space, but traditional sound-absorbing solutions like hanging rugs just didn't align with my aesthetic preferences. At the same time, I've wanted to incorporate the calming presence of plants into my environment. That's when I decided to design a custom, modular plant wall that would not only look great, but also optimize the acoustics of my room.
+The big challenge on the plant side was finding ones that needed a minimum of water that close to expensive electrical equipment, so I went with air plants. The other was figuring out how to hang it all elegantly. I needed to cover the wall in F10 felt, a dense industrial grade, and I wanted it to go up and come down quickly. Once I had that, there was plenty of room to design accoutrements for it.
 
 &nbsp;
 
-## Identifying the Challenges
+The first ones were retro geometric holders for air plants, held on with magnets. Magnets are one of my favorite materials to work with. Every piece is interchangeable, so I could add one, take one away, move them around, or design something entirely new for the wall whenever I liked.
 
 &nbsp;
 
-The key challenges I faced were threefold:
+I made decent progress in correcting the room. More than anything I learned about sound reflections, and about what felt and varied surfaces can do as opposed to mass loading.
 
 &nbsp;
 
-1. **Low-Maintenance Requirement**: Given the proximity to my stereo setup, I needed a solution that wouldn't require frequent watering or maintenance, as that would be impractical and disruptive.
-
-&nbsp;
-
-2. **Flexibility and Customization**: I wanted to be able to easily rearrange and swap out different plant types to suit my changing preferences and the seasons.
-
-&nbsp;
-
-3. **Acoustic Optimization**: I needed to ensure that the plant wall didn't interfere with the sound quality from my speakers, and ideally, could even improve the acoustics of the space.
-
-&nbsp;
-
-## Designing the Solution
-
-&nbsp;
-
-To address these challenges, I settled on a modular, felt-based plant wall system with magnetic plant holders. Here's how I brought it to life:
-
-&nbsp;
-
-1. **Felt Backboard**: I started by cutting a large panel of industrial-grade F10 felt to cover the wall behind my stereo. This material not only provides a sleek, modern backdrop for the plants, but also acts as an acoustic panel, helping to absorb sound reflections and improve the overall audio quality in the room. The density of the F10 felt was quite impressive for this purpose, making it an ideal choice for my acoustically-optimized setup.
-
-&nbsp;
-
-2. **Customizable Brackets**: I designed and 3D-printed a set of adjustable wall brackets that could be easily mounted onto the felt backboard. These brackets allow me to position the plant holders exactly where I want them, ensuring a visually appealing and functional layout.
-
-&nbsp;
-
-3. **Magnetic Plant Holders**: To achieve the desired flexibility, I crafted a series of magnetic plant holders that can be freely rearranged on the felt backboard. These holders can accommodate a variety of plant types, from succulents to trailing vines, allowing me to mix and match to my heart's content.
-
-&nbsp;
-
-4. **Low-Maintenance Design**: By using the magnetic plant holders, I can easily remove and water the plants off-site, without disrupting the overall setup. This ensures that my green companions remain healthy and vibrant, without adding any extra maintenance tasks to my daily routine.
-
-&nbsp;
-
-## The End Result: A Stunning, Functional, and Acoustically-Optimized Plant Wall
-
-&nbsp;
-
-The final product is a stunning, modular plant wall that not only enhances the aesthetic of my space but also improves the acoustic performance of my audio setup. The felt backboard absorbs sound reflections, while the customizable layout allows me to experiment with different plant arrangements to find the perfect balance of form and function.
-
+The idea of a redux is still growing on me.
 
 ## Reference Images
 
@@ -102,7 +61,7 @@ Plants, flexibility and attractive sound performance enhancer." />
   </figure>
   <figure>
     <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/then_drafting_in_fusion_3.webp" alt="Then drafting in fusion 360" />
-    <figcaption>Then drafting in fusion 360</figcaption>
+    <figcaption>Then drafting in Fusion 360</figcaption>
   </figure>
   <figure>
     <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/cutting_the_first_draft_o.webp" alt="Cutting the first draft of the hanging brackets" />
@@ -114,7 +73,7 @@ Plants, flexibility and attractive sound performance enhancer." />
   </figure>
   <figure>
     <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/recessed_engravings_hold_.webp" alt="Recessed engravings hold thumbtacks that pierce the felt to hang it, and other laser machined recessses hold magnets to keep the front valance in place." />
-    <figcaption>Recessed engravings hold thumbtacks that pierce the felt to hang it, and other laser machined recessses hold magnets to keep the front valance in place.</figcaption>
+    <figcaption>Recessed engravings hold thumbtacks that pierce the felt to hang it, and other laser machined recesses hold magnets to keep the front valance in place.</figcaption>
   </figure>
   <figure>
     <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/needs_just_a_few_toleranc.webp" alt="Needs just a few tolerance adjustments" />

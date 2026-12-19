@@ -1,6 +1,6 @@
 ---
-title: "The Secrets of the Human Brain: A Captivating DIY 3D Printing Project"
-description: "Uncover the secrets of the human brain with a captivating DIY 3D printing project, translating medical imaging data into tangible models. Explore the intricacies of this elusive organ through an immersive, hands-on adventure."
+title: "I Guess This Is Me"
+description: "Holding your brain in your hands isn't something you normally live to talk about. I turned an old MRI scan into a 3D print and did it anyway."
 pubDate: 2024-09-15T01:48:00.000Z
 datePosted: '2026-03-04'
 author: "Ezra"
@@ -11,47 +11,27 @@ image:
 tags: ["3d-printing", "brain", "diy", "medical-imaging", "neuroscience", "segmentation", "mri", "human-brain", "3d-slicer", "stl-file", "3d-printer", "human-body", "abstract-to-tangible", "diy-3d-printing", "3d-modeling", "brain-segmentation", "tangible-representation", "body-exploration", "project"]
 ---
 
-# Exploring the Intricacies of the Human Brain: A DIY 3D Printing Adventure
+Holding your brain in your hands isn't something you normally live to talk about.
 
 &nbsp;
 
-## Uncovering the Untouchable
+I'm a neophile, and most of my education has been a side effect of wanting to do juvenile things properly. Medical imaging is the latest subject I picked up that way.
 
 &nbsp;
 
-This project began with a simple yet captivating idea: to touch the untouchable. The notion of interacting with one's own brain, the very essence of our consciousness, was both alluring and humbling. Armed with an old MRI scan and a spirit of curiosity, I embarked on a journey to bring this elusive organ into the tangible realm.
+The seed was a casual conversation with a friend at Philips, who mentioned that MRI data is essentially a cloud of data points and can go into CAD programs. I already had the discs from my own scans at home, because I'd been curious to look through them. I had the data and I had 3D printers, and all that was left was working out the path between them.
 
 &nbsp;
 
-## Translating Medical Imaging Data into 3D Models
+I used a research tool called 3D Slicer to load the data and explore the volumes. That's where I learned segmentation, the technique researchers use to separate one part from everything around it. It took dogged dedication, and along the way I learned to pull out everything from my vascular connections to my optic nerves. The goal was the brain, and when I finally had it alone on the screen I was looking at a digital me.
 
 &nbsp;
 
-Medical imaging data, such as MRI and CT scans, is essentially a cloud of data points that can be fed into CAD (Computer-Aided Design) programs. By leveraging a research tool called 3D Slicer, I learned to load this data, explore the different volumes, and delve into the intricate process of segmentation.
+I exported it as an STL file and printed it. Then I held an exact copy of the thing that contains my consciousness. It was wild. It's as close as anyone gets to meeting themselves.
 
 &nbsp;
 
-Segmentation, a powerful technique used by researchers, allows you to isolate and examine specific components of the brain, be it bone, arteries, or neural tissue. This step-by-step process enabled me to extract the necessary information and export it as an STL file, a format compatible with 3D printing.
-
-&nbsp;
-
-## Bringing the Brain to Life
-
-&nbsp;
-
-With the STL file in hand, I was able to import the data into my 3D printer and bring my brain to life. The experience of holding a physical representation of this incredible organ was nothing short of awe-inspiring. It humanized the scale and complexity of the brain, allowing me to truly grasp the sheer number of neurons and connections that make up the very essence of our being.
-
-&nbsp;
-
-## Bridging the Gap Between the Tangible and the Intangible
-
-&nbsp;
-
-This project was driven by a deep fascination with the human body and a desire to understand the world around us. By translating the intangible into the tangible, I was able to bridge the gap between the abstract concept of the brain and the visceral experience of holding it in my hands.
-
-&nbsp;
-
-The process of 3D printing my own brain not only satisfied my childlike curiosity but also provided a unique opportunity to confront the realities of our mortality and the incredible complexity of the human mind. It is a testament to the power of scientific exploration and the boundless potential of technology to enhance our understanding of the world we inhabit.
+I finally got it out of my head.
 
 ## Reference Images
 

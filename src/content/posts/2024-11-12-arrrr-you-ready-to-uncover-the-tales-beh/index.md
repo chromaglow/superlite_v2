@@ -1,11 +1,6 @@
 ---
-title: >-
-  Arrrr You Ready to Uncover the Tales Behind Your Drinks? The Pirate Coaster
-  Project Awaits
-description: >-
-  The Pirate Coaster Project: Preserving history one drink at a time. Explore
-  the stories behind iconic pirate flags with this unique coaster set that
-  blends style and substance.
+title: "Coaster Baron"
+description: "Give a maker a laser cutter and everything looks like a coaster. Mine are etched with pirate flags and hide a pull-out with each flag's history."
 pubDate: '2024-11-12T23:44:00.000Z'
 author: Ezra
 type: project
@@ -30,23 +25,19 @@ tags:
   - project
 ---
 
-The Pirate Coaster Project: Preserving History One Drink at a Time
+Give someone a hammer and everything looks like a nail. Give a maker a laser cutter and everything looks like a coaster. Anyone who's been to a Maker Faire has experienced the shared maker delusion, that one day each of us will become a coaster baron. I'm no exception.
 
 &nbsp;
 
-Pirate history has long captured the public imagination, inspiring countless tales of swashbuckling adventure. Yet these legends often obscure the complex realities of life on the high seas. This coaster set aims to change that, offering a unique blend of style and substance that brings the past to life.
+I'd already been maker incepted with coasters when curiosity led me to pirate vexillology, the study of their flags. There was no single Jolly Roger. The flags are all different, each with an idiosyncratic history.
 
 &nbsp;
 
-At the heart of the project are the coasters themselves, laser-etched with historically accurate pirate flags. Crafted from layered wood, each coaster conceals a hidden pull-out section that delves into the fascinating history of the corresponding flag. This clever design allows users to explore the stories behind these iconic symbols, transforming a simple household item into a portal to the golden age of piracy.
+I wanted the world to see real pirate flags. But when drinks are in hand, people tend to forget things. Instead of putting the information on the coaster bottom, I made a hidden pull-out with each flag's history, like treasure. Much more on brand for pirates.
 
 &nbsp;
 
-The Pirate Coaster Project encourages users to engage with the past in a tangible, memorable way. Rather than presenting dry historical facts, the pullout sections offer concise, engaging narratives that illuminate the diverse motivations, cultures, and experiences of real-life pirates. This approach not only satisfies our natural curiosity about these legendary figures but also sheds light on the complex social and economic factors that shaped the era.
-
-&nbsp;
-
-The laser-etching technique produces remarkably crisp, detailed depictions of the pirate flags, while the multi-layered wooden construction lends a sense of heft and quality. This blend of form and function elevates the coasters from mere novelty items to functional works of art, destined to become conversation pieces in any home or office.
+Arrrrrrr you ready to not leave rings on the furniture?
 
 ## Reference Images
 
