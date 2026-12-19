@@ -11,19 +11,15 @@ image:
 tags: ["spyderco", "mannix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-mannix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
 ---
 
-Infill is the part of a 3D print nobody’s supposed to see, or even know is there. It’s the load-bearing walls of the house. Be strategic about where they go and a part can be mostly air and still be strong.
+Infill is the part of a 3D print nobody’s supposed to know is there. It’s internal structure holding the house up. This was the first time I worked on a project where the goal was to maximize it to  be a weight reducing feature and an aesthetic choice.
 
 &nbsp;
 
-My Spyderco Manix 2 is a favorite and a ponderous one, G10 over stainless steel. I wanted it lighter and I wanted it to last, which is where product design and material science came in handy. I modeled a replacement scale to the factory pattern and used the infill to tune the weight. Then I printed it in translucent filament, so the thing that makes it light is also the ornament.
+My Spyderco Manix 2 is one of my favorites. It’s tough as nails, with G10 scales over stainless steel. It’s also heavy as hell and I wanted to make it lighter. I reverse engineered and modeled a replacement scale so I could print some new ones. I used the infill percentage and pattern to tune the weight. While experimenting I realized I could use the infill pattern as ornamentation by making the top layers translucent filament to reveal the insides.
 
 &nbsp;
 
-Then I kept printing. I have tactical black, tactical red, tactical orange, tactical yellow and tactical gray. There’s also a tactical rainbow.
-
-&nbsp;
-
-The knife is 15 grams lighter.
+I now have many many versions, a pattern and color for every day of the week and holiday. I may have invented the color “tactical rainbow” and made my knife 15 grams lighter.
 
 ## Reference Images
 

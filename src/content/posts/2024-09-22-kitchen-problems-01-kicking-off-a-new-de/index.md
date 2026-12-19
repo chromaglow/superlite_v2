@@ -10,7 +10,7 @@ image:
 tags: ["kitchen-problems", "trivets-holder", "magnetic-storage", "retro-futuristic", "problem-solving", "retro-futuristic-design", "everyday-annoyances", "user-centered-solution", "cooking-workflow", "kitchen-organization", "project"]
 ---
 
-My cork trivets kept wandering all over the counter while I was cooking. So I made a cassette futurist trivet rack that mounts to the side of the fridge. It uses rare-earth magnets, because I have a magnetic personality.
+My cork trivets kept wandering all over the counter while I was cooking. So I made a cassette futurist trivet rack that mounts to the side of the fridge. I have a hard time resisting magnets in my work.
 
 ## Reference Images
 

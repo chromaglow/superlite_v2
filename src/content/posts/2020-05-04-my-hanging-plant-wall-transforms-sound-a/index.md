@@ -10,19 +10,19 @@ image:
 tags: ["plant-wall", "acoustics", "modular-design", "low-maintenance", "customization", "felt-backboard", "3d-printed-brackets", "flexible-customization", "modular", "acoustically-optimized", "audio-optimization", "project"]
 ---
 
-I’d wanted a plant wall forever. I would have loved to build a living wall, the kind with felt pockets and a drip system, but it wasn’t the best option for where I was living. I’m also a longtime audiophile, and I’d been looking for a while for a way to reduce the reflections off the wall behind my stereo. So I put the two together.
+I wanted a plant wall forever. It would have been awesome to build a living wall, the kind with felt pockets and a drip system, but it wasn’t the best option for where I was living. I’m also a longtime audiophile with a keen interest in learning to tune a room’s sound footprint. One day these two interests got lunch together and it was a perfect fit.
 
 &nbsp;
 
-The big challenge on the plant side was finding ones that needed a minimum of water that close to expensive electrical equipment, so I went with air plants. The other was figuring out how to hang it all elegantly. I needed to cover the wall in F10 felt, a dense industrial grade, and I wanted it to go up and come down quickly. Once I had that, there was plenty of room to design accoutrements for it.
+Finding plants that needed a minimum of water so close to expensive electrical equipment was a challenge until I discovered air plants. The other big challenge was designing an elegant hanging system for the felt. I wanted to cover most of a wall with F10 felt, a dense industrial grade. I created a fabric agnostic hanging system with magnetic valances.
 
 &nbsp;
 
-The first ones were retro geometric holders for air plants, held on with magnets. Magnets are one of my favorite materials to work with. Every piece is interchangeable, so I could add one, take one away, move them around, or design something entirely new for the wall whenever I liked.
+The first holders for the air plants were retro geometric and attached to the felt backing with magnets. Every piece is interchangeable, so I could add one, take one away, move them around, or design something entirely new for the wall whenever I liked.
 
 &nbsp;
 
-I made decent progress in correcting the room. More than anything I learned about sound reflections, and about what felt and varied surfaces can do as opposed to mass loading.
+I made decent progress in correcting the room and learned about sound reflections.
 
 ## Reference Images
 

@@ -11,11 +11,11 @@ image:
 tags: ["hands-free", "workbench", "waste-collector", "custom-trash-bin", "design-process", "iterative-design", "workspace-organization", "productivity-enhancement", "project"]
 ---
 
-The contradiction of the maker world is that you make things yourself to get them exactly how you want them, and to save time, money or materials, and the waste from doing it piles up right in front of you. People assume it’s a tiny and trivial amount. Support removal, infill, backing paper, the offcuts from building a jig, it all accretes into a drift of detritus on the bench.
+The contradiction of the maker world is that you often make things yourself to save time, money or materials. Turns out getting things to be exactly the way you want them creates quite a bit of waste and it piles up right in front of you. People assume it’s a tiny and trivial amount. Support removal, infill, backing paper, the offcuts from building a jig, it all accretes into a drift of detritus on the bench.
 
 &nbsp;
 
-So I needed a workbench waste bin. Space is at a perpetual premium in my prototype lab. It had to have a minimal footprint with enough capacity to corral the clutter, and those two fight each other. For easy access and quick cleanup, I designed a bin that slots over the edge of the desk. The mess never gets to build up, I sweep errant material straight in as I pull supports or clean up a part.
+Space is at a perpetual premium in my prototype lab. So I needed a workbench waste bin with a minimal footprint and enough capacity to corral the clutter.  For easy access and quick cleanup, I designed a bin that slots over the edge of the desk. The mess never gets to build up, I sweep errant material straight in as I pull supports or clean up a part.
 
 &nbsp;
 

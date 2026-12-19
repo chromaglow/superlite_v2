@@ -19,15 +19,11 @@ tags:
   - project
 ---
 
-I pay attention to the air in my lab, because nearly everything I work with puts something into it. 3D printing and epoxy give off vapors that are terrible for you. Cyanoacrylate accelerator is harmless by comparison, but it has a singularly saccharine smell that hangs around. Then there’s solder, and paint drying. And amongst other still undelivered features, the Glowforge isn’t airtight.
+Air quality in my lab is important because nearly everything I work with will kill you. 3D printing and epoxy give off vapors that are terrible for you. Cyanoacrylate accelerator is harmless by comparison, but it has a singularly saccharine smell that hangs around. Then there’s solder, laser cutting, paint drying etc.
 
 &nbsp;
 
-I was already using an inline exhaust fan and looking for a more effective way to use it. While I was at it, I made it look good. I designed an enclosure that mounts over the back of my desk, with two individually controllable gates for air intake. The large one underneath collects generally from the room, and the smaller one above is for focused extraction at the desktop.
-
-&nbsp;
-
-It gave me peace of mind, and I could watch the numbers on my particulate meters go up and down.
+I was  looking for a more effective way to use my inline exhaust fans. For the fix I designed an enclosure that mounts over the back of my desk, with two individually controllable gates for air intake. The large one underneath collects generally from the room, and the smaller one above is for focused desktop extraction.
 
 ## Reference Images
 

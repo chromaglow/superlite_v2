@@ -11,19 +11,19 @@ tags:
   - project
 ---
 
-I have a predilection for pocket knives. I collect EDC, and it’s a carefully curated collection of the knives I find particularly pleasing to the senses. Often collections like this sit in a drawer where they’re not appreciated. I wanted to find space for mine in the lab, where I could admire it every day.
+I have a carefully curated collection of EDC pocket knives. Often collections like this sit in a drawer or hidden away unappreciated. I wanted to find space for mine in the lab, where I could admire it every day so I decided to build a display case.
 
 &nbsp;
 
-So I built a display case. I started with a shadow box frame from the discount store and removed the glass. I replaced the backboard with 20 gauge cold rolled steel and designed magnetic holders for each knife, so I can arrange and rearrange where every knife sits on the backboard.
+I started with a shadow box frame from the discount store and removed the glass. I replaced the backboard with 20 gauge cold rolled steel.  I designed a universal magnetic holder for the knives, so I can arrange and rearrange where every knife sits on the backboard.
 
 &nbsp;
 
-I needed one holder design small and elegant enough, and versatile enough, to hold every knife in the collection. I started with sketches, moved to cardboard models to test the form, then tested magnets to find the size strong enough to hold. I built the final holders from layers of walnut ply with the magnet hidden inside, finished them in shellac, and put cork on the back so they don’t scratch the backboard.
+I started with sketches, moved to cardboard models, then tested magnets to find the size strong enough to hold the heaviest knife. I built the final holders from layers of walnut ply with the magnet hidden inside and finished them in shellac. I added cork on the backing so they don’t scratch the backboard.
 
 &nbsp;
 
-Then I gilded the backboard in gold leaf. I wanted the case to feel special, with the haloed, numinous glow of a reliquary. Under the museum light the gold reflects back over the whole collection.
+I gilded the backboard in gold leaf for extra effect. I wanted the case to feel special, with a numinous golden glow. The museum light I mounted above it beautifully reflects back golden light reminiscent of a reliquary.
 
 ## Reference Images
 

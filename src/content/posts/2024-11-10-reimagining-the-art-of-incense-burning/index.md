@@ -11,15 +11,15 @@ image:
 tags: ["modernizing-art-incense-burning", "contemporary-incense-burner", "incense-burning-experience", "incense-combustion", "wall-mounted-incense-burner", "minimalist-design", "optimizing-incense-burning", "material-upgrade", "modernizing", "incense-burning", "contemporary-design", "functional-design", "iterative-design", "project"]
 ---
 
-My taste runs modern and brutalist. There are a lot of things in the world I’d like to own where every version I can find is tacky. This is my incense burner.
+My taste runs modern and brutalist. There are many things in the world I’d like to own if every version were not tacky. This is my incense burner.
 
 &nbsp;
 
-I wanted it minimal and efficient, with one striking flourish, burning the stick upside down. It works, but it burns through the incense too fast, and that’s not what I wanted. The next version will burn differently.
+I wanted it minimal and efficient, with a striking flourish. Burning the stick upside down was going to be my WOW factor.  It works, but it burns through the incense needlessly fast. I have ideas for the next iteration to play with the concept to make this striking and functional.
 
 &nbsp;
 
-V13 is a simple soft square that mounts on the wall. Nobody knows the storage is there. The hollow interior conceals the incense, a lighter compartment and a removable ash tray, so the form becomes the function. I think it’s good design because it’s as little design as possible.
+V13 is a simple soft square that mounts on the wall. Nobody knows the storage is there. The hollow interior conceals the incense, a lighter compartment and a removable ash tray, so the form becomes the function.
 
 &nbsp;
 

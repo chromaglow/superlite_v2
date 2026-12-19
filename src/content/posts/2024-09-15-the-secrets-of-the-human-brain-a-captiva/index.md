@@ -15,19 +15,19 @@ Holding your brain in your hands isn’t something you normally live to talk abo
 
 &nbsp;
 
-I’m a neophile, and most of my education has been a side effect of wanting to do juvenile things properly. Medical imaging is the latest subject I picked up that way.
+I’m a neophile, and most of my education has been a side effect of wanting to do things just for fun. Medical imaging is one of the subjects I picked up that way.
 
 &nbsp;
 
-The seed was a casual conversation with a friend at Philips, who mentioned that MRI data is essentially a cloud of data points and can go into CAD programs. I already had the discs from my own scans at home, because I’d been curious to look through them. I had the data and I had 3D printers, and all that was left was working out the path between them.
+The seed was a casual conversation with a friend at Philips, who mentioned that MRI data is essentially a cloud of data points and can go into CAD programs. I had the data at home already and I had 3D printers. All that was left was working out the path between them.
 
 &nbsp;
 
-I used a research tool called 3D Slicer to load the data and explore the volumes. That’s where I learned segmentation, the technique researchers use to separate one part from everything around it. It took dogged dedication, and along the way I learned to pull out everything from my vascular connections to my optic nerves. The goal was the brain, and when I finally had it alone on the screen I was looking at a digital me.
+I used a research tool called 3D Slicer to load the data and explore the volumes. That’s where I learned segmentation, the technique researchers use to separate one part from everything around it. It took dogged dedication, and along the way I learned to isolate everything from vascular connections to optic nerves.  Eventually I arrived at my goal and managed to create a file of just my brain.
 
 &nbsp;
 
-I exported it as an STL file and printed it. Then I held an exact copy of the thing that contains my consciousness. It was wild. It’s as close as anyone gets to meeting themselves.
+I exported it as an STL file and printed it. It was a bit wild the first time holding an exact copy of the thing that contains my current consciousness. I think this is as close as anyone gets to meeting themselves.
 
 ## Reference Images
 
