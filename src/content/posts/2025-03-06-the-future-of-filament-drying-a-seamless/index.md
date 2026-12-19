@@ -1,9 +1,6 @@
 ---
-title: 'The Future of Filament Drying: A Seamless, Efficient Solution'
-description: >-
-  The Future of Filament Drying: A Seamless, Efficient Solution. Leverage
-  existing heat sources to create a custom drying system that addresses filament
-  moisture issues in the Bambu Lab printer ecosystem.
+title: "No Partial Credit"
+description: "Bambu's AMS had no dryer, so I piped an external one into it. Making an adapter fit someone else's injection-molded parts took about 15 tries."
 pubDate: '2025-03-06T12:33:00.000Z'
 datePosted: '2026-03-10'
 author: Ezra
@@ -29,32 +26,11 @@ tags:
   - project
 ---
 
-# A Custom Filament Dryer for the P1S
+If necessity is the mother of invention, then I'd say play is the father, and this project had both parents.
 
 &nbsp;
 
-Wet filament is one of those problems that just quietly ruins prints. Stringing, popping, bad layer adhesion, failed runs, it all traces back to moisture in the filament and it's annoying because Bambu Lab still hasn't built a real solution for it into the AMS (at the time of writing this). So I made one.
-
-&nbsp;
-
-The idea was pretty straightforward. I already had a Creality filament dryer, which has a heating element and a fan and puts out warm dry exhaust. The AMS is sitting right there taking in filament. What if I just routed the dryer's exhaust directly into the AMS intake so the filament is getting dried continuously as it feeds into the printer? No new heat source, no added electronics, just redirecting what's already there.
-
-&nbsp;
-
-The problem is these two products were never meant to talk to each other. Different companies, totally different geometries, no shared standard for anything. So I had to figure out the exact profiles of both units and design parts that would bridge them cleanly.
-
-&nbsp;
-
-I started with cardboard and blue tape, just making physical templates that captured the actual shapes, the angles, the screw boss locations, where the edges register. Once I had templates that actually matched the real parts I translated those into CAD and started printing.
-
-&nbsp;
-
-The final assembly is three pieces that clip onto the dryer exhaust, with a flexible insulated duct running from there into the AMS. Getting the cleat geometry right took about 15 iterations. Sub-millimeter adjustments each time until the parts seated flush with no wobble and no play against the factory edges.
-
-&nbsp;
-
-That's the part I actually enjoyed most about this one. Injection molded consumer parts don't have published tolerances, you're reverse engineering them by hand and the fit either works or it doesn't. There's no partial credit.
-
+The necessity was that Bambu's AMS had no dryer, and I already owned an external one. Following the maker tradition of working forty hours to save fifty dollars, I resolved to make a custom adapter between my Creality filament dryer and my Bambu AMS. The play was getting it to fit, and it was devilishly hard. They needed to join together as if they came from the same factory. It was an exercise in old-school reverse engineering. Measure, copy, print, iterate. A fit either works or it doesn't, and it took about 15 tries before mine did.
 
 ## Reference Images
 
@@ -89,7 +65,7 @@ That's the part I actually enjoyed most about this one. Injection molded consume
   </figure>
   <figure>
     <img src="/posts/2025-03-06-the-future-of-filament-drying-a-seamless/photo_2024_12_14_10_48_41.webp" alt="photo_2024-12-14_10-48-41" />
-    <figcaption>5v</figcaption>
+    <figcaption>5V</figcaption>
   </figure>
   <figure>
     <img src="/posts/2025-03-06-the-future-of-filament-drying-a-seamless/photo_2024_12_14_13_19_52.webp" alt="photo_2024-12-14_13-19-52" />
@@ -125,7 +101,7 @@ That's the part I actually enjoyed most about this one. Injection molded consume
   </figure>
   <figure>
     <img src="/posts/2025-03-06-the-future-of-filament-drying-a-seamless/pxl_20241112_225834607.webp" alt="PXL_20241112_225834607" />
-    <figcaption>Its All In The Details</figcaption>
+    <figcaption>It's All In The Details</figcaption>
   </figure>
   <figure>
     <img src="/posts/2025-03-06-the-future-of-filament-drying-a-seamless/pxl_20241112_230924988.webp" alt="PXL_20241112_230924988" />
