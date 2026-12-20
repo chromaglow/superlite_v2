@@ -1,6 +1,6 @@
 # Ezra Shively Stjärna Portfolio
 
-[![Deploy to GitHub Pages](https://github.com/chromaglow/superlite/actions/workflows/deploy.yml/badge.svg)](https://github.com/chromaglow/superlite/actions/workflows/deploy.yml)
+[![Deploy to GitHub Pages](https://github.com/ezrashivelystjarna/superlite/actions/workflows/deploy.yml/badge.svg)](https://github.com/ezrashivelystjarna/superlite/actions/workflows/deploy.yml)
 
 > A minimal, modern portfolio website for process engineering and product design work.
 
@@ -120,7 +120,7 @@ Static projects can still be added via `src/config.ts` in the `projects` array.
 
 ## Desktop Publishing Tool
 
-Content is authored and published via [superlite-autoblog](https://github.com/chromaglow/superlite-autoblog) — an Electron desktop app with a 6-step wizard, AI content generation (Claude API), Imgur scraping, image optimization, and Git push integration.
+Content is authored and published via [superlite-autoblog](https://github.com/ezrashivelystjarna/superlite-autoblog) — an Electron desktop app with a 6-step wizard, AI content generation (Claude API), Imgur scraping, image optimization, and Git push integration.
 
 ## Credits
 

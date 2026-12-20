@@ -1,6 +1,6 @@
 # Work With Me — Consulting Page
 
-**Project:** Add a `/work-with-me` consulting page to chromaglow.github.io/superlite_v2
+**Project:** Add a `/work-with-me` consulting page to ezrashively.com
 **Milestone:** v1.0 — Launch
 **Last updated:** 2026-06-06 after initialization
 
@@ -61,7 +61,7 @@ Anyone who gets the link — startup founders, business owners, Amazon sellers, 
 - **Styling:** Tailwind CSS v4, Inter font, #000000 background
 - **Layout pattern:** `Layout.astro` wrapper, `max-w-2xl mx-auto px-6` sections
 - **Content pattern:** Config-driven (`config.ts`) — page content lives in config, not inline in .astro file
-- **Deployment:** GitHub Pages at `chromaglow.github.io/superlite_v2` — `npm run build && git push`
+- **Deployment:** GitHub Pages at `ezrashively.com` — `npm run build && git push`
 - **Base path:** `/superlite_v2/` (all asset/nav links use this prefix)
 - **New files needed:**
   - `src/pages/work-with-me.astro`

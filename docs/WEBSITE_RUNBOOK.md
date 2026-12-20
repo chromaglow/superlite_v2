@@ -126,7 +126,7 @@ The site is deployed via **GitHub Actions**.
     git push
     ```
 2.  **Wait:** GitHub Actions will auto-build.
-3.  **Verify:** Check `https://chromaglow.github.io/superlite_v2/` in ~2 minutes.
+3.  **Verify:** Check `https://ezrashively.com/` in ~2 minutes.
 
 **Config Location:** `.github/workflows/deploy.yml`
 

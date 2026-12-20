@@ -51,7 +51,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     title: "GitHub",
-    url: "https://github.com/chromaglow",
+    url: "https://github.com/ezrashivelystjarna",
     icon: "mdi:github",
     external: true,
   },
