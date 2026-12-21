@@ -56,8 +56,10 @@
 ```powershell
 git clone <REPO_URL>
 cd superlite_v2
-npm install
+npm ci
 ```
+
+`npm ci` installs exactly what `package-lock.json` pins. If it refuses because the lock is out of step, run `npm install --package-lock-only` and commit the lock.
 
 ### Run Dev Server
 ```powershell

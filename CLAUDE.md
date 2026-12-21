@@ -107,7 +107,7 @@ Key design decisions from the mockup:
 - **All page content** lives in `src/config.ts` exports — never hardcoded in `.astro` files
 - **Types** in `src/types/config.ts` — follow existing patterns (`AboutPageContent`, `ResumeItem`)
 - **Base path** is `/` (none). The site moved to ezrashively.com on 2026-06-10; never add `/superlite_v2/` to URLs or asset references
-- **Deploy**: `npm run build` then `git push` — GitHub Actions handles the rest. Vercel is NOT connected.
+- **Deploy**: `npm ci`, `npm run build` (0 errors from `astro check`), then `git push` — GitHub Actions handles the rest, live in about 1.5 minutes. Push only with Ezra's yes. Vercel is NOT connected. Current state and gotchas: `HANDOFF.md`.
 - **Layout.astro** wraps all existing pages — `/work-with-me` uses its own standalone layout (no Layout.astro, no nav bar by design)
 - `WorkWithMePageContent` type uses `opening: string[]` (array of beats) and `services: ServiceItem[]`
 

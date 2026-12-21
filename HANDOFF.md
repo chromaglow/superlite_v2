@@ -1,10 +1,38 @@
 # Session Handoff — superlite_v2
 
-**Last updated:** 2026-06-07
-**Project:** `C:\Users\ezras\OneDrive\Documents\work\GitHub\superlite_v2`
+**Last updated:** 2026-12-21
+**Project:** `C:\dev\GitHub\superlite_v2` (GitHub `ezrashivelystjarna/superlite_v2`, live at https://ezrashively.com)
 **Read this first when resuming.**
 
+## Where things stand (2026-12-21)
+
+- **Live and level with `main` at `8898ac4`.** The last two pushes: the brain-print Lab post (`cc5773b`) and the lock-file fix (`8898ac4`). Both deployed green.
+- **Every push to `main` goes live** through GitHub Actions to GitHub Pages in about 1.5 minutes. Push only with Ezra's yes.
+- **Post text is written in Ezra's tool, Autoblog MCP** (`C:\dev\GitHub\autoblog-mcp`). Its Lab publish (`docs/LAB-PUBLISH.md` there) writes the post folder here, builds and pushes. All 25 Lab posts and the Valentine post are in his voice (Dec 2026). This repo is the source of truth for live post text.
+- **The facts record** in Autoblog MCP lists what on this site still differs from his checked facts. Run `node scripts/facts.mjs list` there. For this site it's mainly the resume PDF: the NU Research title and dates.
+- `_for-ezra/` in this folder is untracked on purpose: Ezra's own working files. Leave it out of commits.
+
+## Build and check
+
+```powershell
+npm ci
+npm run build
+```
+
+- `npm ci` must pass: `package-lock.json` has to stay in step with `package.json`. When it breaks, run `npm install --package-lock-only`, check what moved, and commit only the lock.
+- `npm run build` runs `astro check` (must show 0 errors) and then `astro build` (34 pages as of 2026-12-21).
+- To compare a build with the live one, diff `dist/` page by page, ignoring the hashed `/_astro/` file names.
+
+## Gotchas
+
+- **CI runs `npm install`, not `npm ci`** (`.github/workflows/deploy.yml`). The live build can still pick newer versions than the lock. Switching it to `npm ci` is a one-line change, but it changes the live deploy, so it waits for Ezra's yes.
+- **No `/superlite_v2/` base path.** The site moved to the domain root on 2026-06-10.
+- **Work in a git worktree** for anything that might sit unpushed, so `main` and `_for-ezra/` stay untouched.
+- **Fresh domains:** don't look up a new subdomain from Ezra's PC before its DNS record exists. His provider caches the miss.
+
 ---
+
+## Earlier handoff (2026-06-07)
 
 ## Current State of the Site
 
