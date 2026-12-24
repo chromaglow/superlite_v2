@@ -187,7 +187,7 @@ Applies to: nav links, menu button, menu links and menu icons (.6); About resume
 | 52 | Paragraph, no class | 255; 16 / 24, 400 | `text`; `body` |
 | 55 | `text-sm opacity-60` | 153; 14 / 20, 400 | `muted`; `body-sm` |
 | 55 | Link inside it: `underline hover:opacity-100` | 153, underline 153, no hover change | inherits; delete the hover class |
-| 64, 69, 73, 77, 81, 85 | `text-2xl font-bold` figures | 255; 24 / 32, 700 | `text`; `metric` |
+| 65, 69, 73, 77, 81, 85 | `text-2xl font-bold` figures | 255; 24 / 32, 700 | `text`; `metric` |
 | 66, 70, 74, 78, 82, 86 | `text-xs opacity-60` | 153; 12 / 16, 400 | `muted`; `caption` |
 | 91 | `h2`, no type class | 255; 16 / 24, 400 | `text`; `body` |
 | 108 | `opacity-60` date | 153; 16 / 24, 400 | `muted`; `body` |
