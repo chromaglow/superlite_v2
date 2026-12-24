@@ -33,7 +33,6 @@ Post dates come from the build's time zone. GitHub builds in UTC; a build on a c
 
 | Id | What | Note |
 |---|---|---|
-| `superlitev2-12f381` | Pugs page: the "Call or Text" button words are white on white | Old fault, kept so the look matches. Fix next |
 | `superlitev2-6a92a7.18` | A light look prints the About page without the logo | Not seen with today's dark look |
 
 ## Known limits

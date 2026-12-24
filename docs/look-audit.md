@@ -20,7 +20,7 @@ This is the list the Fournée rebuild works from. It covers every colour, opacit
 | The slate behind Lab images uses `progress-track` ("the empty part of a progress bar") | It shows only until a picture loads. It is slightly blue, so no mix of the grays can make it |
 | `border` is `#333333` | Every other thin line is an exact mix of it |
 | Contact box edges use `text`, not `border` | They are pure white today. `border-opacity-30` does nothing |
-| The unreadable Pugs button text stays | Existing behaviour. One variable, `--site-pugs-call-text`, fixes it later |
+| The unreadable Pugs button text stays | Existing behaviour. Fixed December 24: the words now use `button-text` |
 
 ## 1. Recipe values
 

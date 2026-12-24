@@ -25,7 +25,6 @@
   --site-post-text: var(--fr-text);
   --site-post-link: var(--fr-text);
   --site-box-line: var(--fr-text);
-  --site-pugs-call-text: var(--fr-button);
 }
 
 :root {

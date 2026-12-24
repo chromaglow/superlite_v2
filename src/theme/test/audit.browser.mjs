@@ -14,7 +14,7 @@ const DARK = {
   "--fr-button": 255, "--fr-button-text": 0, "--fr-progress-track": [54, 65, 83], "--fr-accent": [142, 197, 255], "--fr-accent-text": [142, 197, 255],
   "--site-line-faint": 25.5, "--site-line-quiet": 30.6, "--site-line-soft": 61.2, "--site-line-soft-hover": 76.5,
   "--site-tip-bg": 51, "--site-scrim": [0, 0, 0, 0.9],
-  "--site-post-text": 255, "--site-post-link": 255, "--site-box-line": 255, "--site-pugs-call-text": 255,
+  "--site-post-text": 255, "--site-post-link": 255, "--site-box-line": 255,
 };
 // Quiet text is see-through, so it is measured as seen on its ground: the page, or a panel.
 const PAGE_TEXT = { "--site-text-secondary": 204, "--site-text-muted": 153, "--site-text-soft": 178.5, "--site-text-faint": 127.5, "--site-text-ghost": 76.5 };
