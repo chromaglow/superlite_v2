@@ -91,7 +91,7 @@ try {
     await page.waitForSelector('.la-open');
     assert.equal(await page.evaluate(() => document.documentElement.dataset.theme), mode);
     const draftBefore = await role(page, wears);
-    if (!(await page.locator('.la-drawer').isVisible())) await page.click('.la-open');
+    if (name === 'home') await page.click('.la-open');   // on the next pages it opens again by itself
     await ready(page);
     assert.match(await page.locator('[data-where]').textContent(), /This is the practice copy, not the live site/);
     const loaded = await page.evaluate(async () => {
@@ -212,7 +212,60 @@ try {
   assert.equal(admin.github.head(), head);
   console.log('ok  a stale page is refused, and says so');
 
-  problems.splice(0, problems.length, ...problems.filter((p) => !/status of 409/.test(p)));
+  // The look is saved, and then something between the page and the admin breaks: never "Not published".
+  const never = async (page) => assert.deepEqual(await page.locator('.la-root :not(:has(*))').filter({ hasText: /Not published|Nothing was published/, visible: true }).allTextContents(), []);
+  const reopen = async () => { await again.page.reload(); await ready(again.page); };
+  const publishNow = async (colour) => {
+    await recolour(again.page, 'h1, h2, h3, p, a, span', 'text', colour);
+    await said(again.page, 'Draft kept');
+    await again.page.click('[data-toppub]');
+    await again.page.click('[data-pubgo]');
+  };
+  const savedText = () => JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]).modes.dark.colors.text;
+  const clearDraft = () => again.page.evaluate(() => fetch('/_admin/api/draft/clear', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' }));
+
+  await clearDraft();
+  await reopen();
+  await again.page.route('**/_admin/api/status*', (route) => route.abort());
+  await publishNow('#ABCDEF');
+  await said(again.page, 'The look is saved.');
+  await again.page.waitForFunction(() => !document.querySelector('[data-pubgo]')?.disabled || document.querySelector('.mise-pubsheet')?.hidden);
+  await never(again.page);
+  assert.equal(savedText(), '#ABCDEF');
+  await again.page.unroute('**/_admin/api/status*');
+  console.log('ok  saved, then the check on it is lost: says it is saved');
+
+  for (const [path, lose, colour] of [
+    ['publish', (route) => route.fulfill({ status: 502, contentType: 'text/html', body: '<h1>Bad gateway</h1>' }), '#FEDCBA'],
+    ['publish', (route) => route.abort(), '#ABCABC'],
+    ['restore', (route) => route.abort(), null],
+  ]) {
+    await reopen();
+    const before = admin.github.head();
+    await again.page.route(`**/_admin/api/${path}`, async (route) => {
+      // Sent on by the test, so with the header the browser itself would have added.
+      const answer = await route.fetch({ headers: { ...await route.request().allHeaders(), 'sec-fetch-site': 'same-origin' } });
+      if (!answer.ok()) problems.push(`${path} was refused: ${answer.status()} ${await answer.text()}`);
+      await lose(route);
+    });
+    if (path === 'publish') await publishNow(colour);
+    else {
+      await see.first().click();
+      await said(again.page, 'earlier look');
+      await again.page.getByRole('button', { name: 'Publish this look' }).click();
+    }
+    await said(again.page, 'It is not known whether');
+    await never(again.page);
+    assert.notEqual(admin.github.head(), before);
+    if (colour) assert.equal(savedText(), colour);
+    await again.page.unroute(`**/_admin/api/${path}`);
+    await again.page.getByRole('button', { name: 'Reload the page' }).click();
+    await ready(again.page);
+    assert.equal(await role(again.page, 'text'), savedText().toUpperCase());
+  }
+  console.log('ok  saved, but the answer is lost: says it is not known, and a reload shows the truth');
+
+  problems.splice(0, problems.length, ...problems.filter((p) => !/status of (409|502)|ERR_FAILED/.test(p)));
   assert.deepEqual(problems, []);
   assert.ok(!admin.outgoing.some(({ url }) => new URL(url).host.endsWith('ezrashively.com')), 'the live site was fetched');
   console.log('ok  no console errors, nothing blocked, nothing asked of another address');

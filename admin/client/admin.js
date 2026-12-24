@@ -231,11 +231,29 @@ async function publish() {
   try {
     const look = currentLook();
     drawer.say('Publishing…');
-    const done = await api('publish', { look, base: state.base });
+    const done = await save('publish', { look, base: state.base });
     published(look, done);
     await watch(done.commit);
   } finally {
     publishing = false;
+  }
+}
+
+/** Sends a look to be saved. When nobody can say whether it was, this page stops there instead of guessing:
+ *  the panel would call any error "Not published". */
+async function save(path, body) {
+  try {
+    return await api(path, body);
+  } catch (error) {
+    if (error.code !== 'unsure') throw error;
+    const message = 'It is not known whether this look was saved. Reload the page to see which look is published.';
+    unmount();
+    state = null;
+    drawer.earlier.replaceChildren();
+    drawer.notice.hidden = false;
+    drawer.notice.replaceChildren(line(message), action('Reload the page', () => location.reload()));
+    drawer.say(message, { bad: true });
+    throw new Error(message);
   }
 }
 
@@ -248,16 +266,26 @@ function published(look, { base, commit }) {
   listEarlier();
 }
 
-/** Follows a published look until it is live. Throws, in plain words, when it did not get there. */
+/** Follows a saved look until it is live. Throws only when the site's build failed: not being able to check is no failure. */
 async function watch(commit) {
   const started = Date.now();
   for (;;) {
-    const { state: now, message, link } = await api(`status?commit=${commit}`);
+    let answer;
+    try {
+      answer = await api(`status?commit=${commit}`);
+    } catch {
+      drawer.say('The look is saved. Whether it is live yet could not be checked. Reload the page to check again.', { bad: true });
+      return;
+    }
+    const { state: now, message, link } = answer;
     drawer.say(message, { bad: now === 'failed', link });
     if (now !== 'publishing') sessionStorage.removeItem(WATCH_KEY);
     if (now === 'failed') throw Object.assign(new Error(message), { link });
     if (now !== 'publishing') return;
-    if (Date.now() - started > GIVE_UP_MS) throw Object.assign(new Error('Saved, but still not live after 15 minutes. Look at the build to see why.'), { link });
+    if (Date.now() - started > GIVE_UP_MS) {
+      drawer.say('The look is saved, but still not live after 15 minutes. Look at the build to see why.', { bad: true, link });
+      return;
+    }
     await new Promise((resolve) => { setTimeout(resolve, POLL_MS); });
   }
 }
@@ -289,7 +317,7 @@ async function seeEarlier(entry) {
     line(`This is the look from ${when(entry.date)}. Only you see it.`),
     action('Publish this look', async () => {
       drawer.say('Publishing…');
-      const done = await api('restore', { commit: entry.commit, base: state.base });
+      const done = await save('restore', { commit: entry.commit, base: state.base });
       const keep = state.draft;
       published(look, done);
       state.draft = keep;   // going back does not throw away a draft
