@@ -4,7 +4,7 @@ This is the list the Fournée rebuild works from. It covers every colour, opacit
 
 ## What matters most
 
-- **The site is purely black, white and gray today. The blue link colour never shows.** One rule, `* { color: white }`, overrides every text colour class. Post text and post links are pure white, not `#b3b3b3` and blue as the code says. The live site has the same rule.
+- **The pages are black, white and gray today, apart from a slate shade behind Lab pictures until they load. The blue link colour never shows.** One rule, `* { color: white }`, overrides every text colour class. Post text and post links are pure white, not `#b3b3b3` and blue as the code says. The live site has the same rule.
 - **When that rule goes, dead colour classes wake up.** Delete them in the same change, or the post page arrows and a Pugs button will change.
 - **Every gray is covered with no error above 0.25 of a level** (the check allows 0.5). Eight roles plus fourteen small variables do it.
 - **Turning opacity into colour brightens focus rings.** One fix was tested and matches exactly: see "Focus rings".
@@ -148,7 +148,7 @@ Applies to: nav links, menu button, menu links and menu icons (.6); About resume
 | 189, 192 | Menu icons: `opacity-60 hover:opacity-100` | 153, hover 255 | `muted`, hover `text`; the icon inherits |
 | 207 | Lightbox: `bg-black/90` | black at 90% | `--site-scrim` |
 | 208, 210 | Lightbox arrows: `text-white/60 hover:text-white` | 255 always | `text`; delete both classes |
-| 208, 210 | `text-5xl leading-none` | 48 / 48, 400 | size `--fd-step-display`, `body` family and weight, leading 1 |
+| 208, 210 | `text-5xl leading-none` | 48 / 48, 400 | `display` |
 | 216 | Google Fonts import, Inter | Inter | remove; Fontdant's Inter |
 | 219 | `font-family: "Inter", sans-serif` | Inter | `--fd-body-family` |
 | 220 | `background: #000000` | `#000` | `bg` |
@@ -318,10 +318,10 @@ Lines 23 and 247 are the dark strip. The rest is light. Everything renders in **
 |---|---|
 | `src/config.ts`, `src/types/config.ts` | No colour or type value |
 | `src/styles/global.css` | Only the Tailwind import |
-| `public/assets/army-of-me-logo.svg` | `#ECE7DC`, `#E23A2C`: logo, keep. Needs the all-red version on a light ground |
-| `public/assets/tff-logo.svg` | `#faf7f2`, `#1a1a18`: logo, keep |
-| `public/favicon.svg` | `#0b0d0e`, `#ECE7DC`, `#E23A2C`: tab icon, keep |
-| `/trip-graphic` | A redirect made by Astro, with browser default colours and fonts: keep |
+| `public/assets/army-of-me-logo.svg`:1 | `#ECE7DC`, `#E23A2C`: logo, keep. Needs the all-red version on a light ground |
+| `public/assets/tff-logo.svg`:1, 3 | `#faf7f2` (1), `#1a1a18` (3): logo, keep |
+| `public/favicon.svg`:1 | `#0b0d0e`, `#ECE7DC`, `#E23A2C`: tab icon, keep |
+| `/trip-graphic`, from `astro.config.mjs`:14 | A redirect page made by Astro, left at once. Browser defaults: `#0000EE` underlined link on white, 16px Times New Roman, 13px Consolas for the addresses, line height normal, weight 400. Keep: the site has no code for its look |
 | `public/fonts/InterVariable.woff2` | **Used by nothing.** It still ships with the site, and has different letter widths from the live font |
 
 Also checked: no text selection colour, no placeholder text, no shadows, no gradients, no browser bar colour. All stay at browser defaults.
@@ -335,6 +335,8 @@ The main site uses eight sizes. Fontdant has nine steps, and they fit exactly, w
 | `xs` | `sm` | `md` | `lg` | `h-sm` | `h-md` | `h-lg` | `h-xl` | `display` |
 |---|---|---|---|---|---|---|---|---|
 | 12 | 13 | 14 | 16 | 18 | 20 | 24 | 30 | 48 |
+
+Mode: `reading`, Fontdant's default. Its size floors are used in section 7.
 
 In rem: `0.75 0.8125 0.875 1 1.125 1.25 1.5 1.875 3`. Weights stay at Fontdant's own 400, 500, 600 and 700. Faces: Inter for headings and text.
 
@@ -360,7 +362,7 @@ In rem: `0.75 0.8125 0.875 1 1.125 1.25 1.5 1.875 3`. Weights stay at Fontdant's
 | 12 / 16, 400 | `caption` | size `xs`, leading 1.33333333, `tnum: false` | |
 | 12 / 18, 400 | `caption` | | leading 1.5 |
 | 12 / 16, 400, capitals, 1.2px | `eyebrow` | weight `regular`, leading 1.33333333, tracking 0.1em | |
-| 48 / 48, 400 (lightbox arrows) | step `display` | | `body` family and weight, leading 1 |
+| 48 / 48, 400 (lightbox arrows) | `display` | weight `regular`, leading 1, tracking 0 | |
 
 The pairs of size and line height were set in Chromium with these numbers, and came out exactly as today.
 
@@ -409,16 +411,18 @@ Thin lines have no minimum in Fournée unless they use `border-strong` (3 to 1).
 
 | Check | Where | Today | Nearest that passes |
 |---|---|---|---|
+| Body text needs 16px or more in `reading` mode (hard rule) | Work With Me story and method lines (79, 96) | 15px | 16px |
+| Line height must be a number (hard rule) | Work With Me: labels and sublabel at 13px, links at 15px, phone number at 32px and 24px, tip at 12px (61, 105, 176, 188, 202, 210, 233, 520) | `normal` | 1.3077 at 13px, 1.3333 at 15px and 24px, 1.3438 at 32px, 1.3333 at 12px. Each matches today's line height in Segoe UI |
 | Negative spacing needs 20px or more (hard rule) | Work With Me service titles (125) | -0.01em at 18px | 0 |
 | Weight under 400 needs 24px or more (warning) | Work With Me principle on a phone (71, 229) | 300 at 22px | 400, or 24px |
 | Heading leading 1.15 to 1.35 (warning) | Amazon and Pugs `heading-md` | 1.4 | 1.35 |
 | Heading leading 1.15 to 1.35 (warning) | Pugs `heading-sm` | 1.556 | 1.35 |
 
-The first two are on Work With Me's own block, so they do not stop the recipe from passing. The two leading warnings are in the recipe and do not block it. One Fontdant check, the rendered one (T13), was not run here.
+The Work With Me rows are on that page's own block, not in the recipe, so they do not stop the recipe from passing. The two leading warnings are in the recipe and do not block it. One Fontdant check, the rendered one (T13), was not run here.
 
 ## 8. How this was checked
 
-- **Seen values** come from a script run over the recorded baseline: all 34 pages, both sizes, at rest and in every recorded state. It uses the comparison script's own colour maths.
+- **Seen values** come from a script run over the recorded baseline: all 35 pages (34 plus the redirect), both sizes, at rest and in every recorded state. It uses the comparison script's own colour maths.
 - **Dead classes** were confirmed twice: absent or overridden in the built CSS, and with no effect in the baseline. The live site's CSS has the same `*` rule and no typography styles.
 - **Results of the mixes**, the focus ring and the line heights were measured in the same browser the look check uses.
 - **Contrast and nearest colours** come from Fournée 1.8.1's own functions.
