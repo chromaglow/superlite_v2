@@ -108,17 +108,18 @@ const connectDescription = marked.parse(aboutPageContent.connect.description)
     });
   }
 
-  const connectPhoneLink = document.querySelector('a[href^="tel:"]:not(#phone-link)') as HTMLAnchorElement | null;
+  const connectPhoneLink = document.querySelector('main a[href^="tel:"]:not(#phone-link)') as HTMLAnchorElement | null;
   if (connectPhoneLink) {
     const connectLabel = connectPhoneLink.querySelector('p');
+    const original = connectLabel?.textContent ?? '';   // read once: a second click must not remember "Copied!"
     connectPhoneLink.addEventListener('click', (e) => {
       const isMobile = /Android|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent);
       if (!isMobile && connectLabel) {
         e.preventDefault();
         navigator.clipboard.writeText('+1 (415) 335-9911').then(() => {
-          const original = connectLabel.textContent;
+          connectLabel.style.minHeight = `${connectLabel.offsetHeight}px`;   // the shorter word must not move the page
           connectLabel.textContent = 'Copied!';
-          setTimeout(() => { connectLabel.textContent = original; }, 2000);
+          setTimeout(() => { connectLabel.textContent = original; connectLabel.style.minHeight = ''; }, 2000);
         });
       }
     });

@@ -14,7 +14,7 @@ Made without stopping to ask, as the brief wanted. December 23, 2026. Each can b
 - **Work With Me keeps the system font** while the site is in Inter. Pick any other font and it follows.
 - **All of Fournee's fonts ship with the site** (about 6 MB), so any of them can be published. Visitors download only the ones in use.
 - **Words wait a moment for the right font** instead of flashing in a stand-in.
-- **Old faults were kept** so the look matches: the Pugs "Call or Text" words are white on white, and the About phone box does not copy.
+- **Old faults were kept** so the look matches: the Pugs "Call or Text" words are white on white, and the About phone box did not copy (fixed December 24).
 
 ## The admin page
 

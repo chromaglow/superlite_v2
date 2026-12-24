@@ -12,7 +12,7 @@ Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the w
 ## Next, in order
 
 1. Fix the open bugs below.
-2. In the admin, say when a draft also changes pages you are not looking at. Dark pages and Work With Me have separate colours, but one Publish sends both, and on a dark page nothing shows that a Work With Me draft is waiting.
+2. Owner deploys the admin (`06-update-admin.cmd` in the resume project's `_for-ezra` folder). It then names a draft's changes to pages out of sight, and asks before publishing them.
 
 If the live site ever looks wrong, put the previous version back first and look into it second.
 
@@ -34,7 +34,6 @@ Post dates come from the build's time zone. GitHub builds in UTC; a build on a c
 | Id | What | Note |
 |---|---|---|
 | `superlitev2-12f381` | Pugs page: the "Call or Text" button words are white on white | Old fault, kept so the look matches. Fix next |
-| `superlitev2-bf44be` | About page: the phone box under Connect never copies the number | Old fault. Fix next |
 | `superlitev2-6a92a7.18` | A light look prints the About page without the logo | Not seen with today's dark look |
 
 ## Known limits
