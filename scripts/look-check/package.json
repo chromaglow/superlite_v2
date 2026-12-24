@@ -1,0 +1,15 @@
+{
+  "name": "look-check",
+  "private": true,
+  "type": "module",
+  "description": "Records how the site looks and compares a later build to that record.",
+  "scripts": {
+    "test": "node --test",
+    "baseline": "node baseline.mjs",
+    "compare": "node compare.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "1.65.1",
+    "pngjs": "7.0.0"
+  }
+}
