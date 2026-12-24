@@ -4,7 +4,7 @@ This is the list the Fournée rebuild works from. It covers every colour, opacit
 
 ## What matters most
 
-- **The pages are black, white and gray today, apart from a slate shade behind Lab pictures until they load. The blue link colour never shows.** One rule, `* { color: white }`, overrides every text colour class. Post text and post links are pure white, not `#b3b3b3` and blue as the code says. The live site has the same rule.
+- **The pages are black, white and gray today, apart from a slate shade behind Lab pictures until they load. The blue set for post links never shows.** (The one blue link is on the `/trip-graphic` redirect page, which visitors leave at once.) One rule, `* { color: white }`, overrides every text colour class. Post text and post links are pure white, not `#b3b3b3` and blue as the code says. The live site has the same rule.
 - **When that rule goes, dead colour classes wake up.** Delete them in the same change, or the post page arrows and a Pugs button will change.
 - **Every gray is covered with no error above 0.25 of a level** (the check allows 0.5). Eight roles plus fourteen small variables do it.
 - **Turning opacity into colour brightens focus rings.** One fix was tested and matches exactly: see "Focus rings".
@@ -187,7 +187,7 @@ Applies to: nav links, menu button, menu links and menu icons (.6); About resume
 | 52 | Paragraph, no class | 255; 16 / 24, 400 | `text`; `body` |
 | 55 | `text-sm opacity-60` | 153; 14 / 20, 400 | `muted`; `body-sm` |
 | 55 | Link inside it: `underline hover:opacity-100` | 153, underline 153, no hover change | inherits; delete the hover class |
-| 65, 69, 73, 77, 81, 85 | `text-2xl font-bold` figures | 255; 24 / 32, 700 | `text`; `metric` |
+| 64, 69, 73, 77, 81, 85 | `text-2xl font-bold` figures | 255; 24 / 32, 700 | `text`; `metric` |
 | 66, 70, 74, 78, 82, 86 | `text-xs opacity-60` | 153; 12 / 16, 400 | `muted`; `caption` |
 | 91 | `h2`, no type class | 255; 16 / 24, 400 | `text`; `body` |
 | 108 | `opacity-60` date | 153; 16 / 24, 400 | `muted`; `body` |
@@ -232,11 +232,49 @@ Applies to: nav links, menu button, menu links and menu icons (.6); About resume
 | 62 | Post paragraphs: `prose-p:text-[#b3b3b3]` | **255**; 16 / 24, 400 | `--site-post-text`; `body` |
 | 62 | Post links: `prose-a:text-blue-300 prose-a:underline-offset-4` | **255**, no underline of their own | `--site-post-link` |
 | 62 | `prose`, `prose-invert`, `prose-headings:mb-2` | nothing | delete |
-| post `h2` | none | 255; 16 / 24, 400, like body text | `--site-post-text`; `body` |
-| post `strong` | none | 255; 16 / 24, 700 | inherits; weight `bold` |
-| post `em` | none | 255; 16 / 24, 400, slanted by the browser | inherits; see trap 9 |
-| post `li`, `figcaption` | none | 255; 16 / 24, 400; no bullets | inherits; `body` |
-| brain post, 5 links | inline `text-decoration:underline` | underline 255 | keep: no colour in it, follows the link |
+| 64, post `h2` (a) | none | 255; 16 / 24, 400, like body text | `--site-post-text`; `body` |
+| 64, post `strong` (b) | none | 255; 16 / 24, 700 | inherits; weight `bold` |
+| 64, post `em` (c) | none | 255; 16 / 24, 400, slanted by the browser | inherits; see trap 9 |
+| 64, post `li` (d), `figcaption` (e) | none | 255; 16 / 24, 400; no bullets | inherits; `body` |
+| 64, brain post, 5 links (f) | inline `text-decoration:underline` | underline 255 | keep: no colour in it, follows the link |
+
+Where these sit in the posts. Paths are under `src/content/posts/`, and line 64 of the page (`<Content />`) puts them all on screen:
+
+- **(a)** One heading in each of the 26 posts other than the brain post: see the table below.
+- **(b)** `2024-07-19-building-my-studio-workstation/index.md`:29, and the brain post, `2026-12-21-a-take-apart-brain-from-my-own-mri/index.md`:23, 75.
+- **(c)** Brain post: 35, 43, 47, 55, 59, 67, 71, 85, 93.
+- **(d)** `2024-07-19-building-my-studio-workstation/index.md`:33 to 41.
+- **(e)** Every picture caption in the same 26 posts: see the table below.
+- **(f)** Brain post: 77, 79, 81, 89 (two on 89).
+
+| Post file | (a) `h2` line | (e) `figcaption` lines, every fourth line in a range |
+|---|---|---|
+| `2018-07-07-from-sketch-to-style-laser-milled-mondri/index.md` | 37 | 42 to 130 |
+| `2020-05-04-my-hanging-plant-wall-transforms-sound-a/index.md` | 27 | 32, 44 to 176 |
+| `2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/index.md` | 31 | 36 to 44 |
+| `2022-07-04-bring-flair-into-your-day-with-a-premium/index.md` | 55 | 60 to 76 |
+| `2024-04-03-building-a-beautiful-workstation-transfo/index.md` | 45 | 50 to 106 |
+| `2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/index.md` | 28 | 33 to 121 |
+| `2024-04-16-led-music-visualizer-complete-build-phot/index.md` | 42 | 47 to 127 |
+| `2024-04-20-geometric-laser-cut-jewelry-fusing-moder/index.md` | 27 | 32 to 156 |
+| `2024-07-19-building-my-studio-workstation/index.md` | 43 | 48 to 88 |
+| `2024-08-26-creating-a-custom-lightweight-spyderco-m/index.md` | 24 | 29 to 73 |
+| `2024-09-15-the-secrets-of-the-human-brain-a-captiva/index.md` | 32 | 37 to 73 |
+| `2024-09-22-kitchen-problems-01-kicking-off-a-new-de/index.md` | 15 | 20 to 36 |
+| `2024-11-10-reimagining-the-art-of-incense-burning/index.md` | 28 | 33 to 65 |
+| `2024-11-12-arrrr-you-ready-to-uncover-the-tales-beh/index.md` | 38 | 43 to 59 |
+| `2025-03-06-the-future-of-filament-drying-a-seamless/index.md` | 35 | 40 to 200 |
+| `2025-07-25-hexbar-bracket-maximizing-home-gym-stora/index.md` | 20 | 25 to 57 |
+| `2025-08-06-seamless-sound-a-minimalist-wall-mounted/index.md` | 23 | 28 to 68 |
+| `2025-08-29-the-rule-breaking-ring-an-engagement-rin/index.md` | 32 | 37 to 193 |
+| `2026-01-05-transforming-medical-imaging-to-tangible/index.md` | 28 | 33 to 45 |
+| `2026-02-06-outsmarting-the-impatient-a-personalized/index.md` | 39 | 44 |
+| `2026-02-10-a-custom-case-for-my-edc-collection/index.md` | 28 | 33 to 205 |
+| `2026-03-07-hands-free-workbench-waste-collector/index.md` | 24 | 29 to 81 |
+| `2026-03-07-sculpting-the-skyline-transforming-raw-d/index.md` | 38 | 43 to 127 |
+| `2026-03-08-designing-custom-riser-feet-with-style-a/index.md` | 28 | 33 to 77 |
+| `2026-04-04-one-day-project-weyland-yutani-water-bot/index.md` | 42 | 47 to 79 |
+| `2026-05-10-window-mounted-smart-fan-array-a-bespoke/index.md` | 35 | 40 to 160 |
 
 No post shows a quote, a rule, a table or code, so those need no value.
 
@@ -415,8 +453,8 @@ Thin lines have no minimum in Fournée unless they use `border-strong` (3 to 1).
 | Line height must be a number (hard rule) | Work With Me: labels and sublabel at 13px, links at 15px, phone number at 32px and 24px, tip at 12px (61, 105, 176, 188, 202, 210, 233, 520) | `normal` | 1.3077 at 13px, 1.3333 at 15px and 24px, 1.3438 at 32px, 1.3333 at 12px. Each matches today's line height in Segoe UI |
 | Negative spacing needs 20px or more (hard rule) | Work With Me service titles (125) | -0.01em at 18px | 0 |
 | Weight under 400 needs 24px or more (warning) | Work With Me principle on a phone (71, 229) | 300 at 22px | 400, or 24px |
-| Heading leading 1.15 to 1.35 (warning) | Amazon and Pugs `heading-md` | 1.4 | 1.35 |
-| Heading leading 1.15 to 1.35 (warning) | Pugs `heading-sm` | 1.556 | 1.35 |
+| Heading leading 1.15 to 1.35 (warning) | `heading-md`: `src/pages/work/amazon.astro`:31, `src/pages/pugs.astro`:52 | 1.4 | 1.35 |
+| Heading leading 1.15 to 1.35 (warning) | `heading-sm`: `src/pages/pugs.astro`:24 | 1.556 | 1.35 |
 
 The Work With Me rows are on that page's own block, not in the recipe, so they do not stop the recipe from passing. The two leading warnings are in the recipe and do not block it. One Fontdant check, the rendered one (T13), was not run here.
 
