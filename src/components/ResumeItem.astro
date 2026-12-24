@@ -8,8 +8,11 @@ const { title, company, date, description } = Astro.props;
 
 <a
   href={company.url}
-  class="py-3 flex items-center justify-between group-hover:opacity-60 hover:!opacity-100 transition-opacity"
+  class="relative py-3 flex items-center justify-between group-hover:opacity-60 hover:!opacity-100 transition-opacity"
 >
+  {company.image && (
+    <img src={company.image} alt={company.name} width="40" height="40" class:list={["hidden sm:block absolute top-3 -left-[104px] w-[40px] h-[40px] object-contain", !company.bareLogo && "rounded bg-white"]} />
+  )}
   <div>
     <h3 class="font-medium">{title}</h3>
     <p class="text-sm opacity-60">{company.name}</p>

@@ -40,6 +40,7 @@ export type ResumeItem = {
   company: {
     name: string;
     image?: string;
+    bareLogo?: boolean; // the logo is its own tile: no white square, no clipped corners
     url: string;
   };
   date: string;
@@ -84,9 +85,20 @@ export type ProjectPageContent = {
   projects: Project[];
 };
 
+export type Essay = {
+  title: string;
+  description: string;
+  date: string;
+  url: string;
+  image: string;
+  alt: string;
+  credit?: string;
+};
+
 export type BlogPageContent = {
   seo: SEOInfo;
   subtitle: string;
+  essays: Essay[];
 };
 
 export type ServiceItem = {

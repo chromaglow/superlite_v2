@@ -1,5 +1,4 @@
 ---
-import { Image } from "astro:assets";
 import Layout from "../layouts/Layout.astro";
 import { aboutPageContent } from "../config";
 import ResumeItem from "../components/ResumeItem.astro";
@@ -57,17 +56,9 @@ const connectDescription = marked.parse(aboutPageContent.connect.description)
         <Fragment set:html={workDescription} />
       </div>
     </div>
-    <!-- Logo + entries: same grid row so tops align natively -->
+    <!-- Empty 40px gutter: a company logo sits in it, beside its own entry (ResumeItem) -->
     <div class="sm:grid sm:grid-cols-[auto_1fr] sm:gap-x-16 sm:items-start">
-      <div class="hidden sm:flex sm:justify-end sm:pt-3">
-        <Image
-          src="/assets/amazon-logo.jpg"
-          alt="Amazon"
-          width={40}
-          height={40}
-          class="rounded w-[40px] h-[40px] object-contain bg-white"
-        />
-      </div>
+      <div class="hidden sm:block w-[40px]"></div>
       <div>
         <div class="group">
           {aboutPageContent.work.items.map((item) => <ResumeItem {...item} />)}

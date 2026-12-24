@@ -3,7 +3,7 @@ title: "I 3D Printed a Valentine That Roasts You for Opening It Early"
 description: "A 3D printed postcard with an NFC tag inside, and messages I can keep rewriting after it’s in the mail."
 pubDate: 2026-02-06T11:42:00.000Z
 author: "Ezra"
-type: "blog"
+type: "project"
 image:
     url: "./valentine_gallery.webp"
     alt: "valentine_gallery"

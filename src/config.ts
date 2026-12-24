@@ -71,14 +71,14 @@ export const socialLinks: SocialLink[] = [
 // Home (/)
 export const homePageContent: HomePageContent = {
   seo: {
-    title: "Ezra Shively Stjärna | Director TPM · AI/ML Automation · Seattle",
+    title: "Ezra Shively Stjärna | Co-founder & COO, QED · Seattle",
     description:
-      "Director-level TPM who removed 600K+ labor hours via AI/ML automation. AWS Bedrock, global operations, open to Director & VP roles in Seattle.",
+      "Co-founder and Chief Operating Officer of QED. Builds AI systems people can trust. Design researcher since 2004, more than six years at Amazon.",
     image: identity.logo,
   },
-  role: "Director-Level TPM | AI/ML Automation at Scale | Founder & Principal Consultant, Army of Me LLC",
+  role: "Chief Operating Officer at QED · AI, trust and change",
   description:
-    "If you need someone who has removed 600,000+ labor hours through AI-enabled automation, redesigned global operations for 3.5x productivity gains, and can still architect technical solutions from AWS cloud infrastructure to physical prototyping - that's the intersection I live in.",
+    "When software gets cheap, value moves to trust, experience and change. I build AI systems people can trust, design them from real human context, and get organizations to adopt them.",
   socialLinks: [],
   links: [],
 };
@@ -86,24 +86,20 @@ export const homePageContent: HomePageContent = {
 // About (/about)
 export const aboutPageContent: AboutPageContent = {
   seo: {
-    title: "About | Ezra Shively Stjärna - Director TPM · AI/ML Automation · Seattle",
+    title: "About | Ezra Shively Stjärna - Co-founder & COO, QED · Seattle",
     description:
-      "Director-level TPM with 600K+ labor hours removed via AI/ML automation. AWS Bedrock, global operations leadership, open to Director & VP roles in Seattle.",
+      "Co-founder and Chief Operating Officer of QED. Builds AI systems people can trust. Design researcher since 2004, more than six years at Amazon.",
     image: identity.logo,
   },
-  subtitle: "Director-Level TPM · AI/ML Automation · AWS Bedrock · Global Operations",
+  subtitle: "Chief Operating Officer at QED · AI, trust and change",
   about: {
-    description: `<p>If you need someone who has removed 600,000+ labor hours through AI-enabled automation, redesigned global operations for 3.5x productivity gains, and can still architect technical solutions from AWS cloud infrastructure to physical prototyping - that's the intersection I live in.</p>
+    description: `<p>I'm co-founder and Chief Operating Officer of QED.</p>
 
-<p>At Amazon, I founded AIS (Amazon's first structured frontline-to-executive feedback loop), scaling from a 2-person pilot into a 22-person global engine spanning 5 regions and serving 1M+ Amazon sellers. Over five years, I drove $17M in budget impact, prevented $8.6M in cost leakage, and architected systems now running 386,000 automated cases per year - without human intervention.</p>
+<p>When software gets cheap, value moves to trust, experience and change. I build AI systems people can trust, design them from real human context, and get organizations to adopt them.</p>
 
-<p>I was also the first person in a 2,200-person organization to leverage AWS Bedrock (Claude, Titan) for advanced statistical modeling. Using generative AI, I diagnosed a capacity planning problem that had defeated every prior approach for 5+ years, cutting the forecasting error rate from 29% down to under 5%.</p>
+<p>Before QED I spent more than six years at Amazon. I removed 600,000+ labor hours with AI and automation and cut forecasting error from 29% to under 5%. I also founded Associate Idea Share, Amazon's first frontline ethnography program, and grew it from a 2-person pilot to 22 people in 5 regions.</p>
 
-<p>What makes me different: I don't just manage technical programs - I understand the systems underneath them. I can map end-to-end distributed architecture, partner with L7 engineers to scope SDE-weeks and define API integration points, and build proof-of-concepts from scratch to validate feasibility before committing resources. Whether that's a 3-phase routing automation serving 5M contacts or a serverless NFC-enabled product prototype built for $20 in materials.</p>
-
-<p>My career arc is intentional: user-centered design research, then operational transformation, then AI/ML-enabled global programs, then technical leadership. The through-line has always been the same: understand the human system, map the technical system, find the intervention point, measure everything.</p>
-
-<p>Currently: consulting through Army of Me LLC, operating Tiny Food Foundry, and open to Director TPM, VP Technical Operations, and Senior Program Management roles in Seattle, EU relocation, or remote. Reach out at armyofme@ezrashively.com or on LinkedIn.</p>`,
+<p>I've been a design researcher since 2004, with studies for Microsoft, Motorola and UPS. Always open to the right conversation.</p>`,
     image_l: {
       url: "/profile.jpg",
       alt: "Ezra Shively Stjärna",
@@ -117,25 +113,38 @@ export const aboutPageContent: AboutPageContent = {
     description: `A career built on understanding systems, human and technical, and redesigning them for scale.`,
     items: [
       {
+        title: "Co-founder & Chief Operating Officer",
+        company: {
+          name: "QED (Quantum Evolution Development)",
+          image: "/assets/qed-logo.png",
+          url: "https://qevo.dev",
+        },
+        date: "June 2026 - Present",
+        description: "Co-founded QED and built its operating foundation, from governance and equity to IP and compensation. Co-developed RACHEL, an evidence-traced design research method, and led client diagnostics with it.",
+      },
+      {
         title: "Founder & Principal Consultant",
         company: {
           name: "Army of Me LLC",
           url: "#",
+          image: "/assets/army-of-me-logo.svg",
+          bareLogo: true,
         },
         date: "2025 - Present",
-        description: "Independent consultant. Enterprise experience, any scale.",
+        description: "Independent consulting in AI adoption, operations and design research.",
       },
       {
         title: "Founder",
         company: {
           name: "Tiny Food Foundry",
+          image: "/assets/tff-logo.svg",
           url: "#",
         },
         date: "2026 - Present",
-        description: "Fine jewelry brand built from zero. Cast coffee bean earrings in seven precious metals, each named after a coffee-growing region.",
+        description: "Earrings cast from real coffee beans. Bronze to platinum.",
       },
       {
-        title: "Global Technical Program Manager II | AI/ML Automation | Process Engineering | Operations Technology",
+        title: "Program Manager II, Change Management | Led global technical programs in DevOps",
         company: {
           name: "Amazon",
           image: "/assets/amazon-logo.jpg",
@@ -144,7 +153,7 @@ export const aboutPageContent: AboutPageContent = {
         date: "2020 - May 2026",
       },
       {
-        title: "Digital Operations & Sales Strategy Manager",
+        title: "Internet Sales and Digital Operations Manager",
         company: {
           name: "Carter Motors",
           url: "#",
@@ -160,7 +169,7 @@ export const aboutPageContent: AboutPageContent = {
         date: "2013 - 2016",
       },
       {
-        title: "Program Manager - Innovation & Training",
+        title: "Program Manager, Innovation & Training",
         company: {
           name: "Inspired by Food",
           url: "#",
@@ -170,15 +179,15 @@ export const aboutPageContent: AboutPageContent = {
       {
         title: "Design Researcher",
         company: {
-          name: "NU Research + Design",
+          name: "NU Research + Design / Lextant / Sonic Rim",
           url: "#",
         },
-        date: "2007 - 2011",
+        date: "2005 - 2011",
       },
     ],
   },
   connect: {
-    description: `Currently: consulting through Army of Me LLC, operating Tiny Food Foundry, and open to Director TPM, VP Technical Operations, and Senior Program Management roles in Seattle, EU relocation, or remote. Reach out at armyofme@ezrashively.com or on LinkedIn.`,
+    description: `Building at QED, and always open to the right conversation about AI, trust and change. Reach out at armyofme@ezrashively.com or on LinkedIn.`,
     links: socialLinks,
   },
 };
@@ -187,10 +196,10 @@ export const aboutPageContent: AboutPageContent = {
 export const projectsPageContent: ProjectPageContent = {
   seo: {
     title: "The Lab | Ezra Shively Stjärna",
-    description: "Automation systems, AI/ML tools, physical prototypes, and operational programs - built end-to-end.",
+    description: "Things I build to find out.",
     image: identity.logo,
   },
-  subtitle: "AI/ML tools, automation systems, physical prototypes, and operational programs. End to end.",
+  subtitle: "Things I build to find out.",
   projects: [],
 };
 
@@ -229,46 +238,63 @@ export const pugsPageContent = {
 export const blogPageContent: BlogPageContent = {
   seo: {
     title: "Thinking | Ezra Shively Stjärna",
-    description: "Writing on AI/ML automation, technical program management, and building systems that scale.",
+    description: "Writing on AI, trust and change.",
     image: identity.logo,
   },
-  subtitle: "Writing on AI/ML automation, technical program management, and building systems that scale.",
+  subtitle: "Writing on AI, trust and change.",
+  // Essays that live in full on Substack. The page shows a card and links out.
+  essays: [
+    {
+      title: "Wiring or weather",
+      description: "A small brainless animal has a big question for frontier AI.",
+      date: "2026-12-12T15:55:49Z",
+      url: "https://distmind.substack.com/p/hydra-nerve-net-wiring-or-weather",
+      image: "wiring-or-weather.jpg",
+      alt: "A crystal jelly glowing blue against black water. Photo by Sierra Blakely, via Wikimedia Commons.",
+      credit: "Photo: Sierra Blakely, via Wikimedia Commons",
+    },
+    {
+      title: "Brainless self-indulgence",
+      description: "A lab notebook on an animal with no brain, and the experiments I'm building to understand it.",
+      date: "2026-12-08T18:34:52Z",
+      url: "https://distmind.substack.com/p/hydra-nerve-net-brainless-learning",
+      image: "brainless-self-indulgence.jpg",
+      alt: "A living Hydra with hundreds of its neurons circled in color by tracking software.",
+      credit: "Still: Hanson et al., 2024, Scientific Reports",
+    },
+  ],
 };
 
 // Work With Me (/work-with-me)
 export const workWithMePageContent: WorkWithMePageContent = {
   seo: {
     title: "Work With Me | Ezra Shively Stjärna",
-    description: "Army of Me LLC. AI/ML automation. Consulting and brand builds from zero. Product design, brand identity, and operations transformation.",
+    description: "Independent consulting in AI adoption, operations and design research, through Army of Me LLC.",
     image: identity.logo,
   },
   opening: [
-    "Good design is as little design as possible.",
-    "I've applied it to brand identities, products, and operations systems serving over a million businesses. The discipline is the same regardless of the medium.",
+    "Great design is invisible.",
+    "At Amazon, our own support rules made us wait two days before answering a seller. No document said why. I got the rule taken out, and the seller response rate went from 9% to 88%. That removed more than 200,000 hours of waiting a year.",
     "Start with the real problem.",
     "Include everyone it touches.",
     "Define success.",
-    "Data drives the solution.",
+    "Measure what changed.",
   ],
   services: [
     {
-      title: "AI products, automation, and machine learning",
-      description: "The goal is always specific: reduce touches, improve forecast accuracy, create capacity, eliminate waste.<br>Systems thinking maps where humans belong in each connected system: internal users, external customers, both.",
+      title: "AI adoption",
+      description: "People use AI they trust. I start with the people doing the work and find where it actually helps. Then I build it with them, and stay until it's part of how they work.",
     },
     {
-      title: "Product design and user research",
-      description: "Most product problems are definition problems.<br>The wrong thing was built because the right question was never asked.<br>I work at that layer: users, mental models, information architecture, interaction.",
+      title: "Operations",
+      description: "I find the constraint and fix it at the source. I did that at Amazon for more than six years, in a 2,200-person organization serving more than a million sellers.",
     },
     {
-      title: "Brand identity and website builds",
-      description: "Strategy first: what does it need to say, look like, and accomplish.<br>Everything follows from that: visual system, site design, e-commerce, fulfillment.<br>Consulting engagements are structured through Army of Me LLC.",
-    },
-    {
-      title: "Operations transformation",
-      description: "I've redesigned systems that had to work for millions of businesses simultaneously.<br>The method is the same at any scale: find the constraint, fix it at the source, measure the delta.",
+      title: "Design research",
+      description: "Most product problems are definition problems. Something gets built before anyone asks the right questions. That's where I start. I've done that for Microsoft, Motorola and UPS, among others.",
     },
   ],
-  background: "Twenty years. Product design. Brand. UX. Operations.<br>Amazon at scale. 600,000 labor hours removed through AI/ML/AWS automation.<br>Consulting and brand builds from zero. Army of Me LLC and Tiny Food Foundry.",
+  background: "I've spent twenty years in design research and operations. More than six of those were at Amazon, where I removed 600,000+ labor hours with AI and automation. Now I'm COO of QED, and I consult through Army of Me.",
   cta: {
     phone: "(415) 335-9911",
     phoneHref: "tel:+14153359911",
