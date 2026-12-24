@@ -215,6 +215,12 @@ const inStartingFace = (look) => FontdantFonts.facesOf(look.fontdant).text === "
 
 const lines = (values) => Object.entries(values).map(([name, value]) => `  ${name}: ${value};`).join("\n");
 const rule = (selector, values) => `${selector} {\n${lines(values)}\n}`;
+/* The build's CSS minifier keeps six digits of a number. A line height such as 1.42857143 would become 1.42857, and
+   14px text would then sit on a line just under 20px. A sum of two short numbers comes through whole. */
+const exactLeading = (text) => text.replace(/(--fd-[a-z-]+-leading: )(\d+\.\d+)(?=;)/g, (whole, name, number) => {
+  const value = Number(number), short = Number(value.toPrecision(6)), rest = Number((value - short).toPrecision(3));
+  return rest ? `${name}calc(${short} ${rest < 0 ? "-" : "+"} ${Math.abs(rest).toFixed(8)})` : whole;
+});
 const SELECTOR = { dark: ':root,\n[data-theme="dark"]', light: '[data-theme="light"]' };
 
 export function lookCss(input) {
@@ -243,10 +249,12 @@ export function lookCss(input) {
 
   return [
     "/* Generated from look.json by look.mjs. Do not edit: npm run look:build */",
-    type.trim(),
+    exactLeading(type.trim()),
     rule(":root", {
       "--site-wwm-family": starting ? "system-ui, -apple-system, sans-serif" : "var(--fd-face-text)",
       "--site-optical-sizing": starting ? "none" : "auto",
+      // The dark strip's ground, readable from a light page: Work With Me paints it behind its intro.
+      "--site-strip-bg": look.modes.dark.colors.bg,
     }),
     ...colours,
     `@media (prefers-contrast: more) {\n${contrast.join("\n")}\n}`,
