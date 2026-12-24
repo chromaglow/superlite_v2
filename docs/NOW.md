@@ -27,7 +27,6 @@ Post dates come from the build's time zone. GitHub builds in UTC; a build on a c
   - Weyland-Yutani post: a picture described as "optimized_IMG_1154"
   - "Mu-so Qb 2" in the text, "Mu-so Qb2" in the picture descriptions
   - Some picture descriptions repeat ("Templates", "Iterations", "Fitting", "Pendant sketches")
-  - The Pugs page still shows "Placeholder" text
 
 ## Open bugs
 

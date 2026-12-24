@@ -1,8 +1,12 @@
 ---
+import type { ImageMetadata } from "astro";
+import { Image } from "astro:assets";
 import Layout from "../layouts/Layout.astro";
 import { pugsPageContent } from "../config";
 
 const { seo, owner, dogs } = pugsPageContent;
+
+const photos = import.meta.glob<{ default: ImageMetadata }>("../assets/pugs/*.jpg", { eager: true });
 ---
 
 <Layout seo={seo}>
@@ -44,10 +48,14 @@ const { seo, owner, dogs } = pugsPageContent;
       <div class="flex flex-col gap-6">
         {dogs.map((dog) => (
           <div class="border border-text/10 rounded-lg p-5">
-            <!-- Photo placeholder -->
-            <div class="w-full h-48 bg-surface rounded-md mb-4 flex items-center justify-center">
-              <span class="fd-eyebrow text-site-panel-text-ghost">Photo coming soon</span>
-            </div>
+            <Image
+              src={photos[`../assets/pugs/${dog.photo}.jpg`].default}
+              alt={dog.photoAlt}
+              widths={[400, 800, 1260]}
+              sizes="(min-width: 672px) 584px, calc(100vw - 90px)"
+              class="w-full aspect-square sm:aspect-[4/3] object-cover rounded-md mb-4"
+              style={`object-position: ${dog.photoPosition}`}
+            />
 
             <h2 class="fd-heading-md font-bold mb-1">{dog.name}</h2>
             <p class="fd-caption opacity-50 mb-3">{dog.breed} · {dog.color}</p>
