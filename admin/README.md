@@ -18,7 +18,7 @@ You need a Cloudflare account that looks after your domain, and this repo on you
 
 1. **Protect the address first.** In Cloudflare, open Zero Trust, then Access, then Applications. Add a self-hosted application for the admin address, with one Allow rule for your own email address. Do this before step 5, so the page is never open.
 2. **Note two values** from that screen: the application's **audience tag** (64 letters and digits) and your **team domain** (it ends in `cloudflareaccess.com`).
-3. **Make a GitHub key.** On GitHub: Settings, Developer settings, Fine-grained tokens. Give it this one repo only, with **Contents: read and write** and **Actions: read**. Nothing else. Set an end date and put it in your calendar.
+3. **Make a GitHub key.** On GitHub: Settings, Developer settings, Fine-grained tokens. Give it this one repo only, with **Contents: read and write** and **Actions: read**. Nothing else. (Without the second one, publishing works but the panel may not be able to tell you when it is live.) Set an end date and put it in your calendar.
 4. **Make the practice branch.** On GitHub, create a branch named `look-practice` from the branch that holds the look files.
 5. **Put it online.** In this folder:
 

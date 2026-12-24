@@ -100,6 +100,10 @@ export class GitHub {
   }
 
   /** What became of a commit: the run of the site's own publishing job. */
+  commitLink(commit) {
+    return `https://github.com${this.repo.slice(6)}/commit/${commit}`;
+  }
+
   async runFor(commit) {
     const { data } = await this.call('check the publishing job', `/actions/runs?head_sha=${commit}&event=push&per_page=20`);
     const run = (data.workflow_runs ?? []).find((r) => r.path?.split('@')[0] === '.github/workflows/deploy.yml');

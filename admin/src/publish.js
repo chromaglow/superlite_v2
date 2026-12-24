@@ -65,13 +65,20 @@ async function commit(github, made, base, message) {
 
 const publishedBase = async (github, id) => ({ base: (await github.lookAt(id)).base });
 
-/** @returns {{ state: 'practice'|'publishing'|'live'|'failed', message: string, link?: string }} */
+/** @returns {{ state: 'practice'|'publishing'|'live'|'failed'|'unknown', message: string, link?: string }} */
 export async function publishStatus(github, id) {
   if (!COMMIT_ID.test(id ?? '')) throw new Refusal(400, 'bad-commit', 'That is not something the admin published.');
   if (github.branch !== LIVE_BRANCH) {
     return { state: 'practice', message: `Saved to the practice branch “${github.branch}”. The live site has not changed.` };
   }
-  const run = await github.runFor(id);
+  let run;
+  try {
+    run = await github.runFor(id);
+  } catch (error) {
+    if (!(error instanceof Refusal)) throw error;
+    // The look is saved by now. Not being able to follow the build is no reason to say it failed.
+    return { state: 'unknown', message: 'Saved to GitHub, but the admin could not check the build. The site usually changes within a few minutes.', link: github.commitLink(id) };
+  }
   if (!run) return { state: 'publishing', message: 'Saved. Waiting for the site to start building.' };
   if (!run.done) return { state: 'publishing', message: 'Publishing. The site is being built; this takes about a minute and a half.', link: run.link };
   if (run.result === 'success') return { state: 'live', message: 'Live. A browser that had the site open can show the old look for up to 10 minutes.', link: run.link };

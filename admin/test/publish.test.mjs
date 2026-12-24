@@ -138,7 +138,6 @@ test('refused: extra CSS hidden in any value of a look', async () => {
     return look;
   };
   for (const path of places) {
-    if (path.join('.') === 'name') continue;   // a free text: checked below
     for (const value of [NASTY[0], NASTY[1]]) await refused(await admin.change('publish', { look: change(path, value), base }), 422, 'bad-look');
   }
   for (const value of NASTY) {
@@ -152,13 +151,6 @@ test('refused: extra CSS hidden in any value of a look', async () => {
   for (const add of [{ fonts: { x: { files: [{ src: 'https://evil.example/x.woff2' }] } } }, { extensions: { roles: [{ name: 'x', size: '1rem;}' }] } }, { styles: {} }]) {
     await refused(await admin.change('publish', { look: { ...startLook, fontdant: { ...startLook.fontdant, ...add } }, base }), 422, 'bad-look');
   }
-});
-
-test('the look’s name is free text, and never reaches the stylesheet or the commit message', async () => {
-  const look = { ...loudLook, name: '*/ body{display:none} /* </style>' };
-  const { commit } = await (await admin.change('publish', { look, base: (await state()).base })).json();
-  assert.ok(!github.filesAt(commit)[CSS].includes('display:none'));
-  assert.ok(!github.commits.get(commit).message.includes('display'));
 });
 
 test('refused: a change that did not come from the admin page itself', async () => {
@@ -281,6 +273,22 @@ test('on the live branch it says publishing, then live, or failed and where', as
     assert.equal(failed.link, `https://github.com/${REPO}/actions/runs/42`);
     live.github.runs.set(commit, { status: 'completed', conclusion: 'cancelled' });
     assert.equal((await status()).state, 'failed');
+  } finally { await live.stop(); }
+});
+
+test('a published look is not called a failure because the key may not read the build', async () => {
+  const live = await startAdmin({ settings: { GITHUB_BRANCH: 'main' } });
+  try {
+    const commit = live.github.head();
+    live.github.refs.set('main', commit);
+    for (const code of [401, 403, 404, 500]) {
+      live.github.fail = (method, path) => (path.includes('/actions/') ? code : 0);
+      const response = await live.ask(`/_admin/api/status?commit=${commit}`);
+      const body = await response.json();
+      assert.deepEqual([response.status, body.state], [200, 'unknown']);
+      assert.match(body.message, /^Saved to GitHub/);
+      assert.equal(body.link, `https://github.com/${REPO}/commit/${commit}`);
+    }
   } finally { await live.stop(); }
 });
 
