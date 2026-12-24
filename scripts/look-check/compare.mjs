@@ -122,6 +122,6 @@ if (process.exitCode !== 2) {
   }
   await writeFile(join(OUT, "report.md"), md.join("\n"));
   await writeFile(join(OUT, "report.json"), JSON.stringify({ line, total, partial: !!wanted, baseline: index.commit, extra, results }, null, 1));
-  console.log(`\n${line}\nReport: ${join(OUT, "report.md")}`);
+  console.log(`\n${wanted ? "PARTIAL, not proof. " : ""}${line}\nReport: ${join(OUT, "report.md")}`);
   process.exitCode = total ? 1 : 0;
 }
