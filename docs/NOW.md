@@ -6,14 +6,13 @@ Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the w
 
 - The rebuilt site is **live** since 2026-12-24 (`30403cd` on `main`): colour and type come from one saved look (Fournee), with the approved post fixes and picture descriptions. Every live page and file was compared with a build of the same commit: identical.
 - The admin page is online behind its login. Its panel, a publish and an undo were tried on the real address, on the practice branch.
-- The admin's code now publishes to `main`. Until the owner has deployed that version, the running admin still publishes to `look-practice`.
+- The admin publishes to `main`, the live site. The owner has published a look there and gone back to the starting one; the live site was checked after both.
 - The site before the rebuild is `e5a2b8b`.
 
 ## Next, in order
 
-1. Owner deploys the admin (`05-connect-admin-to-live-site.cmd` in the resume project's `_for-ezra` folder).
-2. One real publish with the owner, and check it on the live site.
-3. Fix the open bugs below.
+1. Fix the open bugs below.
+2. In the admin, say when a draft also changes pages you are not looking at. Dark pages and Work With Me have separate colours, but one Publish sends both, and on a dark page nothing shows that a Work With Me draft is waiting.
 
 If the live site ever looks wrong, put the previous version back first and look into it second.
 
@@ -21,7 +20,6 @@ Post dates come from the build's time zone. GitHub builds in UTC; a build on a c
 
 ## Open asks for the owner
 
-- Deploy the admin (step 1).
 - Possible typos in approved wording, not changed:
   - Riser feet post: "these will not been visible"
   - Mondrian post: "utilized tweezer and Xacto", "Different height color panels enhances"

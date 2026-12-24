@@ -15,7 +15,7 @@ Read `docs/NOW.md` first: where things stand and what is next. `HANDOFF.md` is o
 As of 2026-12-24:
 
 - The rebuild on Fournee is **live**: `main` holds it, and a push to `main` publishes the site.
-- The private admin page is online at `admin.ezrashively.com`. The code publishes to `main`; `docs/NOW.md` says whether that version is deployed.
+- The private admin page is online at `admin.ezrashively.com`. It publishes to `main`.
 - `/work-with-me` is part of this repo's GitHub Pages build like every other page. `collab-deploy/` is an old separate copy that the build does not use.
 
 ---
