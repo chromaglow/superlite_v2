@@ -141,14 +141,14 @@ test('when the login keys cannot be fetched, nobody gets in', async () => {
   }
 });
 
-test('the committed config: no second address, no private values, not aimed at the live site', () => {
+test('the committed config: no second address, no private values, aimed at the live site since the owner said yes', () => {
   const text = readFileSync(`${adminDir}/wrangler.jsonc`, 'utf8');
   const config = JSON.parse(text.replace(/^\s*\/\/.*$/gm, ''));
   assert.equal(config.workers_dev, false);
   assert.equal(config.preview_urls, false);
   assert.equal(config.assets.run_worker_first, true);
   assert.match(config.build.command, /--deploy$/);
-  assert.notEqual(config.vars.GITHUB_BRANCH, 'main');
+  assert.equal(config.vars.GITHUB_BRANCH, 'main');
   assert.equal(config.observability.logs.invocation_logs, false);
   assert.equal(config.observability.traces.enabled, false);
   const secret = ['ACCESS_TEAM_DOMAIN', 'ACCESS_AUD', 'ALLOWED_EMAIL', 'GITHUB_TOKEN'];

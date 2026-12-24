@@ -27,8 +27,8 @@
   "vars": {
     "ADMIN_HOST": "admin.ezrashively.com",
     "GITHUB_REPO": "ezrashivelystjarna/superlite_v2",
-    // A practice branch. Publishing reaches the live site only when this says "main".
-    "GITHUB_BRANCH": "look-practice"
+    // "main" is the live site. Any other branch is for practice: see README.md.
+    "GITHUB_BRANCH": "main"
   },
 
   // Values live in Cloudflare only. Deploying fails if one is missing, and so does every request.

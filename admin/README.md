@@ -40,15 +40,11 @@ You need a Cloudflare account that looks after your domain, and this repo on you
 
 If any setting is missing or misspelled, the page refuses everyone and says it is not set up. The Worker's log in Cloudflare names the setting, never its value.
 
-## Practice first, then go live
+## Live, and how to practise
 
-Publishing goes to the `look-practice` branch and the pages come from the practice copy. The panel says so. The live site does not change.
+`GITHUB_BRANCH` in `wrangler.jsonc` is `main`. The pages come from the live site, and Publish changes it for everyone, usually within a few minutes. The panel says "publishing", then "live", or that it failed and where.
 
-The practice copy shows the pages as they were when you ran `npm run pack`. Your published practice looks are painted on top. To see newer pages, build, pack and deploy again.
-
-To go live, first put the new look code on `main`. Then, from that same version of the code, change `GITHUB_BRANCH` in `wrangler.jsonc` to `main` and run `npx wrangler deploy`. The practice copy is then left out. From then on, Publish changes the site for everyone, usually within a few minutes. The panel says "publishing", then "live", or that it failed and where.
-
-**After any change in `src/theme`, deploy the admin again.** It carries its own copy of the code that makes the style sheet, and an old copy would write an old style sheet. If that is forgotten, the site's build stops at "Check the look" and the site stays as it was.
+To practise without touching the live site, set `GITHUB_BRANCH` to `look-practice`, build the site, run `npm run pack -- <folder of the built site>`, and deploy. The panel then says it is a practice copy. It shows the pages as they were when you packed them, with your practice looks painted on top. Set it back to `main` and deploy again when you are done.
 
 ## When something goes wrong
 

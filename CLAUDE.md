@@ -12,11 +12,10 @@ Design principle: **Great design is invisible.**
 
 Read `docs/NOW.md` first: where things stand and what is next. `HANDOFF.md` is out of date.
 
-As of 2026-12-23:
+As of 2026-12-24:
 
-- The live site is built from `main` and still has colours and fonts typed into its pages.
-- The rebuild on Fournee is on branch `fournee`. It is **not** on `main`, so it is **not live**. It goes live only after the owner's yes. A push to `main` publishes the site.
-- The private admin page is built and reviewed but **not deployed**.
+- The rebuild on Fournee is **live**: `main` holds it, and a push to `main` publishes the site.
+- The private admin page is online at `admin.ezrashively.com`. The code publishes to `main`; `docs/NOW.md` says whether that version is deployed.
 - `/work-with-me` is part of this repo's GitHub Pages build like every other page. `collab-deploy/` is an old separate copy that the build does not use.
 
 ---
@@ -54,9 +53,8 @@ Build output stays inside the repo (or use a separate worktree). Building to a f
 
 `admin/` is a private Cloudflare Worker for `admin.ezrashively.com`, behind a login for the owner only. It shows the site with the Fournee panel, keeps a draft, publishes `look.json` and `look.css` in one commit, and lists earlier looks. Setup and use: `admin/README.md`.
 
-- **Not deployed yet.** Do not open or look up its address from the owner's computer until its DNS record exists.
-- **Now:** `GITHUB_BRANCH` in `admin/wrangler.jsonc` is `look-practice`. Publishing changes only that branch, and the admin shows a copy of the site packed into it. The live site does not change.
-- **At go-live:** put the look code on `main` first, then set `GITHUB_BRANCH` to `main` and deploy the admin again. From then on Publish changes the live site and commits to `main`, so pull before you work.
+- **Publish changes the live site.** `GITHUB_BRANCH` in `admin/wrangler.jsonc` is `main`, so each publish is a commit on `main`. Pull before you work.
+- **To practise without touching the site,** set it to another branch and pack a copy of the site: see `admin/README.md`.
 - **After any change in `src/theme`, deploy the admin again.** It carries its own copy of the code that makes the style sheet. An old copy writes an old style sheet, and the build's "Check the look" step then fails.
 
 ### The look check

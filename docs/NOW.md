@@ -1,31 +1,27 @@
 # Now
 
-Last updated 2026-12-23. Read this first, then `CLAUDE.md`. Why things are the way they are: `docs/look-decisions.md`.
+Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the way they are: `docs/look-decisions.md`.
 
 ## Where things stand
 
-- The site is rebuilt so that colour and type come from one saved look (Fournee). The approved post fixes and picture descriptions are merged in.
-- All of it is on branch `fournee`. **Nothing is live from it.** `main` is unchanged.
-- `origin/fournee` and `origin/look-practice` were last pushed at `1bafbb5`. Notes committed after that may not be pushed.
-- The private admin page is built, tested and passed a security review at `1bafbb5`. It is **not deployed**: the automatic safety check on the owner's computer refused the deploy, and it was not retried.
-- At `1bafbb5`: site build 0 errors, admin tests 75 of 75, look tests 25 of 25. One run of the admin browser test timed out, then passed twice.
+- The rebuilt site is **live** since 2026-12-24 (`30403cd` on `main`): colour and type come from one saved look (Fournee), with the approved post fixes and picture descriptions. Every live page and file was compared with a build of the same commit: identical.
+- The admin page is online behind its login. Its panel, a publish and an undo were tried on the real address, on the practice branch.
+- The admin's code now publishes to `main`. Until the owner has deployed that version, the running admin still publishes to `look-practice`.
+- The site before the rebuild is `e5a2b8b`.
 
 ## Next, in order
 
-1. Owner puts the admin online (`03-put-admin-online.cmd` in the resume project's `_for-ezra` folder), or says yes to the deploy.
-2. Check from outside the owner's computer that the address asks for a login.
-3. Owner signs in and tries the panel. Publishing goes to `look-practice`, not the live site.
-4. Owner looks at the side by side: `scripts/look-check/reports/side-by-side/index.html`.
-5. Owner gives the yes to go live.
-6. Merge `fournee` into `main`, watch the deploy, check the live site.
-7. Set `GITHUB_BRANCH` to `main` in `admin/wrangler.jsonc`, deploy the admin again, and do one real publish with the owner.
+1. Owner deploys the admin (`05-connect-admin-to-live-site.cmd` in the resume project's `_for-ezra` folder).
+2. One real publish with the owner, and check it on the live site.
+3. Fix the open bugs below.
 
-If the live site looks wrong, put the previous version back first and look into it second.
+If the live site ever looks wrong, put the previous version back first and look into it second.
+
+Post dates come from the build's time zone. GitHub builds in UTC; a build on a computer in another zone can show some dates a day earlier. Compare with `TZ=UTC npm run build`.
 
 ## Open asks for the owner
 
-- Put the admin online (step 1).
-- The yes to go live (step 5). It covers the new look code and the new words together.
+- Deploy the admin (step 1).
 - Possible typos in approved wording, not changed:
   - Riser feet post: "these will not been visible"
   - Mondrian post: "utilized tweezer and Xacto", "Different height color panels enhances"
@@ -39,8 +35,8 @@ If the live site looks wrong, put the previous version back first and look into 
 
 | Id | What | Note |
 |---|---|---|
-| `superlitev2-12f381` | Pugs page: the "Call or Text" button words are white on white | Old fault, kept so the look matches. Fix after go-live |
-| `superlitev2-bf44be` | About page: the phone box under Connect never copies the number | Old fault. Fix after go-live |
+| `superlitev2-12f381` | Pugs page: the "Call or Text" button words are white on white | Old fault, kept so the look matches. Fix next |
+| `superlitev2-bf44be` | About page: the phone box under Connect never copies the number | Old fault. Fix next |
 | `superlitev2-6a92a7.18` | A light look prints the About page without the logo | Not seen with today's dark look |
 
 ## Known limits
