@@ -146,6 +146,7 @@ try {
   // Publish through the panel's own button.
   await again.page.click('[data-toppub]');
   await again.page.click('[data-pubgo]');
+  await again.page.locator('.la-ask').getByRole('button', { name: 'Both' }).click();
   await said(again.page, 'practice branch');
   const saved = JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]);
   assert.equal(saved.modes.dark.colors.text, PAGES[0].colour);
@@ -342,6 +343,67 @@ try {
   await again.page.screenshot({ path: join(shots, 'unreadable-draft.png') });
   await again.page.keyboard.press('Escape');
   console.log('ok  the panel stays readable while the page wears a look nobody can read');
+
+  // A draft made on Work With Me does not go out unseen from Home.
+  {
+    const { page } = again;
+    const look = () => JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]);
+    const draftNow = () => page.evaluate(async () => (await (await fetch('/_admin/api/state')).json()).draft?.look ?? null);
+    const set = async (name, colour) => {
+      await page.locator(`[data-hex="${name}"]`).fill(colour);
+      await page.locator(`[data-hex="${name}"]`).press('Enter');
+      await said(page, 'Draft kept');
+    };
+    const publish = async () => { await page.click('[data-toppub]'); await page.click('[data-pubgo]'); };
+    const ask = page.locator('.la-ask');
+    const go = async (path) => { await page.goto(origin + path); await ready(page); };
+    admin.github.commitFiles('look-practice', { [LOOK]: serializeLook(startLook), [CSS]: lookCss(startLook) }, 'Look: start again');
+    await clearDraft();
+    await go('/work-with-me/');
+    await set('bg', '#6D6D6D');
+    await go('/');
+    const note = page.locator('[data-notice]');
+    assert.match(await note.textContent(), /changes nothing on this page\. It changes Work With Me/);
+    await set('muted', '#B3B3B3');
+
+    const before = admin.github.head();
+    await publish();
+    await ask.waitFor();
+    await page.screenshot({ path: join(shots, 'ask.png') });
+    await page.keyboard.press('Escape');
+    await page.waitForFunction(() => /Not published: you cancelled/.test(document.querySelector('[data-pubflash]').textContent));
+    assert.ok(await page.locator('.la-drawer').isVisible());
+    assert.equal(admin.github.head(), before);
+    await page.click('[data-pubgo]');
+    await ask.getByRole('button', { name: 'Only the dark pages' }).click();
+    await said(page, 'practice branch');
+    assert.deepEqual([look().modes.dark.colors.muted, look().modes.light.colors.bg], ['#B3B3B3', startLook.modes.light.colors.bg]);
+    assert.equal((await draftNow()).modes.light.colors.bg, '#6D6D6D');
+    assert.match(await note.textContent(), /Work With Me/);
+
+    await go('/');   // the part left behind is still there on the next visit
+    await page.screenshot({ path: join(shots, 'other-draft.png') });
+    await set('text', '#EEEEEE');
+    await go('/');
+    assert.match(await note.textContent(), /It also changes Work With Me/);
+    await note.getByRole('button', { name: 'Drop only Work With Me' }).click();
+    await page.waitForFunction(() => !document.querySelector('[data-notice]').textContent.includes('Work With Me'));
+    await ready(page);
+    const rest = await draftNow();
+    assert.deepEqual([rest.modes.dark.colors.text, rest.modes.light.colors.bg], ['#EEEEEE', startLook.modes.light.colors.bg]);
+    await publish();   // nothing hidden is left, so no question
+    await said(page, 'practice branch');
+    assert.equal(await ask.count(), 0);
+    assert.equal(look().modes.dark.colors.text, '#EEEEEE');
+
+    await set('text', '#DDDDDD');   // and the other way round: a dark draft, seen from Work With Me
+    await go('/work-with-me/');
+    await note.getByRole('button', { name: 'See the dark pages' }).click();
+    await page.waitForURL(`${origin}/`);
+    await ready(page);
+    assert.equal(await role(page, 'text'), '#DDDDDD');
+    console.log('ok  a draft for pages out of sight is named, and Publish asks before sending it');
+  }
 
   problems.splice(0, problems.length, ...problems.filter((p) => !/status of (409|502)|ERR_FAILED/.test(p)));
   assert.deepEqual(problems, []);

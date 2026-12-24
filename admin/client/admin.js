@@ -14,6 +14,10 @@ const GIVE_UP_MS = 15 * 60_000;
 
 const html = document.documentElement;
 const mode = html.dataset.theme === 'light' || (!html.dataset.theme && /^\/work-with-me\/?$/.test(location.pathname)) ? 'light' : 'dark';
+// The look has two sets of colours and the panel shows one. This is the other one, which this page cannot show.
+const other = mode === 'dark'
+  ? { mode: 'light', name: 'Work With Me', here: 'the dark pages', path: '/work-with-me/' }
+  : { mode: 'dark', name: 'the dark pages', here: 'Work With Me', path: '/' };
 const attrsBefore = new Map();
 const sheet = Object.assign(document.createElement('style'), { id: 'look-preview' });
 document.head.append(sheet);
@@ -213,8 +217,24 @@ function notice() {
   drawer.notice.hidden = !draft;
   if (!draft) return;
   const old = state.draft.base && state.draft.base !== state.base;
+  const words = [old ? 'The published look changed after you started this draft. Publishing the draft replaces it.' : 'You are looking at a draft from an earlier visit.'];
+  const parts = [];
+  if (changesOther(draft)) {
+    if (JSON.stringify(draft) === JSON.stringify(withOther(state.look, draft))) words[0] = 'You have a draft, but it changes nothing on this page.';
+    words.push(`It also changes ${other.name}, which you cannot see from here.`.replace('also ', words[0].startsWith('You have') ? '' : 'also '));
+    parts.push(
+      action(`See ${other.name}`, async () => { await saveDraftNow(); location.href = other.path; }),
+      action(`Drop only ${other.name}`, async () => {
+        await saveDraftNow();
+        const rest = withOther(draft, state.look);
+        await keepDraft(JSON.stringify(rest) === JSON.stringify(state.look) ? null : rest, state.draft.base);
+        await mount();
+      }),
+    );
+  }
   drawer.notice.append(
-    line(old ? 'The published look changed after you started this draft. Publishing the draft replaces it.' : 'You are looking at a draft from an earlier visit.'),
+    line(words.join(' ')),
+    ...parts,
     action('Drop the draft', async () => {
       await api('draft/clear', {});
       state.draft = null;
@@ -223,17 +243,58 @@ function notice() {
   );
 }
 
+/* ── the colours this page cannot show ── */
+
+const sameJson = (a, b) => JSON.stringify(a) === JSON.stringify(b);
+const changesOther = (look) => !sameJson(look.modes[other.mode], state.look.modes[other.mode]);
+/** `look`, with the colours this page cannot show taken from `from`. */
+const withOther = (look, from) => ({ ...look, modes: { ...look.modes, [other.mode]: from.modes[other.mode] } });
+
+async function keepDraft(look, base) {
+  await api(look ? 'draft' : 'draft/clear', look ? { look, base } : {});
+  state.draft = look && { look, base };
+  draft = look;
+}
+
+/** Publish sends both sets of colours. When the draft holds some this page cannot show, the person says what goes. */
+function askAboutOther(look) {
+  const shared = ['fontdant', 'standard', 'sprinkles'].some((part) => !sameJson(look[part], state.look[part]));
+  const dialog = document.createElement('dialog');
+  dialog.className = 'la-ask';
+  dialog.setAttribute('aria-labelledby', 'la-ask-title');
+  dialog.innerHTML = `<h3 id="la-ask-title">Your draft also changes ${other.name}</h3>
+    <p>You cannot see those changes from this page. What should be published?</p>
+    ${shared ? '<p>Fonts, text sizes and other shared settings are changed too. They go out everywhere either way.</p>' : ''}
+    <div class="la-ask__acts"><button type="button" class="la-button" value="here">Only ${other.here}</button>
+    <button type="button" class="la-button" value="both">Both</button>
+    <button type="button" class="la-button" value="">Cancel</button></div>`;
+  return new Promise((resolve) => {
+    dialog.addEventListener('click', (event) => { if (event.target.matches('button')) dialog.close(event.target.value); });
+    dialog.addEventListener('keydown', (event) => event.stopPropagation());   // Esc closes this question, not the drawer
+    dialog.addEventListener('close', () => { dialog.remove(); resolve(dialog.returnValue); });
+    drawer.root.append(dialog);
+    dialog.showModal();
+  });
+}
+
 /* ── publishing ── */
 
 async function publish() {
+  let kept = null;   // the other colours, when they stay behind as a draft
+  if (changesOther(currentLook())) {
+    const answer = await askAboutOther(currentLook());
+    if (!answer) throw new Error('you cancelled.');
+    if (answer === 'here') kept = currentLook();
+  }
   publishing = true;
   clearTimeout(saveTimer);
   saveTimer = 0;
   try {
-    const look = currentLook();
+    const look = kept ? withOther(currentLook(), state.look) : currentLook();
     drawer.say('Publishing…');
     const done = await save('publish', { look, base: state.base });
     published(look, done);
+    if (kept) await keepOther(withOther(look, kept));
     await watch(done.commit);
   } finally {
     publishing = false;
@@ -255,6 +316,20 @@ async function save(path, body) {
     drawer.notice.replaceChildren(line(message), action('Reload the page', () => location.reload()));
     drawer.say(message, { bad: true });
     throw new Error(message);
+  }
+}
+
+/** Publishing clears the draft, so what stays behind is saved again. The look is out by now: a failure here is only about the draft. */
+async function keepOther(look) {
+  state.draft = { look, base: state.base };
+  draft = look;
+  settled = fingerprint(look);
+  notice();
+  try {
+    await keepDraft(look, state.base);
+  } catch {
+    settled = '';
+    drawer.say(`Published. The draft for ${other.name} is still on this page but was not saved.`, { bad: true });
   }
 }
 

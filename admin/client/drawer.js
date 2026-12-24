@@ -79,6 +79,7 @@ export function buildDrawer({ onOpen, onClose }) {
   setWidth(WIDTH);
 
   return {
+    root,
     open,
     isOpen: () => !drawer.hidden,
     panel: $('[data-panel]'),

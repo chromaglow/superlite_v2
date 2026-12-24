@@ -30,6 +30,12 @@
 
 .la-notice { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; padding: 0.75rem 1rem; background: var(--fr-bg); border: 1px solid var(--fr-accent); border-radius: 0.375rem; }
 .la-notice p { flex: 1 1 16rem; color: var(--fr-text); }
+.la-ask { max-width: min(32rem, calc(100vw - 2rem)); margin: auto; padding: 1.25rem; background: var(--fr-surface); color: var(--fr-text); border: 1px solid var(--fr-accent); border-radius: 0.5rem;
+  font-size: var(--fd-body-sm-size); line-height: 1.45; text-align: left; }
+.la-ask::backdrop { background: var(--fr-scrim); }
+.la-ask h3 { margin: 0 0 0.5rem; font-size: var(--fd-heading-sm-size); font-weight: var(--fd-heading-sm-weight); }
+.la-ask p { margin: 0 0 0.75rem; color: var(--fr-text-secondary); }
+.la-ask__acts { display: flex; flex-wrap: wrap; gap: 0.75rem; }
 .la-earlier { display: flex; flex-direction: column; margin: 0; padding: 0; list-style: none; }
 .la-earlier li { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 1rem; padding: 0.5rem 0; border-top: 1px solid var(--fr-border); }
 .la-earlier li p { grid-column: 1; color: var(--fr-text); }
