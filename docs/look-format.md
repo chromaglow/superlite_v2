@@ -1,0 +1,97 @@
+# The look: files, format and how to use them
+
+The site's colours and type come from one saved look. Pages name roles, never colours or fonts.
+
+## The two files
+
+| File | What it is |
+|---|---|
+| `src/theme/look.json` | The recipe. The only place a colour or type choice is kept |
+| `src/theme/look.css` | Generated from it. Never edited by hand |
+
+**Publish writes these two and nothing else, together, in one commit.** The paths are exported as `LOOK_FILES.recipe` and `LOOK_FILES.css`.
+
+## The module
+
+`src/theme/look.mjs` does everything. It is plain JavaScript with no file access, no Node APIs and no network, so the site build, the tests and the admin Worker run the same code. It imports Fournée's engine from `src/theme/fournee/mise.mjs`, so a bundler picks that up by itself.
+
+| Export | What it does |
+|---|---|
+| `LOOK_FILES` | `{ recipe, css }`, the two repo paths |
+| `validateLook(input)` | `{ ok, errors, look }`. `input` is an object or JSON text. `errors` is a list of plain sentences. `look` is the tidied look when `ok`, otherwise `null` |
+| `lookCss(look)` | The full text of `look.css`. Throws if the look is not valid |
+| `serializeLook(look)` | The exact text of `look.json`. Throws if the look is not valid |
+| `modeRecipe(look, mode)` | A standard Fournée recipe for one mode, to open in the panel |
+| `withRecipe(look, mode, recipe)` | A new look with the panel's `steps.recipe()` put into one mode. Colours change in that mode only; type, spec and Sprinkles are shared, so they change for both |
+| `checkLook(look)` | Fournée's readability and type checks: `[{ mode, id, label, level, detail }]`, failures only. They warn, they do not block |
+| `htmlAttrs(look, mode)` | The attributes a page's `<html>` needs |
+| `fontPreloads(look, page?)` | The font files to preload. `page` is `'work-with-me'` or left out |
+
+`mode` is `'dark'` or `'light'`.
+
+## The recipe
+
+```json
+{
+  "format": "ezrashively-look/1",
+  "name": "Black and white",
+  "modes": {
+    "dark":  { "scheme": "Dark",  "colors": { "bg": "#000000", "text": "#FFFFFF" } },
+    "light": { "scheme": "Light", "colors": { "bg": "#FFFFFF", "text": "#000000" } }
+  },
+  "fontdant": { "faces": { "display": "inter", "text": "inter", "mono": "jetbrains-mono" } },
+  "standard": null,
+  "sprinkles": true
+}
+```
+
+- **A Fournée recipe holds one set of colours, and this site needs two.** So this file holds both, and `modeRecipe` hands out a normal Fournée recipe for either.
+- `dark` is the main site and the top strip of Work With Me. `light` is the rest of Work With Me. They are names of places: a look may put light colours in `dark`.
+- `colors` needs the eleven core roles: `bg surface border text muted accent accent-text button button-text progress-fill progress-track`. Status, series and tag roles are optional and fall back to Fournée's.
+- A mode may also have `overrides` (calculated roles pinned by hand) and `fills` (gradients), as in Fournée.
+- Calculated roles, such as `text-secondary`, are accepted in `colors` because the panel includes them, then dropped and worked out again.
+- `fontdant` may have `mode`, `scaling`, `faces`, `fit`, `dials` and `roles`. Faces must be in Fournée's library. Added fonts and extension roles are refused.
+
+## What validation refuses
+
+It refuses, it does not repair. An unknown key anywhere, or a value that is not exactly a `#RRGGBB` colour, a known name, or a plain number or size, is an error. No text from the recipe other than those reaches the CSS: the look's name is not written into it. The input may be at most 64 KB.
+
+## Publishing, step by step
+
+1. Take the look the page was opened with, and the panel's recipe for the mode being edited.
+2. `withRecipe(look, mode, recipe)`, then `validateLook(...)`. Stop on errors and show them.
+3. Write `serializeLook(look)` to `LOOK_FILES.recipe` and `lookCss(look)` to `LOOK_FILES.css` in one commit. Never take CSS from the browser.
+
+The same look always gives the same bytes. `npm run look:check` fails if `look.css` does not match `look.json`.
+
+## Previewing a look on a page
+
+Add `<style>` with `lookCss(look)` at the end of `<head>`, and set `htmlAttrs(look, mode)` on `<html>`. It replaces the built look completely, both modes.
+
+While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's own mode follows live. The dark strip on Work With Me belongs to the other mode, so it does not move, which is right.
+
+## The CSS
+
+- Dark colours are on `:root` and `[data-theme="dark"]`, light ones on `[data-theme="light"]`. The mode is set in the page. The visitor's system setting is never read.
+- **A strip in the other mode:** put `data-theme="dark"` on it, and paint its own `background` and `color`, because an inherited `color` is already worked out.
+- `color-scheme` is not set, because the site has none today and it would change scrollbars and focus rings.
+- Visitors who ask their system for more contrast get Fournée's slightly stronger quiet gray.
+
+## The hand-written part
+
+`src/theme/site.css` holds everything calculated from the roles (`--site-*`). Publish never touches it.
+
+## The panel and the fonts
+
+- **Panel:** `src/theme/panel/`. The site never imports it, so it is not in the build. Load it with `FourneePanel.load()` from `load-panel.js`. `FOURNEE_VERSION` is beside it.
+- **Fonts:** `public/fonts/library/<font>/`, all of Fournée's library, so any face can be published. Served at `/fonts/library`, which is the panel's `baseUrl`. A visitor downloads only the faces in use.
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `npm run look:build` | Writes `look.css` from `look.json` |
+| `npm run look:check` | Validates the look, compares the two files, lists readability warnings |
+| `npm run look:test` | Runs the tests |
+| `npm run look:loud` | Puts the loud test look on a copy of `dist`, in `dist-loud` |
+| `npm run theme:update` | Copies a newer Fournée in from a checkout beside this repo |
