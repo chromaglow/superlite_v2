@@ -2,9 +2,9 @@
 
 ## Project
 
-Personal site for Ezra Shively-Stjärna. A consulting/portfolio page built in Astro, deployed to GitHub Pages at https://ezrashively.com (the site root, since 2026-06-10).
+Personal site for Ezra Shively Stjärna. A consulting/portfolio page built in Astro, deployed to GitHub Pages at https://ezrashively.com (the site root, since 2026-06-10).
 
-Design philosophy: **good design is as little design as possible.** Every decision is defensible by that principle.
+Design principle: **Great design is invisible.**
 
 ---
 
@@ -14,7 +14,7 @@ Design philosophy: **good design is as little design as possible.** Every decisi
 
 ### What's done
 - `src/types/config.ts` — `WorkWithMePageContent` and `ServiceItem` types added
-- `src/config.ts` — `workWithMePageContent` export with all locked copy, correct service order (AI → Product → Brand → Ops), `<br>` tags in service descriptions, `background` field with `<br>` breaks
+- `src/config.ts` — `workWithMePageContent` export with all approved copy, correct service order (AI adoption → Operations → Design research), `<br>` tags in service descriptions, `background` field with `<br>` breaks
 - `src/pages/work-with-me.astro` — standalone page, custom layout (no `Layout.astro`), no nav bar, matches `ezra-site-mockup.html` exactly
 - `navBarLinks` in `src/config.ts` — "Work With Me" link added, appears in nav on all other pages
 
@@ -70,35 +70,21 @@ Key design decisions from the mockup:
 
 ---
 
-## Locked Copy
+## Approved Copy (site overhaul, December 23, 2026)
 
-### Page structure (in order)
-1. Intro: label, principle, body, method beats
-2. Services (4)
+The approved wording is whatever is in `src/config.ts`. It was agreed line by line with Ezra, so do not reword it without his explicit yes. The older "locked copy" that used to be listed here is retired; do not restore it from history or from `ezra-site-mockup.html`.
 
-### Intro block
-- **Label:** Let's Collaborate
-- **Principle:** Good design is as little design as possible.
-- **Body P1:** I've applied it to brand identities, products, and operations systems serving over a million businesses. The discipline is the same regardless of the medium.
-- **Body P2:** Twenty years. Brand strategy, product design, and UX research. Amazon FBA and AWS, systems for over a million businesses. 600,000 labor hours removed through AI-enabled automation.
+The reasoning behind it (voice, facts, numbers, what was cut and why) is in `Web presence guide.md` in Ezra's `Resume project` folder, next to this repo on his computer. Read it before writing anything new.
 
-### Method beats (in order, no lines between them)
-1. Start with the real problem.
-2. Include everyone it touches.
-3. Define success.
-4. Data drives the solution.
+### /work-with-me, in order
+1. Label "Work With Me", principle "Great design is invisible.", the two-day-delay story, background, four method lines
+2. Services (3): AI adoption, Operations, Design research
+3. Phone, then Home / About / Resume links
 
-### Services (in order)
-1. **AI products, automation, and machine learning** — The goal is always specific: reduce touches, improve forecast accuracy, create capacity, eliminate waste. Systems thinking maps where humans belong in each connected system: internal users, external customers, both.
-2. **Product design and user research** — Most product problems are definition problems. The wrong thing was built because the right question was never asked. I work at that layer: users, mental models, information architecture, interaction.
-3. **Brand identity and website builds** — Strategy first: what does it need to say, look like, and accomplish. Everything follows from that: visual system, site design, e-commerce, fulfillment.
-4. **Operations transformation** — I've redesigned systems that had to work for millions of businesses simultaneously. The method is the same at any scale: find the constraint, fix it at the source, measure the delta.
-
-### CTA
-- Phone: (415) 335-9911
-- `href`: `tel:+14153359911`
-- Label: Call or text
-- Desktop behavior: copy-to-clipboard (same pattern as `src/pages/about.astro`)
+### Other pages
+- Thinking: "Writing on AI, trust and change." Essays live in full on Substack; `blogPageContent.essays` in `src/config.ts` makes the cards that link out. Pictures go in `src/assets/thinking/`.
+- The Lab: "Things I build to find out." Builds are posts with `type: "project"`.
+- Browser tab icon: the Army of Me mark on a dark square (`public/favicon.svg`, `public/apple-touch-icon.png`). If the icon changes, raise the `?v=` number in both places it is linked.
 
 ---
 
@@ -117,5 +103,5 @@ Key design decisions from the mockup:
 
 - The `opacity="0"` attributes on SVG paths in the name animation
 - The flicker mechanism (`setAttribute` not `style.opacity`)
-- The locked copy above — any wording changes need explicit approval
-- The service order: AI products → Product design → Brand identity → Operations transformation
+- The approved copy — any wording changes need explicit approval
+- The service order: AI adoption → Operations → Design research
