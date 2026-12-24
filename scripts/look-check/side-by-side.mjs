@@ -5,6 +5,7 @@ import { join, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { launch, listPages, serve, SIZES } from "./capture.mjs";
 import { HERE } from "./run.mjs";
+import { changedPages, readWords } from "./words.mjs";
 
 const usage = `Usage: node side-by-side.mjs --old <today's built folder> --new <new built folder>
   --out <folder>   where the page goes (default: reports/side-by-side next to this script; git ignores it)
@@ -26,6 +27,10 @@ const [DESKTOP, PHONE] = SIZES;
 
 const made = spawnSync(process.execPath, [join(root, "src/theme/test/loud.mjs"), join(root, "src/theme/test/loud.json"), newDist, loudDist], { stdio: "inherit", windowsHide: true });
 if (made.status) process.exit(2);
+
+// Which pages say something new, so the page can list them.
+const [oldWords, newWords] = [await readWords(oldDist), await readWords(newDist)];
+const changed = changedPages(oldWords, newWords);
 
 const sites = { today: await serve(oldDist), new: await serve(newDist), loud: await serve(loudDist) };
 const browser = await launch();
@@ -99,6 +104,16 @@ ${pair(name, PHONE.width, "On a phone", "phone")}</section>`).join("\n");
 const loud = PAGES.map(([name, , title]) => `<h3 class="fd-heading-sm">${title}</h3><div class="loud">${figure(`${name}-loud-${DESKTOP.width}.png`, "On a computer")}${figure(`${name}-loud-${PHONE.width}.png`, "On a phone")}</div>`).join("\n");
 const zoom = (what, key) => `<h3 class="fd-heading-sm">${what}</h3><div class="pair">${figure(`zoom-${key}-today.png`, "Today", "zoom")}${figure(`zoom-${key}-new.png`, "New", "zoom")}</div>`;
 
+const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+const list = (pages) => (pages.length ? `<ul>${pages.map((c) => `<li>${escape(newWords.get(c.path)?.title ?? c.path)}</li>`).join("")}</ul>` : "<p>None.</p>");
+const isPost = (c) => /^\/thinking\/.+/.test(c.path);
+const worded = changed.filter((c) => isPost(c) && c.words), described = changed.filter((c) => isPost(c) && !c.words);
+const others = changed.filter((c) => !isPost(c));
+const newWordsSection = `<section id="new-words"><h2 class="fd-heading-md">Posts with new words</h2>
+<h3 class="fd-heading-sm">New words (${worded.length})</h3>${list(worded)}
+<h3 class="fd-heading-sm">Only new picture descriptions (${described.length})</h3>${list(described)}
+<h3 class="fd-heading-sm">Other pages with new words (${others.length})</h3>${list(others)}</section>`;
+
 await writeFile(join(out, "index.html"), `<!doctype html>
 <html lang="en" data-theme="light">
 <head>
@@ -125,7 +140,8 @@ await writeFile(join(out, "index.html"), `<!doctype html>
 <body class="fd-body">
 <h1 class="fd-heading-xl">Today and new, side by side</h1>
 <p>Each pair is today's site on the left and the new one on the right. Click a picture to see it full size.</p>
-<nav>${PAGES.map(([name, , title]) => `<a href="#${name}">${title}</a>`).join("")}<a href="#words">Header words, close up</a><a href="#loud">Loud test look</a></nav>
+<nav><a href="#new-words">Posts with new words</a>${PAGES.map(([name, , title]) => `<a href="#${name}">${title}</a>`).join("")}<a href="#words">Header words, close up</a><a href="#loud">Loud test look</a></nav>
+${newWordsSection}
 ${PAGES.reduce((html, [name, , title]) => html.replace(`<section><h2 class="fd-heading-md">${title}</h2>`, `<section id="${name}"><h2 class="fd-heading-md">${title}</h2>`), sections)}
 <section id="words"><h2 class="fd-heading-md">Header words, close up</h2>
 <p>Same gray, enlarged. The new gray words are a little thinner at the letter edges, so they can read a touch dimmer.</p>

@@ -46,6 +46,14 @@ to look different from now on, never to make a failing check pass.
 
 The baseline belongs to the computer that made it: Work With Me uses the system font, which differs between computers.
 
+To judge a build by a second record, leave the first one alone and name another folder (git ignores `reports/`).
+Set it for both recording and comparing:
+
+```
+LOOK_BASELINE=scripts/look-check/reports/baseline-second node scripts/look-check/baseline.mjs --dist <build> --commit <sha>
+LOOK_BASELINE=scripts/look-check/reports/baseline-second node scripts/look-check/compare.mjs --dist dist
+```
+
 ## What it checks
 
 - **Every page in the build**, including redirects, plus any page that is new or gone. (With `--url`, a new page is
@@ -86,7 +94,7 @@ Tests for the comparison rules: `npm test` in this folder.
 ## The owner's side by side
 
 Takes two builds: today's site and the new one. Makes a page with Home, About, one post and Work With Me (computer and
-phone), a close-up of the gray header words, and the loud test look. Run it again whenever the new build changes.
+phone), a close-up of the gray header words, the loud test look, and a list of the pages with new words. Run it again whenever the new build changes.
 
 ```
 node scripts/look-check/side-by-side.mjs --old <today's dist> --new <new dist>
@@ -94,6 +102,14 @@ node scripts/look-check/side-by-side.mjs --old <today's dist> --new <new dist>
 
 Open `scripts/look-check/reports/side-by-side/index.html`. `--post <folder name>` picks another post (the default is the
 last one, by name, that both builds have). `--out <folder>` changes where it goes.
+
+## Words and picture descriptions
+
+```
+node scripts/look-check/words.mjs <build> <build>
+```
+
+Lists the pages whose words or picture descriptions differ. Exit code 0 means none do.
 
 ## The loud test look
 

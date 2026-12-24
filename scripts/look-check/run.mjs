@@ -3,11 +3,12 @@ import { createHash } from "node:crypto";
 import { readFile } from "node:fs/promises";
 import { parseArgs } from "node:util";
 import { availableParallelism } from "node:os";
-import { dirname, join } from "node:path";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 
 export const HERE = dirname(fileURLToPath(import.meta.url));
-export const BASELINE = join(HERE, "baseline");
+/** LOOK_BASELINE names a second baseline folder, so the first one stays as it is. */
+export const BASELINE = process.env.LOOK_BASELINE ? resolve(process.env.LOOK_BASELINE) : join(HERE, "baseline");
 
 /** Identifies the recording script, so a record is only ever compared with its own kind. */
 export const recorder = async () =>
