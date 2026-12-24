@@ -47,7 +47,7 @@ The site's colours and type come from one saved look. Pages name roles, never co
 
 - **A Fournée recipe holds one set of colours, and this site needs two.** So this file holds both, and `modeRecipe` hands out a normal Fournée recipe for either.
 - `dark` is the main site and the top strip of Work With Me. `light` is the rest of Work With Me. They are names of places: a look may put light colours in `dark`.
-- `colors` needs the eleven core roles: `bg surface border text muted accent accent-text button button-text progress-fill progress-track`. Status, series and tag roles are optional and fall back to Fournée's.
+- `colors` needs the eleven core roles: `bg surface border text muted accent accent-text button button-text progress-fill progress-track`. Status, series and tag roles are optional; Fournée's are filled in and saved.
 - A mode may also have `overrides` (calculated roles pinned by hand) and `fills` (gradients), as in Fournée.
 - Calculated roles, such as `text-secondary`, are accepted in `colors` because the panel includes them, then dropped and worked out again.
 - `fontdant` may have `mode`, `scaling`, `faces`, `fit`, `dials` and `roles`. Faces must be in Fournée's library. Added fonts and extension roles are refused.
@@ -58,7 +58,7 @@ It refuses, it does not repair. An unknown key anywhere, or a value that is not 
 
 ## Publishing, step by step
 
-1. Take the look the page was opened with, and the panel's recipe for the mode being edited.
+1. Take the look the page was opened with, and the panel's `steps.recipe()` for the mode being edited. In Fournée 1.8.1 that leaves out calculated roles the person pinned by hand, so set `recipe.frosting.overrides = steps.frosting().draft().overrides` first.
 2. `withRecipe(look, mode, recipe)`, then `validateLook(...)`. Stop on errors and show them.
 3. Write `serializeLook(look)` to `LOOK_FILES.recipe` and `lookCss(look)` to `LOOK_FILES.css` in one commit. Never take CSS from the browser.
 
@@ -79,7 +79,22 @@ While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's ow
 
 ## The hand-written part
 
-`src/theme/site.css` holds everything calculated from the roles (`--site-*`). Publish never touches it.
+`src/theme/site.css` holds everything calculated from the roles (`--site-*`). `src/styles/work-with-me.css` holds that page's own type sizes. Publish never touches either.
+
+**While the text face is Inter, three things stay as they were before Fournée:** Work With Me uses the system font, italics are slanted by the browser, and letter shapes ignore the text size. Choose any other text face and all three follow it.
+
+## Using it in a page
+
+| Page | Styles | In the page |
+|---|---|---|
+| With the shared layout | `src/styles/global.css` | `<html {...htmlAttrs(look, "dark")}>`, and `<FontPreloads />` in `<head>` |
+| Work With Me | `src/styles/work-with-me.css` | `<html data-page="work-with-me" {...htmlAttrs(look, "light")}>`, and `<FontPreloads page="work-with-me" />` in `<head>` |
+
+- `look` is `import look from "../theme/look.json"`. `FontPreloads` is `src/theme/FontPreloads.astro`.
+- **Colour:** `text-muted hover:text-text`, `bg-surface`, `border-border`, `text-site-text-soft`. Every role and `--site-*` variable the site uses has a Tailwind name in `global.css`.
+- **Type:** Fontdant's classes, such as `fd-body`. Tailwind's `font-medium`, `font-semibold` and `font-bold` follow the look's weights and can adjust one.
+- **Focus rings:** a quiet link that used `opacity-60` gets `site-dim-ring`. For another strength, set `--site-ring`. The variants are explained in `site.css`.
+- **Gradients:** a look may have one. To show it, paint `background-image: var(--fr-bg-fill, none)` with the colour.
 
 ## The panel and the fonts
 
@@ -92,6 +107,6 @@ While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's ow
 |---|---|
 | `npm run look:build` | Writes `look.css` from `look.json` |
 | `npm run look:check` | Validates the look, compares the two files, lists readability warnings |
-| `npm run look:test` | Runs the tests |
-| `npm run look:loud` | Puts the loud test look on a copy of `dist`, in `dist-loud` |
+| `npm run look:test` | Runs the tests, then measures every shade and type setting in a browser (needs `scripts/look-check` installed) |
+| `npm run look:loud` | Puts the loud test look (`src/theme/test/loud.json`) on a copy of `dist`, in `.astro/dist-loud`. Never publish it |
 | `npm run theme:update` | Copies a newer Fournée in from a checkout beside this repo |

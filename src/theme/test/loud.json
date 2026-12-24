@@ -1,0 +1,33 @@
+{
+  "format": "ezrashively-look/1",
+  "name": "Loud test, never published",
+  "modes": {
+    "dark": {
+      "scheme": "Light",
+      "colors": {
+        "bg": "#FFE9A8", "surface": "#FFD6E8", "border": "#C2185B", "text": "#3B0A45", "muted": "#7A2E12",
+        "accent": "#C2185B", "accent-text": "#A3124A", "button": "#C2185B", "button-text": "#FFFFFF",
+        "progress-fill": "#C2185B", "progress-track": "#8FD3C8"
+      }
+    },
+    "light": {
+      "scheme": "Light",
+      "colors": {
+        "bg": "#C9F2E7", "surface": "#FFF3C4", "border": "#0B6E4F", "text": "#1B1464", "muted": "#6A1B4D",
+        "accent": "#B3261E", "accent-text": "#A01F18", "button": "#B3261E", "button-text": "#FFFFFF",
+        "progress-fill": "#B3261E", "progress-track": "#F2A65A"
+      }
+    }
+  },
+  "fontdant": {
+    "faces": { "display": "playfair-display", "text": "lora", "mono": "ibm-plex-mono" },
+    "dials": {
+      "steps": {
+        "xs": "0.8125rem", "sm": "0.875rem", "md": "1rem", "lg": "1.125rem", "h-sm": "1.25rem",
+        "h-md": "1.5rem", "h-lg": "1.875rem", "h-xl": "2.5rem", "display": "4rem"
+      }
+    }
+  },
+  "standard": null,
+  "sprinkles": true
+}

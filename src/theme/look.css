@@ -1,0 +1,257 @@
+/* Generated from look.json by look.mjs. Do not edit: npm run look:build */
+
+/* display: inter (size-adjust 100%) */
+@font-face {
+  font-family: "Inter fd-display";
+  src: url("/fonts/library/inter/inter-latin-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+  size-adjust: 100%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter fd-display fallback";
+  src: local("Arial"), local("ArialMT");
+  font-style: normal;
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+
+/* text: inter (size-adjust 100%) */
+@font-face {
+  font-family: "Inter fd-text";
+  src: url("/fonts/library/inter/inter-latin-wght.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: block;
+  size-adjust: 100%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Inter fd-text fallback";
+  src: local("Arial"), local("ArialMT");
+  font-style: normal;
+  size-adjust: 107.4%;
+  ascent-override: 90.2%;
+  descent-override: 22.46%;
+  line-gap-override: 0%;
+}
+
+/* mono: jetbrains-mono (size-adjust 99.25%) */
+@font-face {
+  font-family: "JetBrains Mono fd-mono";
+  src: url("/fonts/library/jetbrains-mono/jetbrains-mono-latin-wght.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: normal;
+  font-display: block;
+  size-adjust: 99.25%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono fd-mono";
+  src: url("/fonts/library/jetbrains-mono/jetbrains-mono-latin-wght-italic.woff2") format("woff2");
+  font-weight: 100 800;
+  font-style: italic;
+  font-display: block;
+  size-adjust: 99.25%;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono fd-mono fallback";
+  src: local("Courier New"), local("CourierNewPSMT");
+  font-style: normal;
+  size-adjust: 99.24%;
+  ascent-override: 102.02%;
+  descent-override: 30.01%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "JetBrains Mono fd-mono fallback";
+  src: local("Courier New Italic"), local("CourierNewPS-ItalicMT");
+  font-style: italic;
+  size-adjust: 99.24%;
+  ascent-override: 102.02%;
+  descent-override: 30.01%;
+  line-gap-override: 0%;
+}
+:root {
+  --fd-face-display: "Inter fd-display", "Inter fd-display fallback", "Inter", system-ui, sans-serif;
+  --fd-face-text: "Inter fd-text", "Inter fd-text fallback", "Inter", system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --fd-face-mono: "JetBrains Mono fd-mono", "JetBrains Mono fd-mono fallback", "JetBrains Mono", ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --fd-step-xs: calc(0.75rem * var(--fd-scaling));
+  --fd-step-sm: calc(0.8125rem * var(--fd-scaling));
+  --fd-step-md: calc(0.875rem * var(--fd-scaling));
+  --fd-step-lg: calc(1rem * var(--fd-scaling));
+  --fd-step-h-sm: calc(1.125rem * var(--fd-scaling));
+  --fd-step-h-md: calc(1.25rem * var(--fd-scaling));
+  --fd-step-h-lg: calc(1.5rem * var(--fd-scaling));
+  --fd-step-h-xl: calc(1.875rem * var(--fd-scaling));
+  --fd-step-display: calc(3rem * var(--fd-scaling));
+  --fd-display-weight: var(--fd-weight-regular);
+  --fd-display-leading: 1;
+  --fd-display-tracking: 0;
+  --fd-heading-xl-weight: var(--fd-weight-bold);
+  --fd-heading-xl-leading: 1.2;
+  --fd-heading-xl-tracking: 0;
+  --fd-heading-md-leading: 1.4;
+  --fd-heading-md-tracking: 0;
+  --fd-heading-sm-leading: 1.55555556;
+  --fd-body-sm-leading: 1.42857143;
+  --fd-ui-leading: 1.42857143;
+  --fd-ui-numeric: normal;
+  --fd-ui-nav-size: var(--fd-step-lg);
+  --fd-ui-nav-weight: var(--fd-weight-regular);
+  --fd-ui-nav-leading: 1.5;
+  --fd-caption-size: var(--fd-step-xs);
+  --fd-caption-leading: 1.33333333;
+  --fd-caption-numeric: normal;
+  --fd-eyebrow-weight: var(--fd-weight-regular);
+  --fd-eyebrow-leading: 1.33333333;
+  --fd-eyebrow-tracking: 0.1em;
+  --fd-metric-weight: var(--fd-weight-bold);
+  --fd-metric-leading: 1.33333333;
+  --fd-metric-numeric: normal;
+  --fd-ui-sm-leading: 1.42857143;
+  --fd-ui-sm-numeric: normal;
+  --fd-ui-button-leading: 1.42857143;
+  --fd-ui-button-numeric: normal;
+  --fd-ui-nav-numeric: normal;
+  --fd-ui-input-leading: 1.42857143;
+  --fd-ui-input-numeric: normal;
+  --fd-eyebrow-upper-weight: var(--fd-weight-regular);
+  --fd-eyebrow-upper-leading: 1.33333333;
+  --fd-eyebrow-upper-tracking: 0.1em;
+  --fd-eyebrow-lower-weight: var(--fd-weight-regular);
+  --fd-eyebrow-lower-leading: 1.33333333;
+}
+
+:root {
+  --site-wwm-family: system-ui, -apple-system, sans-serif;
+  --site-optical-sizing: none;
+}
+
+:root,
+[data-theme="dark"] {
+  --fr-bg: #000000;
+  --fr-surface: #0D0D0D;
+  --fr-border: #333333;
+  --fr-text: #FFFFFF;
+  --fr-muted: #999999;
+  --fr-accent: #8EC5FF;
+  --fr-accent-text: #8EC5FF;
+  --fr-button: #FFFFFF;
+  --fr-button-text: #000000;
+  --fr-progress-fill: #8EC5FF;
+  --fr-progress-track: #364153;
+  --fr-ok: #3DDC84;
+  --fr-warn: #FFCC4D;
+  --fr-bad: #FF5C6C;
+  --fr-series-1: #4FB3FF;
+  --fr-series-2: #FFB454;
+  --fr-series-3: #C084FC;
+  --fr-series-4: #5FE0A8;
+  --fr-tag-1: #60A5FA;
+  --fr-tag-2: #FB923C;
+  --fr-tag-3: #A78BFA;
+  --fr-tag-4: #34D399;
+  --fr-tag-5: #E879F9;
+  --fr-tag-6: #22D3EE;
+  --fr-tag-7: #FACC15;
+  --fr-tag-8: #A3E635;
+  --fr-text-secondary: #CCCCCC;
+  --fr-accent-text-hover: #AAD4FF;
+  --fr-button-hover: #FFFFFF;
+  --fr-border-strong: #757575;
+  --fr-ok-soft: #071A10;
+  --fr-ok-text: #9EEEC2;
+  --fr-ok-border: #31B06A;
+  --fr-warn-soft: #1F1809;
+  --fr-warn-text: #FFE6A6;
+  --fr-warn-border: #CCA33E;
+  --fr-bad-soft: #1F0B0D;
+  --fr-bad-text: #FFAEB6;
+  --fr-bad-border: #CC4A56;
+  --fr-accent-hover: #172029;
+  --fr-accent-selected: #1F2B38;
+  --fr-accent-pressed: #283747;
+  --fr-accent-tint-text: #8EC5FF;
+  --fr-accent-soft: color-mix(in srgb, var(--fr-accent) 12%, var(--fr-bg));
+  --fr-accent-faint: color-mix(in srgb, var(--fr-accent) 8%, var(--fr-bg));
+  --fr-control-border: color-mix(in srgb, var(--fr-muted) 80%, var(--fr-bg));
+  --fr-scrim: rgb(14 13 12 / .5);
+  --fr-tip-bg: var(--fr-text);
+  --fr-tip-text: var(--fr-bg);
+  --fr-focus-ring: var(--fr-accent);
+  --fr-accent-h: 210.8;
+  --fr-accent-s: 100%;
+  --fr-accent-l: 77.8%;
+}
+
+[data-theme="light"] {
+  --fr-bg: #FFFFFF;
+  --fr-surface: #F5F5F5;
+  --fr-border: #DDDDDD;
+  --fr-text: #000000;
+  --fr-muted: #595959;
+  --fr-accent: #006DE0;
+  --fr-accent-text: #006DE0;
+  --fr-button: #000000;
+  --fr-button-text: #FFFFFF;
+  --fr-progress-fill: #006DE0;
+  --fr-progress-track: #DDDDDD;
+  --fr-ok: #2E7D4F;
+  --fr-warn: #B45309;
+  --fr-bad: #C8402F;
+  --fr-series-1: #1F5F8B;
+  --fr-series-2: #D9622B;
+  --fr-series-3: #6B2D5C;
+  --fr-series-4: #5C6B3A;
+  --fr-tag-1: #1D4ED8;
+  --fr-tag-2: #C2410C;
+  --fr-tag-3: #7C3AED;
+  --fr-tag-4: #047857;
+  --fr-tag-5: #A21CAF;
+  --fr-tag-6: #0E7490;
+  --fr-tag-7: #A16207;
+  --fr-tag-8: #4D7C0F;
+  --fr-text-secondary: #2D2D2D;
+  --fr-accent-text-hover: #0052A8;
+  --fr-button-hover: #000000;
+  --fr-border-strong: #878787;
+  --fr-ok-soft: #E6EFEA;
+  --fr-ok-text: #173F28;
+  --fr-ok-border: #589772;
+  --fr-warn-soft: #F6EAE1;
+  --fr-warn-text: #5A2A05;
+  --fr-warn-border: #C3753A;
+  --fr-bad-soft: #F8E8E6;
+  --fr-bad-text: #642018;
+  --fr-bad-border: #D36659;
+  --fr-accent-hover: #D6E8FA;
+  --fr-accent-selected: #C7DFF8;
+  --fr-accent-pressed: #B8D6F6;
+  --fr-accent-tint-text: #0058B5;
+  --fr-accent-soft: color-mix(in srgb, var(--fr-accent) 12%, var(--fr-bg));
+  --fr-accent-faint: color-mix(in srgb, var(--fr-accent) 8%, var(--fr-bg));
+  --fr-control-border: color-mix(in srgb, var(--fr-muted) 80%, var(--fr-bg));
+  --fr-scrim: rgb(14 13 12 / .5);
+  --fr-tip-bg: var(--fr-text);
+  --fr-tip-text: var(--fr-bg);
+  --fr-focus-ring: var(--fr-accent);
+  --fr-accent-h: 210.8;
+  --fr-accent-s: 100%;
+  --fr-accent-l: 43.9%;
+}
+
+@media (prefers-contrast: more) {
+:root,
+[data-theme="dark"] {
+  --fr-muted: #9C9C9C;
+}
+[data-theme="light"] {
+  --fr-muted: #535353;
+}
+}

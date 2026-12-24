@@ -7,7 +7,16 @@
     "start": "astro dev",
     "build": "astro check && astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "look:build": "node src/theme/cli.mjs build",
+    "look:check": "node src/theme/cli.mjs check",
+    "look:test": "node --test src/theme/test/look.test.mjs && node src/theme/test/audit.browser.mjs",
+    "look:loud": "node src/theme/test/loud.mjs",
+    "theme:update": "node src/theme/update.mjs"
+  },
+  "fournee": {
+    "update": "npm run theme:update",
+    "test": "npm run look:check && npm run look:test"
   },
   "dependencies": {
     "@astrojs/check": "^0.9.6",

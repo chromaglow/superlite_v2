@@ -1,0 +1,55 @@
+/* Work With Me's own type numbers, for <html data-page="work-with-me">. One look holds one set of sizes and this page was
+   drawn with others, so they are set here on the same roles. The size and weight controls still reach them. */
+@import "../theme/index.css";
+
+:root[data-page="work-with-me"] {
+  --site-weight-light: calc(var(--fd-weight-regular) - 100);
+  font-optical-sizing: auto; /* the system font keeps its own */
+
+  --fd-heading-xl-family: var(--site-wwm-family);
+  --fd-heading-xl-size: calc(2rem * var(--fd-scaling));
+  --fd-heading-xl-weight: var(--site-weight-light);
+  --fd-heading-xl-leading: normal;
+  --fd-heading-xl-tracking: -0.02em;
+
+  --fd-heading-lg-family: var(--site-wwm-family);
+  --fd-heading-lg-size: calc(1.75rem * var(--fd-scaling));
+  --fd-heading-lg-weight: var(--site-weight-light);
+  --fd-heading-lg-leading: 1.35;
+  --fd-heading-lg-tracking: -0.01em;
+
+  --fd-heading-sm-family: var(--site-wwm-family);
+  --fd-heading-sm-size: calc(1.125rem * var(--fd-scaling));
+  --fd-heading-sm-weight: var(--fd-weight-regular);
+  --fd-heading-sm-leading: 1.3;
+  --fd-heading-sm-tracking: -0.01em;
+
+  --fd-body-family: var(--site-wwm-family);
+  --fd-body-size: calc(0.9375rem * var(--fd-scaling));
+  --fd-body-leading: 1.75;
+
+  --fd-body-sm-family: var(--site-wwm-family);
+  --fd-body-sm-size: calc(0.875rem * var(--fd-scaling));
+  --fd-body-sm-leading: 1.8;
+
+  --fd-ui-nav-family: var(--site-wwm-family);
+  --fd-ui-nav-size: calc(0.9375rem * var(--fd-scaling));
+  --fd-ui-nav-leading: normal;
+
+  --fd-eyebrow-family: var(--site-wwm-family);
+  --fd-eyebrow-size: calc(0.8125rem * var(--fd-scaling));
+  --fd-eyebrow-leading: normal;
+  --fd-eyebrow-tracking: 0.12em;
+
+  --fd-caption-family: var(--site-wwm-family);
+  --fd-caption-size: calc(0.8125rem * var(--fd-scaling));
+  --fd-caption-leading: normal;
+  --fd-caption-tracking: 0.06em;
+}
+
+@media (max-width: 600px) {
+  :root[data-page="work-with-me"] {
+    --fd-heading-xl-size: calc(1.5rem * var(--fd-scaling));
+    --fd-heading-lg-size: calc(1.375rem * var(--fd-scaling));
+  }
+}

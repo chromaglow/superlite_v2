@@ -1,1 +1,40 @@
 @import "tailwindcss";
+@import "../theme/index.css";
+
+/* Tailwind names for the look's roles: text-muted, bg-surface, border-border, hover:text-text, border-site-line-faint.
+   "inline" makes each class read the role where it is used, so it is right inside a strip in the other mode. */
+@theme inline {
+  --color-bg: var(--fr-bg);
+  --color-surface: var(--fr-surface);
+  --color-border: var(--fr-border);
+  --color-text: var(--fr-text);
+  --color-text-secondary: var(--fr-text-secondary);
+  --color-muted: var(--fr-muted);
+  --color-accent: var(--fr-accent);
+  --color-accent-text: var(--fr-accent-text);
+  --color-button: var(--fr-button);
+  --color-button-text: var(--fr-button-text);
+  --color-progress-track: var(--fr-progress-track);
+
+  --color-site-text-soft: var(--site-text-soft);
+  --color-site-text-faint: var(--site-text-faint);
+  --color-site-text-ghost: var(--site-text-ghost);
+  --color-site-panel-text-soft: var(--site-panel-text-soft);
+  --color-site-panel-text-faint: var(--site-panel-text-faint);
+  --color-site-panel-text-ghost: var(--site-panel-text-ghost);
+  --color-site-line-faint: var(--site-line-faint);
+  --color-site-line-quiet: var(--site-line-quiet);
+  --color-site-line-soft: var(--site-line-soft);
+  --color-site-line-soft-hover: var(--site-line-soft-hover);
+  --color-site-scrim: var(--site-scrim);
+  --color-site-tip-bg: var(--site-tip-bg);
+  --color-site-post-text: var(--site-post-text);
+  --color-site-post-link: var(--site-post-link);
+  --color-site-box-line: var(--site-box-line);
+  --color-site-pugs-call-text: var(--site-pugs-call-text);
+
+  --font-weight-normal: var(--fd-weight-regular);
+  --font-weight-medium: var(--fd-weight-emph);
+  --font-weight-semibold: var(--fd-weight-title);
+  --font-weight-bold: var(--fd-weight-bold);
+}

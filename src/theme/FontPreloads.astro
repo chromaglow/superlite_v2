@@ -1,0 +1,11 @@
+---
+// In <head>: asks for the look's fonts early, so words never show in a stand-in font first.
+import look from "./look.json";
+import { fontPreloads } from "./look.mjs";
+
+interface Props {
+  page?: "work-with-me";
+}
+---
+
+{fontPreloads(look, Astro.props.page).map((href) => <link rel="preload" as="font" type="font/woff2" href={href} crossorigin />)}

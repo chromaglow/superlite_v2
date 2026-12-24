@@ -1,0 +1,6 @@
+/* The look, in order. Pages with Tailwind get this through styles/global.css, Work With Me through styles/work-with-me.css.
+   The type classes sit in Tailwind's components layer, so a utility such as font-medium can adjust one. */
+@layer theme, base, components, utilities;
+@import "./fournee/fontdant.css" layer(components);
+@import "./look.css";
+@import "./site.css";

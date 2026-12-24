@@ -1,0 +1,62 @@
+/* Written by hand. Shades one role cannot hold, worked out from the roles so they follow any look. Publish never touches
+   this file. Measured against today's site in test/audit.browser.mjs; where each is used: docs/look-audit.md. */
+
+/* On every element that sets a mode, not only the root: a variable is worked out where it is declared, so a dark strip
+   in a light page needs its own. */
+:root,
+[data-theme] {
+  /* Quieter text on the page */
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 25%, var(--fr-muted));
+  --site-text-faint: color-mix(in srgb, var(--fr-muted) 83.3333%, var(--fr-bg));
+  --site-text-ghost: color-mix(in srgb, var(--fr-muted) 50%, var(--fr-bg));
+
+  /* Quieter text on a panel */
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 28.75%, var(--fr-muted));
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-muted) 69%, var(--fr-surface));
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-muted) 51.7%, var(--fr-surface));
+
+  /* Thin lines */
+  --site-line-faint: color-mix(in srgb, var(--fr-border) 50%, var(--fr-bg));
+  --site-line-quiet: color-mix(in srgb, var(--fr-border) 60%, var(--fr-bg));
+  --site-line-soft: color-mix(in srgb, var(--fr-text) 5%, var(--fr-border));
+  --site-line-soft-hover: color-mix(in srgb, var(--fr-text) 12.5%, var(--fr-border));
+
+  /* Work With Me icons */
+  --site-icon-quiet: color-mix(in srgb, var(--fr-text) 35%, var(--fr-bg));
+  --site-icon-mid: color-mix(in srgb, var(--fr-text) 50%, var(--fr-bg));
+
+  /* The "Copied!" tip and the photo viewer's backdrop. The tip's words use the text role. */
+  --site-tip-bg: color-mix(in srgb, var(--fr-text) 20%, var(--fr-bg));
+  --site-scrim: color-mix(in srgb, var(--fr-bg) 90%, transparent);
+
+  /* Choices, not mixes: point one at another role to change it everywhere it is used */
+  --site-post-text: var(--fr-text);
+  --site-post-link: var(--fr-text);
+  --site-box-line: var(--fr-text);
+  --site-pugs-call-text: var(--fr-button);
+}
+
+:root {
+  font-optical-sizing: var(--site-optical-sizing);
+}
+
+/* The .fd-* classes stop the browser slanting letters. Inter's italics here are slanted by the browser. */
+em,
+i {
+  font-synthesis: style;
+}
+
+/* Quiet links and buttons used to be dimmed whole, focus ring included. Their gray is a real colour now, so on keyboard
+   focus this puts the dimming back and leaves the ring as it was. Set --site-ring to the old opacity.
+   --edge: the button has a border; set --site-ring-edge to its hover colour.
+   --always: the link is dimmed while hovered too. */
+.site-dim-ring:focus-visible:not(:hover),
+.site-dim-ring--always:focus-visible {
+  color: var(--fr-text);
+  opacity: var(--site-ring, 0.6);
+  transition: none;
+}
+
+.site-dim-ring--edge:focus-visible:not(:hover) {
+  border-color: var(--site-ring-edge);
+}
