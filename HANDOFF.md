@@ -1,5 +1,7 @@
 # Session Handoff — superlite_v2
 
+**Replaced by `docs/NOW.md`. This file is from June 2026 and is out of date.**
+
 **Last updated:** 2026-06-07
 **Project:** `C:\Users\ezras\OneDrive\Documents\work\GitHub\superlite_v2`
 **Read this first when resuming.**
