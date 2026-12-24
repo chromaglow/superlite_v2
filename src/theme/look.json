@@ -5,13 +5,13 @@
     "dark": {
       "scheme": "Dark",
       "colors": {
-        "bg": "#000000",
+        "bg": "#C82E23",
         "surface": "#0D0D0D",
         "border": "#333333",
         "text": "#FFFFFF",
-        "muted": "#999999",
+        "muted": "#EAEAEA",
         "accent": "#8EC5FF",
-        "accent-text": "#8EC5FF",
+        "accent-text": "#D0EEF7",
         "button": "#FFFFFF",
         "button-text": "#000000",
         "progress-fill": "#8EC5FF",
@@ -68,66 +68,12 @@
   "fontdant": {
     "faces": {
       "display": "inter",
-      "text": "inter",
-      "mono": "jetbrains-mono"
-    },
-    "dials": {
-      "steps": {
-        "xs": "0.75rem",
-        "sm": "0.8125rem",
-        "md": "0.875rem",
-        "lg": "1rem",
-        "h-sm": "1.125rem",
-        "h-md": "1.25rem",
-        "h-lg": "1.5rem",
-        "h-xl": "1.875rem",
-        "display": "3rem"
-      }
+      "text": "public-sans",
+      "mono": "dm-mono"
     },
     "roles": {
-      "display": {
-        "weight": "regular",
-        "leading": 1,
-        "tracking": "0"
-      },
-      "heading-xl": {
-        "weight": "bold",
-        "leading": 1.2,
-        "tracking": "0"
-      },
-      "heading-md": {
-        "leading": 1.4,
-        "tracking": "0"
-      },
-      "heading-sm": {
-        "leading": 1.55555556
-      },
-      "body-sm": {
-        "leading": 1.42857143
-      },
-      "ui": {
-        "leading": 1.42857143,
-        "tnum": false
-      },
-      "ui-nav": {
-        "size": "lg",
-        "weight": "regular",
-        "leading": 1.5
-      },
-      "caption": {
-        "size": "xs",
-        "leading": 1.33333333,
-        "tnum": false
-      },
-      "eyebrow": {
-        "weight": "regular",
-        "leading": 1.33333333,
-        "tracking": "0.1em"
-      },
-      "metric": {
-        "weight": "bold",
-        "leading": 1.33333333,
-        "tnum": false
+      "eyebrow-lower": {
+        "weight": 500
       }
     }
   },
