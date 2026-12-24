@@ -38,7 +38,7 @@ posts.splice(2);
         <path d="M593.557,31.539v20.522h-6.192v-10.225h-1.944c-1.368,5.905-6.552,10.225-12.745,10.225-7.2,0-13.177-5.904-13.177-13.249,0-7.057,5.977-13.033,13.177-13.033,6.121,0,11.306,4.32,12.745,9.937h1.944v-4.177c0-4.536-3.672-8.208-8.137-8.208h-16.633v-6.121h16.633c7.849,0,14.329,6.409,14.329,14.329ZM579.732,38.812c0-3.672-3.168-6.913-7.128-6.913-3.744,0-6.985,3.24-6.985,6.913,0,4.032,3.241,7.201,6.985,7.201,3.96,0,7.128-3.168,7.128-7.201Z"/>
       </g>
     </svg>
-    <p class="opacity-60 mb-6">{homePageContent.role}</p>
+    <p class="fd-body text-muted mb-6">{homePageContent.role}</p>
     <div class="w-fit mb-6">
       <Image
         src={identity.logo}
@@ -49,10 +49,10 @@ posts.splice(2);
         class="rounded-full shrink-0 object-cover min-w-[100px] w-[100px] h-[100px]"
       />
     </div>
-    <p class="max-w-2xl mb-2">
+    <p class="fd-body max-w-2xl mb-2">
       {homePageContent.description}
     </p>
-    <p class="text-sm opacity-60 mt-2 mb-6">Building at QED, and always open to <a href="/work-with-me" class="underline underline-offset-4 hover:opacity-100">the right conversation</a> about AI, trust and change.</p>
+    <p class="fd-body-sm text-muted mt-2 mb-6">Building at QED, and always open to <a href="/work-with-me" class="underline underline-offset-4 site-dim-ring--always">the right conversation</a> about AI, trust and change.</p>
     <div class="flex items-center gap-4 group w-fit mb-8">
       {
         homePageContent.links.map((link) => (
@@ -62,33 +62,33 @@ posts.splice(2);
     </div>
     <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-6 gap-y-6 mb-8">
       <div>
-        <p class="text-2xl font-bold">600K+</p>
-        <p class="text-xs opacity-60 mt-1">Labor Hours Removed</p>
+        <p class="fd-metric">600K+</p>
+        <p class="fd-caption text-muted mt-1">Labor Hours Removed</p>
       </div>
       <div>
-        <p class="text-2xl font-bold">$8.6M</p>
-        <p class="text-xs opacity-60 mt-1">Cost Leakage Prevented</p>
+        <p class="fd-metric">$8.6M</p>
+        <p class="fd-caption text-muted mt-1">Cost Leakage Prevented</p>
       </div>
       <div>
-        <p class="text-2xl font-bold">200K+</p>
-        <p class="text-xs opacity-60 mt-1">Seller Wait Hours Eliminated</p>
+        <p class="fd-metric">200K+</p>
+        <p class="fd-caption text-muted mt-1">Seller Wait Hours Eliminated</p>
       </div>
       <div>
-        <p class="text-2xl font-bold">386K</p>
-        <p class="text-xs opacity-60 mt-1">Cases Automated</p>
+        <p class="fd-metric">386K</p>
+        <p class="fd-caption text-muted mt-1">Cases Automated</p>
       </div>
       <div>
-        <p class="text-2xl font-bold">11×</p>
-        <p class="text-xs opacity-60 mt-1">Return on Every Dollar Spent</p>
+        <p class="fd-metric">11×</p>
+        <p class="fd-caption text-muted mt-1">Return on Every Dollar Spent</p>
       </div>
       <div>
-        <p class="text-2xl font-bold">5M+</p>
-        <p class="text-xs opacity-60 mt-1">Contacts Served</p>
+        <p class="fd-metric">5M+</p>
+        <p class="fd-caption text-muted mt-1">Contacts Served</p>
       </div>
     </div>
   </section>
   <section class="mt-20 max-w-2xl mx-auto px-6">
-    <h2 class="mb-8">Recent Lab Projects & Thinking</h2>
+    <h2 class="fd-body mb-8">Recent Lab Projects & Thinking</h2>
     <div class="grid grid-cols-1 gap-10 sm:gap-6 mb-10">
       {
         posts.map((post) => (
@@ -105,11 +105,11 @@ posts.splice(2);
               class={"rounded-lg w-[100px] h-[100px] object-cover"}
             />
             <div class="mt-4 sm:my-auto">
-              <p class="opacity-60 mb-2">
+              <p class="fd-body text-muted mb-2">
                 {post.data.pubDate.toLocaleDateString()}
               </p>
-              <h3 class="font-medium hover-underline">{post.data.title}</h3>
-              <p class="text-sm opacity-60 mt-2 mb-3">
+              <h3 class="fd-body font-medium hover-underline">{post.data.title}</h3>
+              <p class="fd-body-sm text-muted mt-2 mb-3">
                 {post.data.description}
               </p>
             </div>
@@ -120,7 +120,7 @@ posts.splice(2);
     <div class="text-center">
       <a
         href="/thinking"
-        class="underline underline-offset-4 opacity-60 hover:opacity-100 transition-opacity"
+        class="fd-body underline underline-offset-4 text-muted hover:text-text site-dim-ring transition-colors"
         >View all</a
       >
     </div>
