@@ -41,7 +41,7 @@ I gilded the backboard in gold leaf for extra effect. I wanted the case to feel 
     <figcaption>Initial sketches</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/shadow_box_frame_from_a_d.webp" alt="Shadow box Fran bought from michaels" />
+    <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/shadow_box_frame_from_a_d.webp" alt="Shadow box frame from a discount store" />
     <figcaption>Shadow box frame from a discount store</figcaption>
   </figure>
   <figure>
@@ -81,7 +81,7 @@ I gilded the backboard in gold leaf for extra effect. I wanted the case to feel 
     <figcaption>Alpha model</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/mvp_with_magnets_is_funct.webp" alt="Proof of concept work s, magnets are strong enough" />
+    <img src="/posts/2026-02-10-a-custom-case-for-my-edc-collection/mvp_with_magnets_is_funct.webp" alt="Proof of concept works, magnets are strong enough" />
     <figcaption>MVP with magnets is functional </figcaption>
   </figure>
   <figure>

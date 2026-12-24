@@ -15,7 +15,7 @@ My hexbar is the most awkward item in the known universe to store. It weighs 56 
 
 &nbsp;
 
-The smallest footprint was standing it on one end, secured to the wall, so I gave myself a day. I designed the bracket in SolidWorks in the cassette futurism style I’ve been working in, the broad rounded shapes and chamfers of the hardware in Alien (1979), and made it print in PETG. Countersunk holes route drywall screws and are rendered invisible with plugs to fill them after mounting.
+The smallest footprint was standing it on one end, secured to the wall, so I gave myself a day. I designed the bracket in SolidWorks in the cassette futurism style I’ve been working in, the broad rounded shapes and chamfers of the hardware in Alien (1979), and made it print in PETG. The drywall screws sit in countersunk holes, and printed plugs hide them after mounting.
 
 ## Reference Images
 

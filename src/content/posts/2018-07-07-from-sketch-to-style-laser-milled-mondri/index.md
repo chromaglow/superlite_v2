@@ -12,7 +12,7 @@ tags:
   - mondrian-inspired
   - cufflinks
   - engineering-and-art
-  - bauhaus-movement
+  - de-stijl
   - piet-mondrian
   - user-experience
   - art-history

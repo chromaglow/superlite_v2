@@ -8,7 +8,7 @@ type: "project"
 image:
     url: "./the_beast.webp"
     alt: "PXL_20240825_135254780"
-tags: ["spyderco", "mannix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-mannix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
+tags: ["spyderco", "manix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-manix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
 ---
 
 Infill is the part of a 3D print nobody’s supposed to know is there. It’s internal structure holding the house up. This was the first time I worked on a project where the goal was to maximize it to  be a weight reducing feature and an aesthetic choice.
@@ -66,7 +66,7 @@ I now have many many versions, a pattern and color for every day of the week and
   </figure>
   <figure>
     <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/axis_lock_side.webp" alt="PXL_20240904_000333848" />
-    <figcaption>Axis lock side</figcaption>
+    <figcaption>Ball bearing lock side</figcaption>
   </figure>
   <figure>
     <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/15_grams_lighter__.webp" alt="PXL_20250612_175422611" />

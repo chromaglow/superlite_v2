@@ -11,7 +11,7 @@ tags:
   - project
 ---
 
-I took a few jewelry design classes in college and spent a lot of time with the jewelry kids, so I knew enough to be a danger, not enough to be dangerous. The geometric jewelry and the Mondrian cufflinks had tuned up my skills at that scale, so I took this one on, an anniversary gift commission. I don’t do anything conventionally.
+I took a few jewelry design classes in college and spent a lot of time with the jewelry kids, so I knew just enough to be dangerous. The geometric jewelry and the Mondrian cufflinks had tuned up my skills at that scale, so I took this one on, an anniversary gift commission. I don’t do anything conventionally.
 
 &nbsp;
 
@@ -27,7 +27,7 @@ The trap with anything mechanical is hardware that takes over, like braided stee
 
 &nbsp;
 
-It looks good from every angle, and it fidgets. As far as I know it’s the first $5,000 fidget ring.
+It looks good from every angle, and it fidgets. As far as I know it’s the first diamond fidget ring.
 
 ## Reference Images
 

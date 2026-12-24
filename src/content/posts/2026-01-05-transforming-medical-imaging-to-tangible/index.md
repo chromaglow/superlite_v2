@@ -19,7 +19,7 @@ I’d been working with DICOM data in 3D Slicer for years, so I asked for her CT
 
 &nbsp;
 
-I printed a second copy for her surgeon who was over the moon excited.
+I printed a second copy for her surgeon who was over the moon excited. Her surgery went well, she then had 8 rounds of chemotherapy, and we continue to monitor her.
 
 &nbsp;
 

@@ -1,6 +1,6 @@
 ---
 title: "Flare, a Stylus Drawn From Sailboats"
-description: "Fountain pens have their premium makers and the stylus has none. Flare is my concept for one, drawn from the lines of sailboats."
+description: "Every kind of pen has its premium makers. The stylus, not so much. Flare is my concept for one, drawn from the lines of sailboats."
 pubDate: '2022-07-04T21:22:00.000Z'
 datePosted: '2026-03-04'
 author: Ezra

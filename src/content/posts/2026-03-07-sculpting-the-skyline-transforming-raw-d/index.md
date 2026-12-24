@@ -21,7 +21,7 @@ tags:
   - project
 ---
 
-I'd been looking for an excuse to build a 3D map for a long time. New York was the obvious pick. My family's from there, and I was in the middle of Low Life by Luc Sante. My father was born in Queens. He raised me in Ohio, then went back to retire after 65 years away.
+I'd been looking for an excuse to build a 3D map for a long time. New York was the obvious pick. My family's from there, and I was in the middle of Low Life by Lucy Sante. My father was born in Queens. He raised me in Ohio, then went back to retire after 65 years away.
 
 &nbsp;
 

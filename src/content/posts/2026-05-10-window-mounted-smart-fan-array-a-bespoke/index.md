@@ -1,5 +1,5 @@
 ---
-title: "Eight Server Fans in a Window Track"
+title: "Eight Case Fans in a Window Track"
 description: "A Raspberry Pi fan array that lives in my office window and grew into a weather station."
 pubDate: '2026-05-10T22:33:00.000Z'
 datePosted: '2026-05-13'
@@ -9,8 +9,10 @@ image:
   url: ./the_finished_fan_in_windo.webp
   alt: '91'
 tags:
-  - ai-error
-  - check-logs
+  - raspberry-pi
+  - home-automation
+  - weather-station
+  - 3d-printing
   - project
 ---
 
@@ -18,7 +20,7 @@ My office is a working lab, about 150 square feet of robots, monitors and  an ev
 
 &nbsp;
 
-I noticed server fans move a ton of air and they’re nearly silent. What if I put an array of them in the window? I could draft and print the whole thing, and it was an excuse to further my electronics and robotics knowledge. This would be my first project combining hardware, software and physical product design all together.
+I noticed big PC case fans move a ton of air and they’re nearly silent. What if I put an array of them in the window? I could draft and print the whole thing, and it was an excuse to further my electronics and robotics knowledge. This would be my first project combining hardware, software and physical product design all together.
 
 &nbsp;
 
@@ -69,7 +71,7 @@ The final version moved the hardware to the back, so the front emphasizes geomet
   </figure>
   <figure>
     <img src="/posts/2026-05-10-window-mounted-smart-fan-array-a-bespoke/wall_mounted_fan_cover_ra.webp" alt="92" />
-    <figcaption>Wall mounted fan cover rack to hold the magnetic covers when then are in use</figcaption>
+    <figcaption>Wall mounted fan cover rack to hold the magnetic covers when they’re not in use</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-05-10-window-mounted-smart-fan-array-a-bespoke/fan_cover_design_2.webp" alt="cover2" />
@@ -121,7 +123,7 @@ The final version moved the hardware to the back, so the front emphasizes geomet
   </figure>
   <figure>
     <img src="/posts/2026-05-10-window-mounted-smart-fan-array-a-bespoke/connecting_fan_mosfet_and.webp" alt="PXL_20250411_185856551" />
-    <figcaption>Connecting fan MOSFET and BM280 sensor to the correct raspberry pi pins via a bread board to create more space</figcaption>
+    <figcaption>Connecting fan MOSFET and BME280 sensor to the correct Raspberry Pi pins via a breadboard to create more space</figcaption>
   </figure>
   <figure>
     <img src="/posts/2026-05-10-window-mounted-smart-fan-array-a-bespoke/connecting_and_routing_po.webp" alt="PXL_20250409_231700418" />

@@ -29,7 +29,7 @@ It’s a printed prototype, good enough to use and test before I commit to a fin
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_s_form_is_a_simple_so.webp" alt="incense experiament v7_2" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_s_form_is_a_simple_so.webp" alt="V13, a simple soft square on the wall" />
     <figcaption>V13's form is a simple soft square</figcaption>
   </figure>
   <figure>

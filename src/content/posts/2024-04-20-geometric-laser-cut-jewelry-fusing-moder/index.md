@@ -105,7 +105,7 @@ The gold leaf was the hard part. Gilding something this delicate without weakeni
   </figure>
   <figure>
     <img src="/posts/2024-04-20-geometric-laser-cut-jewelry-fusing-moder/guilding_is_fun.webp" alt="PXL_20240524_192236118" />
-    <figcaption>Guilding is fun</figcaption>
+    <figcaption>Gilding is fun</figcaption>
   </figure>
   <figure>
     <img src="/posts/2024-04-20-geometric-laser-cut-jewelry-fusing-moder/img_1772483629829_h4vgpwh.webp" alt="PXL_20240525_201053036" />

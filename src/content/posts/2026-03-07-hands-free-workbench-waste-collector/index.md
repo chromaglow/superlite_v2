@@ -19,7 +19,7 @@ Space is at a perpetual premium in my prototype lab. So I needed a workbench was
 
 &nbsp;
 
-It works. Waste goes straight in the bin without my having to move from where I’m working. I’ve experimented with a few different shapes across four versions, and I’ll post V5 when it arrives.
+It works. Waste goes straight in the bin without my having to move from where I’m working. I’ve experimented with a few different shapes across four versions, and V5 is designed, I just haven’t printed it yet.
 
 ## Reference Images
 

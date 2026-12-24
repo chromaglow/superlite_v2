@@ -1,6 +1,6 @@
 ---
-title: "A Shelf for a 4 Kilogram Speaker"
-description: "A 3D printed wall shelf for the bedroom stereo that hides every cord and puts the sound where it belongs."
+title: "A Shelf for a 5.6 Kilogram Speaker"
+description: "A 3D printed wall shelf for the bedroom stereo that minimizes the cord."
 pubDate: 2025-08-06T16:30:00.000Z
 author: "Ezra"
 type: "project"
@@ -10,15 +10,15 @@ image:
 tags: ["minimalist-wall-mounted-speaker", "custom-speaker-shelf", "diy-audio-project", "3d-printed-shelf", "concealed-power-cord", "audiophile-setup", "diy-audiophile-project", "3d-printed-speaker-shelf", "concealed-power-cord-design", "minimalist-speaker-setup", "custom-speaker-placement", "project"]
 ---
 
-This one was pure function. The bedroom stereo, a Naim Mu-so Qb 2, needed a spot near an outlet where the sound would fill the room, and I wanted the cord hidden.
+There was nowhere in the bedroom to put the stereo, a Naim Mu-so Qb 2, where the sound worked for the room. It also had to be near an outlet, and I wanted to minimize the cord.
 
 &nbsp;
 
-I measured the speaker and the wall and designed a shelf in Fusion 360, as slim as I could get it, with the cord routed out of sight. The catch is weight. The Qb 2 is a hefty 4 kilograms, so the shelf had to hold it without sagging.
+I measured the speaker and the wall and designed a shelf in Fusion 360, as slim as I could get it, with the cord tucked away as much as I could. The Qb 2 weighs 5.6 kilograms, so the shelf had to hold it without sagging.
 
 &nbsp;
 
-I printed it in white matte PLA on my Bambu Lab H2D. It matches the speaker, and no cord anywhere.
+I printed it in white matte PLA on my Bambu Lab H2D.
 
 ## Reference Images
 
