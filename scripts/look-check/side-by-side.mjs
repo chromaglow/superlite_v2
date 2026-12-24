@@ -105,7 +105,7 @@ const loud = PAGES.map(([name, , title]) => `<h3 class="fd-heading-sm">${title}<
 const zoom = (what, key) => `<h3 class="fd-heading-sm">${what}</h3><div class="pair">${figure(`zoom-${key}-today.png`, "Today", "zoom")}${figure(`zoom-${key}-new.png`, "New", "zoom")}</div>`;
 
 const escape = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
-const list = (pages) => (pages.length ? `<ul>${pages.map((c) => `<li>${escape(newWords.get(c.path)?.title ?? c.path)}</li>`).join("")}</ul>` : "<p>None.</p>");
+const list = (pages) => (pages.length ? `<ul>${pages.map((c) => `<li>${escape(c.path === "/" ? "Home" : (newWords.get(c.path)?.title ?? c.path))}</li>`).join("")}</ul>` : "<p>None.</p>");
 const isPost = (c) => /^\/thinking\/.+/.test(c.path);
 const worded = changed.filter((c) => isPost(c) && c.words), described = changed.filter((c) => isPost(c) && !c.words);
 const others = changed.filter((c) => !isPost(c));
@@ -144,7 +144,7 @@ await writeFile(join(out, "index.html"), `<!doctype html>
 ${newWordsSection}
 ${PAGES.reduce((html, [name, , title]) => html.replace(`<section><h2 class="fd-heading-md">${title}</h2>`, `<section id="${name}"><h2 class="fd-heading-md">${title}</h2>`), sections)}
 <section id="words"><h2 class="fd-heading-md">Header words, close up</h2>
-<p>Same gray, enlarged. The new letters are painted see-through, as today, so they keep their weight. A few single pixels where two letters touch can still differ.</p>
+<p>Same gray, enlarged. The new letters are painted see-through, as today, so they keep their weight. Across all the pages, about a thousand single pixels still differ, nearly all where two letters touch.</p>
 ${zoom("Menu bar on a computer", "bar")}
 ${zoom("Open menu on a phone", "menu")}</section>
 <section id="loud"><h2 class="fd-heading-md">Loud test look (never published)</h2>
