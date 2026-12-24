@@ -87,8 +87,13 @@ test("unknown keys are refused at every level", () => {
   assert.equal(validateLook(polluted).ok, false);
 });
 
+test("a name is plain words: no address, link or markup can ride into the public repo", () => {
+  for (const name of ["", "  ", "x".repeat(81), "me@example.com", "https://example.com", "C:/folder", "<b>x</b>", "*/ body{} /*", "two\nlines"]) refused((l) => (l.name = name), /name/);
+  for (const name of ["Look 2, warmer", "Café (evening)", "Ezra's look"]) assert.equal(validateLook({ ...today(), name }).ok, true, name);
+});
+
 test("the look's name never reaches the CSS, and the CSS loads only this site's fonts", () => {
-  const css = lookCss({ ...today(), name: "*/ body{} /*" });
+  const css = lookCss({ ...today(), name: "Another name" });
   assert.equal(css, lookCss(today()));
   for (const look of [today(), loud()]) {
     const out = lookCss(look);

@@ -31,6 +31,8 @@ The site's colours and type come from one saved look. Pages name roles, never co
 
 ## The recipe
 
+Shortened: each mode shows only two of its colours. The full one is `src/theme/look.json`.
+
 ```json
 {
   "format": "ezrashively-look/1",
@@ -54,7 +56,9 @@ The site's colours and type come from one saved look. Pages name roles, never co
 
 ## What validation refuses
 
-It refuses, it does not repair. An unknown key anywhere, or a value that is not exactly a `#RRGGBB` colour, a known name, or a plain number or size, is an error. No text from the recipe other than those reaches the CSS: the look's name is not written into it. The input may be at most 64 KB.
+It refuses, it does not repair. An unknown key anywhere, or a value that is not exactly a `#RRGGBB` colour, a known name, or a plain number or size, is an error. No text from the recipe other than those reaches the CSS: the look's name is not written into it. The name is up to 80 letters, numbers, spaces and simple punctuation, because the file is public. The input may be at most 64 KB.
+
+An error can repeat part of an unknown key, so show errors as text, never as HTML.
 
 ## Publishing, step by step
 

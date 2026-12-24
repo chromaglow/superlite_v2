@@ -32,6 +32,7 @@ const DERIVED = {
 
 /* ── checking ── */
 
+const NAME = /^(?=.*\S)[\p{L}\p{M}\p{N} ,.'’&()-]{1,80}$/u; // it is saved in a public repo, so no addresses or links
 const HEX = /^#[0-9a-f]{6}$/i;
 const NUMBER = String.raw`\d{1,3}(?:\.\d{1,8})?`;
 const SIZE = new RegExp(`^(?:${NUMBER}r?em|clamp\\(${NUMBER}rem, ?${NUMBER}rem \\+ ${NUMBER}vw, ?${NUMBER}rem\\))$`);
@@ -158,7 +159,7 @@ export function validateLook(input) {
   const errors = [], look = inspect(errors);
   if (!look.keys(source, "look", ["format", "name", "modes", "fontdant", "standard", "sprinkles"], ["format", "name", "modes", "fontdant"])) return fail(...errors);
   if (source.format !== FORMAT) look.say("look.format", `should be ${FORMAT}`);
-  if (typeof source.name !== "string" || !source.name.trim() || source.name.length > 80) look.say("look.name", "should be a name of up to 80 characters");
+  if (!isMatch(NAME)(source.name)) look.say("look.name", "should be up to 80 letters, numbers, spaces and , . ' & ( ) -");
   if (source.standard != null && !isMatch(/^[a-z0-9-]{2,40}$/)(source.standard)) look.say("look.standard", "is not a standard's name");
   if (source.sprinkles !== undefined && !isBoolean(source.sprinkles)) look.say("look.sprinkles", "should be true or false");
   if (look.keys(source.modes, "look.modes", MODES, MODES)) {
