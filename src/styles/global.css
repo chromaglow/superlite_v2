@@ -16,6 +16,10 @@
   --color-button-text: var(--fr-button-text);
   --color-progress-track: var(--fr-progress-track);
 
+  /* Words only. Borders and fills with these names keep the plain role above. */
+  --text-color-text-secondary: var(--site-text-secondary);
+  --text-color-muted: var(--site-text-muted);
+
   --color-site-text-soft: var(--site-text-soft);
   --color-site-text-faint: var(--site-text-faint);
   --color-site-text-ghost: var(--site-text-ghost);

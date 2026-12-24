@@ -30,6 +30,18 @@ const DERIVED = {
   "focus-ring": "var(--fr-accent)",
 };
 
+// Quiet text: [what it lies on, its gray]. The gray is a role, or a role mixed with this much of another.
+const QUIET = {
+  "text-secondary": ["bg", "text-secondary"],
+  "text-muted": ["bg", "muted"],
+  "text-soft": ["bg", "text", 25, "muted"],
+  "text-faint": ["bg", "muted", 83.3333, "bg"],
+  "text-ghost": ["bg", "muted", 50, "bg"],
+  "panel-text-soft": ["surface", "text", 28.75, "muted"],
+  "panel-text-faint": ["surface", "muted", 69, "surface"],
+  "panel-text-ghost": ["surface", "muted", 51.7, "surface"],
+};
+
 /* ── checking ── */
 
 const NAME = /^(?=.*\S)[\p{L}\p{M}\p{N} ,.'’&()-]{1,80}$/u; // it is saved in a public repo, so no addresses or links
@@ -213,6 +225,33 @@ export function withRecipe(input, mode, recipe) {
    Work With Me in the system font, italics slanted by the browser, and letter shapes that ignore the text size. */
 const inStartingFace = (look) => FontdantFonts.facesOf(look.fontdant).text === "inter";
 
+const levels = (hex) => [1, 3, 5].map((at) => parseInt(hex.slice(at, at + 2), 16));
+
+/** How much of the text colour, laid over the ground, gives this gray, from 0 to 1. Null when none does. */
+function shareOfText(gray, ground, text) {
+  const reach = text.map((level, i) => level - ground[i]);
+  const length = reach.reduce((sum, d) => sum + d * d, 0);
+  if (!length) return null;
+  const share = reach.reduce((sum, d, i) => sum + d * (gray[i] - ground[i]), 0) / length;
+  const fits = gray.every((level, i) => Math.abs(ground[i] + share * reach[i] - level) <= 1);
+  return fits && share > 0 && share < 1 ? share : null;
+}
+
+const solidQuiet = ([, role, percent, other]) => (other ? `color-mix(in srgb, var(--fr-${role}) ${percent}%, var(--fr-${other}))` : `var(--fr-${role})`);
+
+/* Browsers draw letters in a see-through white heavier than the same letters in a solid gray. The site's quiet text has
+   always been see-through, so it is painted that way wherever that gives the look's gray exactly, and solid elsewhere.
+   A gradient ground has no one colour to work from, so text on it is solid. */
+function quietText(colours, fills = {}) {
+  return Object.fromEntries(Object.entries(QUIET).map(([name, mix]) => {
+    const [ground, role, percent = 100, other = role] = mix;
+    const [a, b] = [levels(colours[role]), levels(colours[other])];
+    const gray = a.map((level, i) => (level * percent + b[i] * (100 - percent)) / 100);
+    const share = fills[ground] ? null : shareOfText(gray, levels(colours[ground]), levels(colours.text));
+    return [`--site-${name}`, share === null ? solidQuiet(mix) : `color-mix(in srgb, var(--fr-text) ${Number((share * 100).toFixed(2))}%, transparent)`];
+  }));
+}
+
 const lines = (values) => Object.entries(values).map(([name, value]) => `  ${name}: ${value};`).join("\n");
 const rule = (selector, values) => `${selector} {\n${lines(values)}\n}`;
 /* The build's CSS minifier keeps six digits of a number. A line height such as 1.42857143 would become 1.42857, and
@@ -235,12 +274,17 @@ export function lookCss(input) {
     Object.assign(values, FrostingColor.channelVars(shown, "fr"));
     // A switch for things with a version per ground, such as a logo: "var(--site-if-light) x" is x on a light ground, nothing on a dark one.
     values["--site-if-light"] = FrostingColor.isDark(shown.bg) ? "initial" : "";
+    Object.assign(values, quietText(shown, recipes[mode].frosting.fills));
     for (const role of filled) values[`--fr-${role}-fill`] = "none";
     Object.assign(values, FrostingFills.declarations(recipes[mode].frosting.fills ?? {}, "fr"));
     return rule(SELECTOR[mode], values);
   });
 
-  const contrast = MODES.map((mode) => rule(SELECTOR[mode], { "--fr-muted": KitchenSprinkles.plain(recipes[mode].frosting.colors).colors.muted }));
+  const contrast = MODES.map((mode) => {
+    const { colors, fills } = recipes[mode].frosting;
+    const { muted } = KitchenSprinkles.plain(colors).colors;
+    return rule(SELECTOR[mode], { "--fr-muted": muted, ...quietText({ ...KitchenSprinkles.effective(recipes[mode]), muted }, fills) });
+  });
   const flat = filled.length
     ? [`@media (forced-colors: active), (prefers-contrast: more), print {\n${rule(":root,\n[data-theme]", Object.fromEntries(filled.map((role) => [`--fr-${role}-fill`, "none"])))}\n}`]
     : [];
@@ -261,6 +305,8 @@ export function lookCss(input) {
     ...colours,
     `@media (prefers-contrast: more) {\n${contrast.join("\n")}\n}`,
     ...flat,
+    // The panel puts the colours being tried on <html>. Solid grays are worked out from those, so they follow at once.
+    rule(':root[style*="--fr-"]', Object.fromEntries(Object.entries(QUIET).map(([name, mix]) => [`--site-${name}`, solidQuiet(mix)]))),
   ].join("\n\n") + "\n";
 }
 

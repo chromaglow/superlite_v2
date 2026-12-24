@@ -72,19 +72,22 @@ The same look always gives the same bytes. `npm run look:check` fails if `look.c
 
 Add `<style>` with `lookCss(look)` at the end of `<head>`, and set `htmlAttrs(look, mode)` on `<html>`. It replaces the built look completely, both modes.
 
-While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's own mode follows live. The dark strip on Work With Me belongs to the other mode, so it does not move, which is right.
+While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's own mode follows live. Quiet text turns solid for as long as `<html>` has any `--fr-*` in its `style`, so it follows every change at once and the preview has nothing to do. Its letters look slightly thinner until those are removed. The dark strip on Work With Me belongs to the other mode, so it does not move, which is right.
 
 ## The CSS
 
 - Dark colours are on `:root` and `[data-theme="dark"]`, light ones on `[data-theme="light"]`. The mode is set in the page. The visitor's system setting is never read.
 - **A strip in the other mode:** put `data-theme="dark"` on it, and paint its own `background` and `color`, because an inherited `color` is already worked out.
 - **Things with a version per ground, such as a logo:** each mode sets `--site-if-light`. `var(--site-if-light) x` is `x` on a light background and nothing on a dark one. The Army of Me logo in `about.astro` is the example. It comes with `lookCss`, so a preview must repaint that after a background change; `--fr-*` alone does not move it.
+- **Quiet text is see-through.** Browsers draw letters in see-through white heavier than in the matching solid gray, and the site's quiet text has always been see-through. So for each mode `lookCss` works out how much of the text colour over the background gives the look's gray: `#999999` on black becomes white at 60%. If no amount gives that gray (a tinted one, or a gradient background), the text gets the solid colour.
+  - The roles (`--fr-muted` and the rest) stay solid, for borders, fills, icons and Work With Me. Only `--site-text-*` and `--site-panel-text-*` are see-through, and they are for words.
+  - Where two letters touch, the shared pixel is a little brighter than when the whole word was dimmed.
 - `color-scheme` is not set, because the site has none today and it would change scrollbars and focus rings.
 - Visitors who ask their system for more contrast get Fournée's slightly stronger quiet gray.
 
 ## The hand-written part
 
-`src/theme/site.css` holds everything calculated from the roles (`--site-*`). `src/styles/work-with-me.css` holds that page's own type sizes. Publish never touches either.
+`src/theme/site.css` holds what is calculated from the roles (`--site-*`), apart from quiet text, which `look.mjs` works out. `src/styles/work-with-me.css` holds that page's own type sizes. Publish never touches either.
 
 **While the text face is Inter, three things stay as they were before Fournée:** Work With Me uses the system font, italics are slanted by the browser, and letter shapes ignore the text size. Choose any other text face and all three follow it.
 
@@ -96,7 +99,7 @@ While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's ow
 | Work With Me | `src/styles/work-with-me.css` | `<html data-page="work-with-me" {...htmlAttrs(look, "light")}>`, and `<FontPreloads page="work-with-me" />` in `<head>` |
 
 - `look` is `import look from "../theme/look.json"`. `FontPreloads` is `src/theme/FontPreloads.astro`.
-- **Colour:** `text-muted hover:text-text`, `bg-surface`, `border-border`, `text-site-text-soft`. Every role and `--site-*` variable the site uses has a Tailwind name in `global.css`.
+- **Colour:** `text-muted hover:text-text`, `bg-surface`, `border-border`, `text-site-text-soft`. Every role and `--site-*` variable the site uses has a Tailwind name in `global.css`. For words, use these classes rather than `color: var(--fr-muted)`, which is always solid.
 - **Type:** Fontdant's classes, such as `fd-body`. Tailwind's `font-medium`, `font-semibold` and `font-bold` follow the look's weights and can adjust one.
 - **Focus rings:** a quiet link that used `opacity-60` gets `site-dim-ring`. For another strength, set `--site-ring`. The variants are explained in `site.css`.
 - **Gradients:** a look may have one. To show it, paint `background-image: var(--fr-bg-fill, none)` with the colour.

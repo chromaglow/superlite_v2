@@ -5,15 +5,7 @@
    in a light page needs its own. */
 :root,
 [data-theme] {
-  /* Quieter text on the page */
-  --site-text-soft: color-mix(in srgb, var(--fr-text) 25%, var(--fr-muted));
-  --site-text-faint: color-mix(in srgb, var(--fr-muted) 83.3333%, var(--fr-bg));
-  --site-text-ghost: color-mix(in srgb, var(--fr-muted) 50%, var(--fr-bg));
-
-  /* Quieter text on a panel */
-  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 28.75%, var(--fr-muted));
-  --site-panel-text-faint: color-mix(in srgb, var(--fr-muted) 69%, var(--fr-surface));
-  --site-panel-text-ghost: color-mix(in srgb, var(--fr-muted) 51.7%, var(--fr-surface));
+  /* The quiet text shades, --site-text-* and --site-panel-text-*, are in look.css: they depend on the look's colours. */
 
   /* Thin lines */
   --site-line-faint: color-mix(in srgb, var(--fr-border) 50%, var(--fr-bg));

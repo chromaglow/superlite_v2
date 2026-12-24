@@ -190,6 +190,14 @@
   --fr-accent-s: 100%;
   --fr-accent-l: 77.8%;
   --site-if-light: initial;
+  --site-text-secondary: color-mix(in srgb, var(--fr-text) 80%, transparent);
+  --site-text-muted: color-mix(in srgb, var(--fr-text) 60%, transparent);
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 70%, transparent);
+  --site-text-faint: color-mix(in srgb, var(--fr-text) 50%, transparent);
+  --site-text-ghost: color-mix(in srgb, var(--fr-text) 30%, transparent);
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 69.97%, transparent);
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-text) 39.92%, transparent);
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-text) 29.91%, transparent);
 }
 
 [data-theme="light"] {
@@ -247,14 +255,49 @@
   --fr-accent-s: 100%;
   --fr-accent-l: 43.9%;
   --site-if-light: ;
+  --site-text-secondary: color-mix(in srgb, var(--fr-text) 82.35%, transparent);
+  --site-text-muted: color-mix(in srgb, var(--fr-text) 65.1%, transparent);
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 73.82%, transparent);
+  --site-text-faint: color-mix(in srgb, var(--fr-text) 54.25%, transparent);
+  --site-text-ghost: color-mix(in srgb, var(--fr-text) 32.55%, transparent);
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 74.12%, transparent);
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-text) 43.93%, transparent);
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-text) 32.92%, transparent);
 }
 
 @media (prefers-contrast: more) {
 :root,
 [data-theme="dark"] {
   --fr-muted: #9C9C9C;
+  --site-text-secondary: color-mix(in srgb, var(--fr-text) 80%, transparent);
+  --site-text-muted: color-mix(in srgb, var(--fr-text) 61.18%, transparent);
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 70.88%, transparent);
+  --site-text-faint: color-mix(in srgb, var(--fr-text) 50.98%, transparent);
+  --site-text-ghost: color-mix(in srgb, var(--fr-text) 30.59%, transparent);
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 70.85%, transparent);
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-text) 40.77%, transparent);
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-text) 30.55%, transparent);
 }
 [data-theme="light"] {
   --fr-muted: #535353;
+  --site-text-secondary: color-mix(in srgb, var(--fr-text) 82.35%, transparent);
+  --site-text-muted: color-mix(in srgb, var(--fr-text) 67.45%, transparent);
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 75.59%, transparent);
+  --site-text-faint: color-mix(in srgb, var(--fr-text) 56.21%, transparent);
+  --site-text-ghost: color-mix(in srgb, var(--fr-text) 33.73%, transparent);
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 75.86%, transparent);
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-text) 45.62%, transparent);
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-text) 34.19%, transparent);
 }
+}
+
+:root[style*="--fr-"] {
+  --site-text-secondary: var(--fr-text-secondary);
+  --site-text-muted: var(--fr-muted);
+  --site-text-soft: color-mix(in srgb, var(--fr-text) 25%, var(--fr-muted));
+  --site-text-faint: color-mix(in srgb, var(--fr-muted) 83.3333%, var(--fr-bg));
+  --site-text-ghost: color-mix(in srgb, var(--fr-muted) 50%, var(--fr-bg));
+  --site-panel-text-soft: color-mix(in srgb, var(--fr-text) 28.75%, var(--fr-muted));
+  --site-panel-text-faint: color-mix(in srgb, var(--fr-muted) 69%, var(--fr-surface));
+  --site-panel-text-ghost: color-mix(in srgb, var(--fr-muted) 51.7%, var(--fr-surface));
 }

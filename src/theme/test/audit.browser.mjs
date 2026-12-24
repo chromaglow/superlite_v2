@@ -12,12 +12,13 @@ const { chromium } = createRequire(at("../../../scripts/look-check/package.json"
 const DARK = {
   "--fr-bg": 0, "--fr-surface": 12.75, "--fr-border": 51, "--fr-text": 255, "--fr-text-secondary": 204, "--fr-muted": 153,
   "--fr-button": 255, "--fr-button-text": 0, "--fr-progress-track": [54, 65, 83], "--fr-accent": [142, 197, 255], "--fr-accent-text": [142, 197, 255],
-  "--site-text-soft": 178.5, "--site-text-faint": 127.5, "--site-text-ghost": 76.5,
-  "--site-panel-text-soft": 182.325, "--site-panel-text-faint": 109.65, "--site-panel-text-ghost": 85.425,
   "--site-line-faint": 25.5, "--site-line-quiet": 30.6, "--site-line-soft": 61.2, "--site-line-soft-hover": 76.5,
   "--site-tip-bg": 51, "--site-scrim": [0, 0, 0, 0.9],
   "--site-post-text": 255, "--site-post-link": 255, "--site-box-line": 255, "--site-pugs-call-text": 255,
 };
+// Quiet text is see-through, so it is measured as seen on its ground: the page, or a panel.
+const PAGE_TEXT = { "--site-text-secondary": 204, "--site-text-muted": 153, "--site-text-soft": 178.5, "--site-text-faint": 127.5, "--site-text-ghost": 76.5 };
+const PANEL_TEXT = { "--site-panel-text-soft": 182.325, "--site-panel-text-faint": 109.65, "--site-panel-text-ghost": 85.425 };
 const LIGHT = {
   "--fr-bg": 255, "--fr-text": 0, "--fr-muted": 89, "--fr-border": 221,
   "--site-icon-quiet": 165.75, "--site-icon-mid": 127.5, "--site-tip-bg": 204,
@@ -53,7 +54,7 @@ const wrong = [];
 const near = (a, b, slack) => (typeof b === "string" ? a === b : Math.abs(parseFloat(a) - b) <= slack);
 const expect = (ok, where, today, now) => (checked++, ok || wrong.push(`${where}: was ${today}, now ${now}`));
 
-async function colours(where, selector, table) {
+async function colours(where, selector, table, ground, solid = false) {
   const found = await page.evaluate(([selector, names]) => names.map((name) => {
     const probe = document.querySelector(selector).appendChild(document.createElement("i"));
     probe.style.color = `var(${name})`;
@@ -63,7 +64,12 @@ async function colours(where, selector, table) {
     return value.startsWith("color(srgb") ? [...numbers.slice(0, 3).map((n) => n * 255), numbers[3] ?? 1] : [...numbers.slice(0, 3), numbers[3] ?? 1];
   }), [selector, Object.keys(table)]);
   Object.entries(table).forEach(([name, today], index) => {
-    const seen = found[index], then = Array.isArray(today) ? [...today, 1].slice(0, 4) : [today, today, today, 1];
+    let seen = found[index];
+    if (ground !== undefined) {
+      expect(solid ? seen[3] === 1 : seen[3] < 1, `${where} ${name}`, solid ? "solid" : "see-through", seen.join(" "));
+      seen = [...seen.slice(0, 3).map((level) => level * seen[3] + ground * (1 - seen[3])), 1];
+    }
+    const then = Array.isArray(today) ? [...today, 1].slice(0, 4) : [today, today, today, 1];
     expect(then.every((level, i) => Math.abs(level - seen[i]) <= (i === 3 ? 0.001 : 0.5)), `${where} ${name}`, then.join(" "), seen.join(" "));
   });
 }
@@ -90,7 +96,21 @@ const show = (html, css) => page.setContent(`<!doctype html>${html.replace("<hea
 await show('<html data-theme="dark"><head></head><body><div id="strip" data-theme="light"></div></body></html>', theme);
 await colours("main site", "body", DARK);
 await colours("light strip in a dark page", "#strip", LIGHT);
+await colours("main site text", "body", PAGE_TEXT, 0);
+await colours("main site panel text", "body", PANEL_TEXT, 13);
 await type("main site", MAIN, INTER);
+
+// Trying colours in the panel: it sets them on <html>, and quiet text must follow each one at once.
+const live = (values) => page.evaluate((values) => {
+  document.documentElement.removeAttribute("style");
+  for (const [name, value] of Object.entries(values)) document.documentElement.style.setProperty(name, value);
+}, values);
+await live({ "--fr-muted": "#64C832" });
+await colours("trying a new quiet colour", "body", { "--site-text-muted": [100, 200, 50], "--site-text-ghost": [50, 100, 25] }, 0, true);
+await live({ "--fr-bg": "#FFFFFF", "--fr-text": "#000000", "--fr-muted": "#646464" });
+await colours("trying a light ground", "body", { "--site-text-muted": 100, "--site-text-soft": 75, "--site-text-ghost": 177.5 }, 255, true);
+await live({});
+await colours("after closing the panel", "body", PAGE_TEXT, 0);
 
 // The visitor's system setting changes nothing.
 await page.emulateMedia({ colorScheme: "light" });

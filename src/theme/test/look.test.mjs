@@ -121,6 +121,54 @@ test("both modes are complete, and a strip can take the other mode", () => {
   for (const role of ["scrim", "focus-ring", "control-border", "accent-soft"]) assert.ok(names(dark).includes(`--fr-${role}`), role);
 });
 
+const DARK = ':root,\n[data-theme="dark"]';
+const quiet = (part, name) => part.match(new RegExp(`--site-${name}: ([^;]+);`))?.[1];
+
+test("quiet text is the text colour, see-through, whenever its gray lies between the ground and the text", () => {
+  const css = lookCss(today()), dark = block(css, DARK);
+  const share = (name) => Number(quiet(dark, name).match(/^color-mix\(in srgb, var\(--fr-text\) ([\d.]+)%, transparent\)$/)[1]);
+  // How see-through each was on the site before the look (docs/look-audit.md).
+  const was = { "text-muted": 60, "text-secondary": 80, "text-soft": 70, "text-faint": 50, "text-ghost": 30, "panel-text-soft": 70, "panel-text-faint": 40, "panel-text-ghost": 30 };
+  for (const [name, percent] of Object.entries(was)) assert.ok(Math.abs(share(name) - percent) < 0.15, `${name}: ${share(name)}`);
+  assert.match(dark, /--fr-muted: #999999;/);
+});
+
+test("quiet text follows the muted role, and is a solid colour when see-through text cannot make that colour", () => {
+  const look = today();
+  look.modes.dark.colors.muted = "#808080";
+  assert.match(quiet(block(lookCss(look), DARK), "text-muted"), /\) 50\.\d+%, transparent/);
+  look.modes.dark.colors.muted = "#88AACC";
+  const tinted = block(lookCss(look), DARK);
+  assert.equal(quiet(tinted, "text-muted"), "var(--fr-muted)");
+  assert.equal(quiet(tinted, "text-faint"), "color-mix(in srgb, var(--fr-muted) 83.3333%, var(--fr-bg))");
+  look.modes.dark.colors.muted = "#000000";
+  assert.equal(quiet(block(lookCss(look), DARK), "text-muted"), "var(--fr-muted)");
+});
+
+test("over a gradient ground quiet text is solid", () => {
+  const look = today();
+  look.modes.dark.fills = { bg: { stops: ["#000000", "#333333"], angle: 90, space: "oklab" } };
+  const dark = block(lookCss(look), DARK);
+  assert.equal(quiet(dark, "text-muted"), "var(--fr-muted)");
+  assert.match(quiet(dark, "panel-text-faint"), /transparent/);
+});
+
+test("more contrast works quiet text out again from its own gray", () => {
+  const css = lookCss(today());
+  const more = css.slice(css.indexOf("@media (prefers-contrast: more)"));
+  const now = quiet(block(more, DARK), "text-muted");
+  assert.match(now, /transparent|--fr-muted/);
+  assert.notEqual(now, quiet(block(css, DARK), "text-muted"));
+});
+
+test("while the panel sets live colours on the page, quiet text is solid, so it follows every one of them", () => {
+  const live = block(lookCss(today()), ':root[style*="--fr-"]');
+  assert.equal(quiet(live, "text-muted"), "var(--fr-muted)");
+  assert.equal(quiet(live, "text-secondary"), "var(--fr-text-secondary)");
+  assert.doesNotMatch(live, /transparent/);
+  assert.equal([...live.matchAll(/--site-[\w-]+:/g)].length, 8);
+});
+
 test("a gradient in one mode does not leak into the other", () => {
   const look = today();
   look.modes.dark.fills = { bg: { stops: ["#000000", "role:accent"], angle: 90, space: "oklab" } };
