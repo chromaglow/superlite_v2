@@ -7,12 +7,12 @@ Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the w
 - The rebuilt site is **live** since 2026-12-24 (`30403cd` on `main`): colour and type come from one saved look (Fournee), with the approved post fixes and picture descriptions. Every live page and file was compared with a build of the same commit: identical.
 - The admin page is online behind its login. Its panel, a publish and an undo were tried on the real address, on the practice branch.
 - The admin publishes to `main`, the live site. The owner has published a look there and gone back to the starting one; the live site was checked after both.
+- The admin online now is the one from `ca1187c`: it names a draft's changes to pages out of sight, and asks before publishing them.
 - The site before the rebuild is `e5a2b8b`.
 
 ## Next, in order
 
 1. Fix the open bugs below.
-2. Owner deploys the admin (`06-update-admin.cmd` in the resume project's `_for-ezra` folder). It then names a draft's changes to pages out of sight, and asks before publishing them.
 
 If the live site ever looks wrong, put the previous version back first and look into it second.
 
