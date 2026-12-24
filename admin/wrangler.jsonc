@@ -1,0 +1,47 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "ezrashively-admin",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-17",
+
+  // Reachable only at the address Cloudflare Access guards. Both of these must stay off:
+  // a second address would have no login page in front of it.
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [{ "pattern": "admin.ezrashively.com", "custom_domain": true }],
+
+  "build": { "command": "node scripts/assets.mjs" },
+
+  // The Worker runs first for every request, so its login check covers these files too.
+  "assets": {
+    "directory": "./assets",
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "html_handling": "none",
+    "not_found_handling": "none"
+  },
+
+  "durable_objects": { "bindings": [{ "name": "DRAFTS", "class_name": "Drafts" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Drafts"] }],
+
+  "vars": {
+    "ADMIN_HOST": "admin.ezrashively.com",
+    "GITHUB_REPO": "ezrashivelystjarna/superlite_v2",
+    // A practice branch. Publishing reaches the live site only when this says "main".
+    "GITHUB_BRANCH": "look-practice"
+  },
+
+  // Values live in Cloudflare only. Deploying fails if one is missing, and so does every request.
+  "secrets": {
+    "required": ["ACCESS_TEAM_DOMAIN", "ACCESS_AUD", "ALLOWED_EMAIL", "GITHUB_TOKEN"]
+  },
+
+  // The Worker writes its own log lines. Cloudflare's per-request lines stay off because they
+  // include request headers. Tracing stays off: it would follow the calls that carry the GitHub key.
+  "observability": {
+    "enabled": true,
+    "logs": { "enabled": true, "invocation_logs": false },
+    "traces": { "enabled": false }
+  },
+  "upload_source_maps": true
+}
