@@ -7,7 +7,7 @@ import { join, resolve } from 'node:path';
 import { Response } from 'miniflare';
 import { chromium } from 'playwright-core';
 import { lookCss, serializeLook } from '../../src/theme/look.mjs';
-import { LOOK, adminDir, fakeLogins, folderSite, startAdmin, startLook } from './fakes.mjs';
+import { CSS, LOOK, adminDir, fakeLogins, folderSite, startAdmin, startLook } from './fakes.mjs';
 
 const dist = resolve(process.argv[2] ?? join(adminDir, '../dist'));
 if (!existsSync(join(dist, 'index.html'))) throw new Error(`No built site in ${dist}. Run "npm run build" in the site folder first.`);
@@ -137,6 +137,14 @@ try {
   assert.equal(await role(again.page, 'text'), PAGES[0].colour);
   console.log('ok  the draft follows from page to page');
 
+  // Pin a calculated colour by hand in the panel: it must come through publish and undo.
+  const PIN = '#12AB34';
+  const swatch = again.page.locator('[data-hex="text-secondary"]');
+  await swatch.fill(PIN);
+  await swatch.press('Enter');
+  await again.page.locator('[data-usecalc="text-secondary"]').waitFor();
+  await said(again.page, 'Draft kept');
+
   // Publish through the panel's own button.
   await again.page.click('[data-toppub]');
   await again.page.click('[data-pubgo]');
@@ -145,6 +153,7 @@ try {
   assert.equal(saved.modes.dark.colors.text, PAGES[0].colour);
   assert.equal(saved.modes.dark.colors['accent-text'], PAGES[1].colour);
   assert.equal(saved.modes.light.colors.text, PAGES[2].colour);
+  assert.deepEqual(saved.modes.dark.overrides, { 'text-secondary': PIN });
   await again.page.screenshot({ path: join(shots, 'published.png') });
   console.log('ok  publish, both modes in one commit');
 
@@ -162,9 +171,40 @@ try {
   assert.equal(admin.github.filesAt(admin.github.head())[LOOK], serializeLook(startLook));
   console.log('ok  undo: preview, then publish the earlier look');
 
+  await see.nth(1).waitFor();   // now two earlier looks: the newest of them is the one with the pinned colour
+  await see.first().click();
+  await said(again.page, 'earlier look');
+  assert.equal(await role(again.page, 'text-secondary'), PIN);
+  await again.page.getByRole('button', { name: 'Publish this look' }).click();
+  await said(again.page, 'practice branch');
+  assert.deepEqual(JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]), saved);
+  await again.page.locator('[data-usecalc="text-secondary"]').waitFor();
+  console.log('ok  a calculated colour pinned by hand survives publish and undo');
+
   // Somebody else publishes while this page is open: refused, in words, and the draft stays.
   await ready(again.page).catch(() => {});
   await recolour(again.page, 'h1, h2, h3, p, a, span', 'text', '#EEEEEE');
+  await said(again.page, 'Draft kept');
+
+  // A published look with a pin, a gradient and a chosen standard: small changes on top of it keep all three.
+  const rich = structuredClone(startLook);
+  rich.standard = 'wcag22-aa';
+  rich.modes.dark.overrides = { 'text-secondary': PIN };
+  rich.modes.dark.fills = { button: { stops: ['#FFFFFF', '#DDDDDD'], angle: 90 } };
+  admin.github.commitFiles('look-practice', { [LOOK]: serializeLook(rich), [CSS]: lookCss(rich) }, 'Look: rich');
+  await again.page.evaluate(() => fetch('/_admin/api/draft/clear', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' }));
+  await again.page.reload();
+  await ready(again.page);
+  await recolour(again.page, 'h1, h2, h3, p, a, span', 'text', '#EEEEEE');
+  await said(again.page, 'Draft kept');
+  await again.page.click('[data-toppub]');
+  await again.page.click('[data-pubgo]');
+  await said(again.page, 'practice branch');
+  const after = JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]);
+  assert.equal(after.modes.dark.colors.text, '#EEEEEE');
+  assert.deepEqual([after.standard, after.modes.dark.overrides, after.modes.dark.fills], [rich.standard, rich.modes.dark.overrides, JSON.parse(serializeLook(rich)).modes.dark.fills]);
+  console.log('ok  changes on top of a look with a pin, a gradient and a standard keep them');
+  await recolour(again.page, 'h1, h2, h3, p, a, span', 'text', '#DDDDDE');
   await said(again.page, 'Draft kept');
   admin.github.commitFiles('look-practice', { [LOOK]: serializeLook({ ...startLook, name: 'Theirs' }) }, 'Look: theirs');
   const head = admin.github.head();

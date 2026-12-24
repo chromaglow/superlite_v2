@@ -120,7 +120,8 @@ async function mount() {
     type: { store: window.FontdantPanel.createStore(store, published.type), client: 'ezrashively.com', baseUrl: FONTS, metricsUrl: `${PANEL}metrics.js` },
     sprinkles: window.KitchenSprinkles.store(store),
     name: state.look.name, client: 'ezrashively.com',
-    designColors: () => published.colours,
+    // Plain colours only: the panel copies whatever is in here into the recipe's colours, pins and gradients included.
+    designColors: () => Object.fromEntries(Object.entries(published.colours).filter(([, value]) => /^#[0-9a-f]{6}$/i.test(value))),
     updates: false,
     publishFor: state.practice ? 'you' : 'everyone',
     onChange: changed,

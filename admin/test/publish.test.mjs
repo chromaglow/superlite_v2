@@ -206,6 +206,30 @@ test('undo: the list, a preview, and putting an earlier look back', async () => 
   assert.deepEqual([files[LOOK], files[CSS], files['README.md']], [serializeLook(startLook), lookCss(startLook), 'x']);
 });
 
+test('a calculated colour pinned by hand survives the draft, publish and undo', async () => {
+  const pinned = structuredClone(startLook);
+  pinned.modes.dark.overrides = { 'text-secondary': '#12AB34' };
+  pinned.modes.light.overrides = { 'border-strong': '#34AB12' };
+  const holds = (commit) => {
+    const files = github.filesAt(commit), saved = JSON.parse(files[LOOK]);
+    assert.deepEqual([saved.modes.dark.overrides, saved.modes.light.overrides], [pinned.modes.dark.overrides, pinned.modes.light.overrides]);
+    assert.match(files[CSS], /--fr-text-secondary:\s*#12AB34/i);
+    assert.match(files[CSS], /--fr-border-strong:\s*#34AB12/i);
+  };
+  const send = async (path, body) => {
+    const response = await admin.change(path, { ...body, base: (await state()).base });
+    assert.equal(response.status, 200);
+    return (await response.json()).commit;
+  };
+  await send('draft', { look: pinned });
+  assert.deepEqual((await state()).draft.look.modes.dark.overrides, pinned.modes.dark.overrides);
+  const first = await send('publish', { look: pinned });
+  holds(first);
+  await send('publish', { look: loudLook });
+  assert.ok(!/#12AB34/i.test(github.filesAt(github.head())[CSS]));
+  holds(await send('restore', { commit: first }));
+});
+
 test('undo refuses a stale page, and a commit that is not one of the earlier looks', async () => {
   const { base } = await state();
   const first = github.head();
