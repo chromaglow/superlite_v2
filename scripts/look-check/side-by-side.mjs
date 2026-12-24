@@ -144,7 +144,7 @@ await writeFile(join(out, "index.html"), `<!doctype html>
 ${newWordsSection}
 ${PAGES.reduce((html, [name, , title]) => html.replace(`<section><h2 class="fd-heading-md">${title}</h2>`, `<section id="${name}"><h2 class="fd-heading-md">${title}</h2>`), sections)}
 <section id="words"><h2 class="fd-heading-md">Header words, close up</h2>
-<p>Same gray, enlarged. The new gray words are a little thinner at the letter edges, so they can read a touch dimmer.</p>
+<p>Same gray, enlarged. The new letters are painted see-through, as today, so they keep their weight. A few single pixels where two letters touch can still differ.</p>
 ${zoom("Menu bar on a computer", "bar")}
 ${zoom("Open menu on a phone", "menu")}</section>
 <section id="loud"><h2 class="fd-heading-md">Loud test look (never published)</h2>
