@@ -81,6 +81,8 @@
   --fd-face-display: "Inter fd-display", "Inter fd-display fallback", "Inter", system-ui, sans-serif;
   --fd-face-text: "Inter fd-text", "Inter fd-text fallback", "Inter", system-ui, -apple-system, 'Segoe UI', sans-serif;
   --fd-face-mono: "JetBrains Mono fd-mono", "JetBrains Mono fd-mono fallback", "JetBrains Mono", ui-monospace, 'Cascadia Code', Consolas, monospace;
+  --fd-step-xs: calc(0.75rem * var(--fd-scaling));
+  --fd-step-sm: calc(0.8125rem * var(--fd-scaling));
   --fd-step-md: calc(0.875rem * var(--fd-scaling));
   --fd-step-lg: calc(1rem * var(--fd-scaling));
   --fd-step-h-sm: calc(1.125rem * var(--fd-scaling));
