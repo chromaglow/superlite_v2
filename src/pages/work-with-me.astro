@@ -1,10 +1,14 @@
 ---
 import { workWithMePageContent } from "../config";
+import look from "../theme/look.json";
+import { htmlAttrs } from "../theme/look.mjs";
+import FontPreloads from "../theme/FontPreloads.astro";
+import "../styles/work-with-me.css";
 const { seo, opening, services, background, cta } = workWithMePageContent;
 ---
 
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-page="work-with-me" {...htmlAttrs(look, "light")}>
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,12 +20,19 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
   <meta property="og:title" content={seo.title} />
   <meta property="og:description" content={seo.description} />
   <meta property="og:image" content={seo.image} />
+  <FontPreloads page="work-with-me" />
   <style>
     * { margin: 0; padding: 0; box-sizing: border-box; }
 
+    html {
+      color: var(--fr-text);
+    }
+
+    /* Type sizes come from styles/work-with-me.css, colours from the look's two modes: the strip with the name is
+       dark, the rest light. */
     body {
-      background: #000;
-      font-family: system-ui, -apple-system, sans-serif;
+      background: var(--site-strip-bg);
+      font-family: var(--site-wwm-family);
       -webkit-font-smoothing: antialiased;
     }
 
@@ -31,19 +42,23 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
       align-items: center;
       justify-content: center;
       padding: 130px 48px;
+      background: var(--fr-bg);
+      background-image: var(--fr-bg-fill, none);
+      color: var(--fr-text);
     }
 
     /* ── DIVIDER ── */
     #divider {
       width: 100%;
       height: 1px;
-      background: #fff;
+      background: var(--fr-bg);
     }
 
     /* ── WHITE SECTION ── */
     #content {
-      background: #fff;
-      color: #000;
+      background: var(--fr-bg);
+      background-image: var(--fr-bg-fill, none);
+      color: var(--fr-text);
       padding: 30px 48px 160px;
     }
 
@@ -58,28 +73,18 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
     }
 
     .intro-headline {
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.12em;
       text-transform: uppercase;
-      color: #595959;
+      color: var(--fr-muted);
       margin-bottom: 0;
     }
 
     .intro-principle {
-      font-size: 28px;
-      font-weight: 300;
-      line-height: 1.35;
-      color: #000;
+      color: var(--fr-text);
       margin-bottom: 32px;
-      letter-spacing: -0.01em;
     }
 
     .intro-body {
-      font-size: 15px;
-      font-weight: 400;
-      line-height: 1.75;
-      color: #595959;
+      color: var(--fr-muted);
       max-width: 540px;
     }
 
@@ -93,20 +98,15 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
     }
 
     .method-item {
-      font-size: 15px;
-      font-weight: 400;
-      line-height: 1.75;
-      color: #595959;
+      color: var(--fr-muted);
       padding: 4px 0;
     }
 
     /* Services */
     .services-label {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
+      font-weight: var(--fd-weight-title);
       text-transform: uppercase;
-      color: #595959;
+      color: var(--fr-muted);
       margin-bottom: 48px;
     }
 
@@ -119,19 +119,12 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
     }
 
     .service-title {
-      font-size: 18px;
-      font-weight: 400;
-      color: #000;
-      letter-spacing: -0.01em;
+      color: var(--fr-text);
       margin-bottom: 16px;
-      line-height: 1.3;
     }
 
     .service-body {
-      font-size: 14px;
-      font-weight: 400;
-      line-height: 1.8;
-      color: #595959;
+      color: var(--fr-muted);
       max-width: 520px;
       text-wrap: pretty;
     }
@@ -152,32 +145,30 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
     }
 
     .contact-icon {
-      color: #000;
-      opacity: 0.35;
+      color: var(--site-icon-quiet);
+      --site-ring: 0.35;
       cursor: pointer;
-      transition: opacity 0.2s ease;
+      transition: color 0.2s ease;
       text-decoration: none;
       display: flex;
       align-items: center;
     }
 
     .contact-icon:hover {
-      opacity: 1;
+      color: var(--fr-text);
     }
 
     /* ── CTA ── */
     .cta {
       margin-top: 36px;
       padding-top: 36px;
-      border-top: 0.5px solid #ddd;
+      border-top: 0.5px solid var(--fr-border);
     }
 
     .cta-label {
-      font-size: 13px;
-      font-weight: 600;
-      letter-spacing: 0.12em;
+      font-weight: var(--fd-weight-title);
       text-transform: uppercase;
-      color: #595959;
+      color: var(--fr-muted);
       margin-bottom: 28px;
     }
 
@@ -185,34 +176,29 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
       display: flex;
       align-items: center;
       gap: 14px;
-      font-size: 32px;
-      font-weight: 300;
-      color: #000;
-      letter-spacing: -0.02em;
+      color: var(--fr-text);
       text-decoration: none;
       margin-bottom: 10px;
     }
 
     .cta-number svg {
       flex-shrink: 0;
-      opacity: 0.5;
+      opacity: 0.5; /* kept as a fade: a mixed gray draws the edges differently */
     }
 
     .cta-sublabel {
-      font-size: 13px;
-      font-weight: 400;
-      letter-spacing: 0.06em;
-      color: #595959;
+      color: var(--fr-muted);
       padding-left: 46px;
     }
 
     .back { margin-top: 56px; display: flex; gap: 28px; }
-    .back a { color: #000; font-size: 15px; padding: 12px 0; text-underline-offset: 4px; }
+    .back a { color: var(--fr-text); padding: 12px 0; text-underline-offset: 4px; }
 
     /* ── SVG NAME — responsive ── */
     #namesvg {
       width: min(543px, 85.8vw);
       height: auto;
+      fill: var(--fr-text); /* the mask's own white and black are not colours and stay */
     }
 
     /* ── MOBILE ── */
@@ -225,12 +211,7 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
         padding: 18px 24px 100px;
       }
 
-      .intro-principle {
-        font-size: 22px;
-      }
-
       .cta-number {
-        font-size: 24px;
         gap: 10px;
       }
 
@@ -243,8 +224,8 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
 <body>
 
   <!-- WHITE / NAME SECTION -->
-  <section id="hero">
-    <a href="/" aria-label="Ezra Shively Stjärna, home" style="display:contents"><svg id="namesvg" viewBox="-21.2 0 620.07 66.462" fill="#fff" style="overflow:visible">
+  <section id="hero" data-theme="dark">
+    <a href="/" aria-label="Ezra Shively Stjärna, home" style="display:contents"><svg id="namesvg" viewBox="-21.2 0 620.07 66.462" style="overflow:visible">
       <defs>
         <mask id="wm-body-mask" maskUnits="userSpaceOnUse" x="70" y="5" width="70" height="60">
           <rect x="70" y="5" width="70" height="60" fill="white"/>
@@ -300,14 +281,14 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
 
       <div class="intro">
         <div class="intro-header">
-          <p class="intro-headline">Work With Me</p>
+          <p class="intro-headline fd-eyebrow">Work With Me</p>
           <div class="contact-icons">
-            <a class="contact-icon" id="header-phone" href={cta.phoneHref} title="Call or text">
+            <a class="contact-icon site-dim-ring" id="header-phone" href={cta.phoneHref} title="Call or text">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.06 6.06l1.27-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
               </svg>
             </a>
-            <a class="contact-icon" href="mailto:armyofme@ezrashively.com" title="Email">
+            <a class="contact-icon site-dim-ring" href="mailto:armyofme@ezrashively.com" title="Email">
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
                 <rect x="2" y="4" width="20" height="16" rx="2"/>
                 <path d="m2 7 10 7 10-7"/>
@@ -315,40 +296,40 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
             </a>
           </div>
         </div>
-        <p class="services-label">One principle</p>
-      <p class="intro-principle">{opening[0]}</p>
-        <div class="intro-body">
+        <p class="services-label fd-eyebrow">One principle</p>
+      <p class="intro-principle fd-heading-lg">{opening[0]}</p>
+        <div class="intro-body fd-body">
           <p>{opening[1]}</p>
           <p set:html={background}></p>
         </div>
         <div class="method">
           {opening.slice(2).map((beat) => (
-            <div class="method-item">{beat}</div>
+            <div class="method-item fd-body">{beat}</div>
           ))}
         </div>
       </div>
 
-      <p class="services-label">Services</p>
+      <p class="services-label fd-eyebrow">Services</p>
 
       {services.map((service) => (
         <div class="service">
-          <p class="service-title">{service.title}</p>
-          <p class="service-body" set:html={service.description}></p>
+          <p class="service-title fd-heading-sm">{service.title}</p>
+          <p class="service-body fd-body-sm" set:html={service.description}></p>
         </div>
       ))}
 
       <div class="cta">
-        <p class="cta-label">Get in touch</p>
-        <a class="cta-number" id="cta-phone" href={cta.phoneHref}>
+        <p class="cta-label fd-eyebrow">Get in touch</p>
+        <a class="cta-number fd-heading-xl" id="cta-phone" href={cta.phoneHref}>
           <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
             <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 9a16 16 0 0 0 6.06 6.06l1.27-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
           </svg>
           {cta.phone}
         </a>
-        <p class="cta-sublabel" id="cta-sublabel">{cta.label}</p>
+        <p class="cta-sublabel fd-caption" id="cta-sublabel">{cta.label}</p>
       </div>
 
-      <nav class="back" aria-label="Site"><a href="/">Home</a><a href="/about">About</a><a href="/assets/ezra-shively-stjarna-resume.pdf">Resume</a></nav>
+      <nav class="back" aria-label="Site"><a class="fd-ui--nav" href="/">Home</a><a class="fd-ui--nav" href="/about">About</a><a class="fd-ui--nav" href="/assets/ezra-shively-stjarna-resume.pdf">Resume</a></nav>
 
     </div>
   </section>
@@ -517,7 +498,8 @@ const { seo, opening, services, background, cta } = workWithMePageContent;
           const rect = headerPhone.getBoundingClientRect();
           const tip = document.createElement('span');
           tip.textContent = 'Copied!';
-          tip.style.cssText = `position:fixed;top:${rect.bottom + 6}px;left:${rect.left + rect.width / 2}px;transform:translateX(-50%);background:#ccc;color:#000;font-size:12px;padding:3px 8px;border-radius:4px;pointer-events:none;z-index:9999;transition:opacity 0.3s`;
+          tip.className = 'fd-caption';
+          tip.style.cssText = `position:fixed;top:${rect.bottom + 6}px;left:${rect.left + rect.width / 2}px;transform:translateX(-50%);background:var(--site-tip-bg);color:var(--fr-text);font-size:var(--fd-step-xs);letter-spacing:0;padding:3px 8px;border-radius:4px;pointer-events:none;z-index:9999;transition:opacity 0.3s`;
           document.body.appendChild(tip);
           setTimeout(() => { tip.style.opacity = '0'; }, 1500);
           setTimeout(() => { tip.remove(); }, 1800);
