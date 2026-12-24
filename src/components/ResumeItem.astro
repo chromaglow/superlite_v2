@@ -8,15 +8,15 @@ const { title, company, date, description } = Astro.props;
 
 <a
   href={company.url}
-  class="relative py-3 flex items-center justify-between group-hover:opacity-60 hover:!opacity-100 transition-opacity"
+  class="fd-body relative py-3 flex items-center justify-between group-hover:opacity-60 hover:!opacity-100 transition-opacity"
 >
   {company.image && (
     <img src={company.image} alt={company.name} width="40" height="40" class:list={["hidden sm:block absolute top-3 -left-[104px] w-[40px] h-[40px] object-contain", !company.bareLogo && "rounded bg-white"]} />
   )}
   <div>
     <h3 class="font-medium">{title}</h3>
-    <p class="text-sm opacity-60">{company.name}</p>
-    {description && <p class="text-sm opacity-60 mt-1">{description}</p>}
+    <p class="fd-body-sm text-muted">{company.name}</p>
+    {description && <p class="fd-body-sm text-muted mt-1">{description}</p>}
   </div>
-  <p class="text-sm opacity-60 ml-4" style="white-space: nowrap;">{date}</p>
+  <p class="fd-body-sm text-muted ml-4" style="white-space: nowrap;">{date}</p>
 </a>

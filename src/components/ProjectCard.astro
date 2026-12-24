@@ -8,9 +8,9 @@ const { title, description, image, year, url } = Astro.props;
 
 <a
   href={url}
-  class="sm:py-5 py-10 flex flex-col sm:flex-row gap-6 group-hover:opacity-60 hover:!opacity-100 transition-opacity"
+  class="fd-body sm:py-5 py-10 flex flex-col sm:flex-row gap-6 group-hover:opacity-60 hover:!opacity-100 transition-opacity"
 >
-  <div class="h-full bg-gray-700 rounded-lg aspect-video sm:h-[150px]">
+  <div class="h-full bg-progress-track rounded-lg aspect-video sm:h-[150px]">
     <img
       src={image}
       alt={title}
@@ -21,9 +21,9 @@ const { title, description, image, year, url } = Astro.props;
   <div>
     <div class="flex items-center gap-1 mb-2">
       <h2 class="font-medium">{title}</h2>
-      <span class="opacity-60">{year}</span>
+      <span class="text-muted">{year}</span>
     </div>
-    <div class="opacity-60">
+    <div class="text-muted">
       {description}
     </div>
   </div>
