@@ -1,10 +1,10 @@
 # The private admin page
 
-This shows your real site with the Fournee settings panel on top. Change the look, see it on any page, and publish it. Visitors see nothing until you publish. Only you can open it.
+This shows your site with the Fournee settings panel on top. Change the look, see it on any page, and publish it. Visitors see nothing until you publish. Only you can open it.
 
 ## What it does
 
-- **Look at any page.** It fetches the live page and adds a button at the top right. Links keep you inside the private copy, Work With Me included.
+- **Look at any page.** It shows the page with a button at the top right. While you practise, that is a copy of the site packed into the admin; once you go live, it is the live page. Links keep you inside the private copy, Work With Me included.
 - **Change the look.** Use the panel, or right-click something on the page to recolour it.
 - **Keep a draft.** Changes are kept as you make them and are there on your next visit. Closing the panel shows the published look; opening it brings the draft back.
 - **Publish.** Saves two files to GitHub in one step: `src/theme/look.json` and `src/theme/look.css`. Nothing else can be written.
@@ -16,11 +16,12 @@ The home page and the other dark pages share one set of colours. Work With Me ha
 
 You need a Cloudflare account that looks after your domain, and this repo on your computer.
 
-1. **Protect the address first.** In Cloudflare, open Zero Trust, then Access, then Applications. Add a self-hosted application for the admin address, with one Allow rule for your own email address. Do this before step 5, so the page is never open.
+1. **Protect the address first.** In Cloudflare, open Zero Trust, then Access, then Applications. Add a self-hosted application for the admin address, with one Allow rule for your own email address. Do this before step 6, so the page is never open.
 2. **Note two values** from that screen: the application's **audience tag** (64 letters and digits) and your **team domain** (it ends in `cloudflareaccess.com`).
-3. **Make a GitHub key.** On GitHub: Settings, Developer settings, Fine-grained tokens. Give it this one repo only, with **Contents: read and write** and **Actions: read**. Nothing else. (Without the second one, publishing works but the panel may not be able to tell you when it is live.) Set an end date and put it in your calendar.
+3. **Make a GitHub key.** On GitHub: Settings, Developer settings, Fine-grained tokens. Give it this one repo only, with **Contents: read and write**. Nothing else. (Only if the repo ever becomes private does it also need **Actions: read**, so the panel can tell you when a publish is live.) Set an end date and put it in your calendar.
 4. **Make the practice branch.** On GitHub, create a branch named `look-practice` from the branch that holds the look files.
-5. **Put it online.** In this folder:
+5. **Build the site.** In the main folder, run `npm install`, then `npm run build`. The result is in `dist`.
+6. **Put it online.** In this folder:
 
    ```
    npm install
@@ -29,19 +30,24 @@ You need a Cloudflare account that looks after your domain, and this repo on you
    npx wrangler secret put ACCESS_AUD
    npx wrangler secret put ALLOWED_EMAIL
    npx wrangler secret put GITHUB_TOKEN
+   npm run pack -- ../dist
    npx wrangler deploy
    ```
 
-   Each `secret put` asks for the value and keeps it in Cloudflare. Never write one in a file here: this repo is public. If Cloudflare asks to create the Worker first, say yes.
-6. **Check it.** Open the address in a private window: you should get a login page. Log in: you should see your home page with the button at the top right.
+   Each `secret put` asks for the value and keeps it in Cloudflare. Never write one in a file here: this repo is public. If Cloudflare asks to create the Worker first, say yes. `npm run pack` packs the built site as the practice copy.
+7. **Check it.** Open the address in a private window: you should get a login page. Log in: you should see your home page with the button at the top right.
 
 If any setting is missing or misspelled, the page refuses everyone and says it is not set up. The Worker's log in Cloudflare names the setting, never its value.
 
 ## Practice first, then go live
 
-Publishing goes to the `look-practice` branch, and the panel says so. The live site does not change.
+Publishing goes to the `look-practice` branch and the pages come from the practice copy. The panel says so. The live site does not change.
 
-To go live, change `GITHUB_BRANCH` in `wrangler.jsonc` to `main` and run `npx wrangler deploy`. From then on, Publish changes the site for everyone, usually within a few minutes. The panel says "publishing", then "live", or that it failed and where.
+The practice copy shows the pages as they were when you ran `npm run pack`. Your published practice looks are painted on top. To see newer pages, build, pack and deploy again.
+
+To go live, first put the new look code on `main`. Then, from that same version of the code, change `GITHUB_BRANCH` in `wrangler.jsonc` to `main` and run `npx wrangler deploy`. The practice copy is then left out. From then on, Publish changes the site for everyone, usually within a few minutes. The panel says "publishing", then "live", or that it failed and where.
+
+**After any change in `src/theme`, deploy the admin again.** It carries its own copy of the code that makes the style sheet, and an old copy would write an old style sheet. If that is forgotten, the site's build stops at "Check the look" and the site stays as it was.
 
 ## When something goes wrong
 
@@ -58,7 +64,7 @@ To go live, change `GITHUB_BRANCH` in `wrangler.jsonc` to `main` and run `npx wr
 - Cloudflare asks for a login, and the Worker then checks that login itself on every request: who signed it, who it is for, when it ends, and whose it is.
 - The style sheet is made inside the Worker from a checked look. It never accepts one from the browser.
 - A publish must come from the admin page itself, and is refused if the look changed in the meantime.
-- It can only show pages of this one site, and tells search engines and browsers to keep nothing.
+- It can only show pages of this one site or its practice copy, always behind the same login, and tells search engines and browsers to keep nothing.
 - The GitHub key stays inside the Worker and is never sent to the page or the log.
 
 ## For whoever changes the code
@@ -66,7 +72,8 @@ To go live, change `GITHUB_BRANCH` in `wrangler.jsonc` to `main` and run `npx wr
 | Command | What it does |
 |---|---|
 | `npm test` | Runs the real Worker on your computer against a pretend GitHub and pretend logins. No network, no real keys |
-| `npm run test:browser` | Uses the panel in a real browser over local copies of Home, a post and Work With Me. Run `npm run build` in the main folder first |
+| `npm run test:browser` | Packs the built site and uses the panel on it in a real browser: Home, a post and Work With Me. Run `npm run build` in the main folder first |
+| `npm run pack -- <built site>` | Packs that build as the practice copy, and stops if it is past Cloudflare's free limits |
 | `npm run check` | Packs the Worker without putting it online |
 
 The look's format and rules are in `docs/look-format.md`. The admin runs the same code as the site: `src/theme/look.mjs`.

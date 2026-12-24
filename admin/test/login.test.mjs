@@ -3,12 +3,12 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { after, before, test } from 'node:test';
 import { SignJWT, exportSPKI } from 'jose';
-import { AUD, EMAIL, ORIGIN, TOKEN, adminDir, fakeLogins, goodSettings, startAdmin, startLook } from './fakes.mjs';
+import { AUD, EMAIL, ORIGIN, TOKEN, adminDir, fakeLogins, goodSettings, packSmallSite, startAdmin, startLook } from './fakes.mjs';
 
 const base = `${'0'.repeat(40)}.${'0'.repeat(40)}`;
 const POST = { method: 'POST', headers: { origin: ORIGIN, 'sec-fetch-site': 'same-origin', 'content-type': 'application/json' } };
 const ROUTES = [
-  ['/'], ['/work-with-me/'], ['/posts/anything/'], ['/favicon.svg'], ['/does-not-exist'], ['/', { method: 'HEAD' }], ['/', { method: 'OPTIONS' }], ['/', { method: 'POST', body: 'x' }],
+  ['/'], ['/work-with-me/'], ['/posts/anything/'], ['/favicon.svg'], ['/does-not-exist'], ['/about/'], ['/about'], ['/fonts/library/inter/a.woff2'], ['/_astro/pic.webp'], ['/_practice/index.html'], ['/_practice/about/index.html'], ['/', { method: 'HEAD' }], ['/', { method: 'OPTIONS' }], ['/', { method: 'POST', body: 'x' }],
   ['/_admin/admin.js'], ['/_admin/admin.css'], ['/_admin/panel/steps.js'], ['/_admin/panel/panel-files.json'], ['/_admin/nothing'], ['/_admin'], ['/_admin/'],
   ['/_admin/api/state'], ['/_admin/api/history'], [`/_admin/api/earlier?commit=${'0'.repeat(40)}`], [`/_admin/api/status?commit=${'0'.repeat(40)}`], ['/_admin/api/nothing'],
   ['/_admin/api/publish', { ...POST, body: { look: startLook, base } }],
@@ -17,10 +17,11 @@ const ROUTES = [
   ['/_admin/api/draft/clear', { ...POST, body: {} }],
 ];
 
-let logins, admin;
+let logins, admin, assets;
 before(async () => {
   logins = await fakeLogins();
-  admin = await startAdmin({ logins, site: () => { throw new Error('the site was fetched for a stranger'); } });
+  assets = await packSmallSite('login');   // the practice files are really there to be refused
+  admin = await startAdmin({ logins, assets, site: () => { throw new Error('the site was fetched for a stranger'); } });
 });
 after(() => admin.stop());
 
@@ -75,6 +76,17 @@ for (const [name, make] of Object.entries(STRANGERS)) {
   });
 }
 
+test('the same strangers are refused every route when the admin shows the live site', async () => {
+  const live = await startAdmin({ logins, assets, settings: { GITHUB_BRANCH: 'main' }, site: () => { throw new Error('the site was fetched for a stranger'); } });
+  try {
+    for (const make of Object.values(STRANGERS)) {
+      const login = await make();
+      for (const [path, options] of ROUTES) assert.equal((await live.ask(path, { ...options, login })).status, 403, path);
+    }
+    assert.ok(live.outgoing.every(({ url }) => url.endsWith('/cdn-cgi/access/certs')));
+  } finally { await live.stop(); }
+});
+
 test('the login only counts in the header Cloudflare sets', async () => {
   const token = await logins.sign();
   for (const headers of [{ cookie: `CF_Authorization=${token}` }, { authorization: `Bearer ${token}` }, { 'cf-access-authenticated-user-email': EMAIL }]) {
@@ -105,7 +117,7 @@ const SPOILED = {
 for (const [name, values] of Object.entries(SPOILED)) {
   test(`with ${name} missing or malformed, every route is refused, even for the owner`, async () => {
     for (const value of values) {
-      const broken = await startAdmin({ logins, settings: { [name]: value } });
+      const broken = await startAdmin({ logins, assets, settings: { [name]: value } });
       try {
         for (const [path, options] of value === undefined ? ROUTES : ROUTES.slice(-4)) {
           const response = await broken.ask(path, options);
@@ -135,6 +147,7 @@ test('the committed config: no second address, no private values, not aimed at t
   assert.equal(config.workers_dev, false);
   assert.equal(config.preview_urls, false);
   assert.equal(config.assets.run_worker_first, true);
+  assert.match(config.build.command, /--deploy$/);
   assert.notEqual(config.vars.GITHUB_BRANCH, 'main');
   assert.equal(config.observability.logs.invocation_logs, false);
   assert.equal(config.observability.traces.enabled, false);

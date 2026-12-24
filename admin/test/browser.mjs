@@ -1,39 +1,26 @@
-// Opens the admin in a real browser over local copies of Home, a post and Work With Me, and uses it.
+// Opens the admin in a real browser over a packed build of the site, and uses it on Home, a post and Work With Me.
 //   node test/browser.mjs [folder of a built site]     pictures go to .build/
 import assert from 'node:assert/strict';
 import { existsSync, mkdirSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { join, resolve } from 'node:path';
-import { Response } from 'miniflare';
 import { chromium } from 'playwright-core';
 import { lookCss, serializeLook } from '../../src/theme/look.mjs';
-import { CSS, LOOK, adminDir, fakeLogins, folderSite, startAdmin, startLook } from './fakes.mjs';
+import { gather } from '../scripts/assets.mjs';
+import { CSS, LOOK, adminDir, fakeLogins, startAdmin, startLook } from './fakes.mjs';
 
 const dist = resolve(process.argv[2] ?? join(adminDir, '../dist'));
 if (!existsSync(join(dist, 'index.html'))) throw new Error(`No built site in ${dist}. Run "npm run build" in the site folder first.`);
 const shots = join(adminDir, '.build');
 mkdirSync(shots, { recursive: true });
 
-const built = folderSite(dist), shared = folderSite(join(adminDir, '../public'));
-const unconverted = new Set();
-async function site(request) {
-  let response = await built(request);
-  if (response.status === 404) response = await shared(request);   // fonts added since that build
-  if (!response.headers.get('content-type').startsWith('text/html') || response.status !== 200) return response;
-  const html = await response.text();
-  if (/<html[^>]*data-theme/.test(html)) return new Response(html, response);
-  // A page that does not paint from roles yet: give this copy the least that lets a look show on it.
-  const { pathname } = new URL(request.url);
-  unconverted.add(pathname);
-  const mode = pathname.startsWith('/work-with-me') ? 'light' : 'dark';
-  return new Response(html.replace(/<html/, `<html data-theme="${mode}"`).replace(/([;{])color:#000\b/g, '$1color:var(--fr-text)').replace('</head>', `<style>${lookCss(startLook)}
-    body { background: var(--fr-bg) !important; color: var(--fr-text) !important }
-    body *:not(.la-root, .la-root *, [data-fournee-panel], [data-fournee-panel] *) { color: inherit } p a { color: var(--fr-accent-text) !important }</style></head>`), { headers: { 'content-type': 'text/html' } });
-}
+// The Worker's own files with this build packed in as the practice copy, exactly as for a deploy.
+const assets = join(shots, 'browser-assets');
+await gather({ out: assets, site: dist, branch: 'look-practice' });
 
 const port = await new Promise((done) => { const s = createServer().listen(0, '127.0.0.1', () => { const { port: p } = s.address(); s.close(() => done(p)); }); });
 const logins = await fakeLogins();
-const admin = await startAdmin({ logins, site, port, settings: { ADMIN_HOST: `127.0.0.1:${port}` } });
+const admin = await startAdmin({ logins, assets, port, settings: { ADMIN_HOST: `127.0.0.1:${port}` } });
 const origin = `http://127.0.0.1:${port}`;
 const browser = await chromium.launch({ headless: true });
 const problems = [];
@@ -84,6 +71,7 @@ async function recolour(page, selector, name, colour) {
   await field.fill(colour);
   await field.press('Enter');
   await page.waitForFunction(([n, c]) => getComputedStyle(document.documentElement).getPropertyValue(`--fr-${n}`).trim().toUpperCase() === c, [name, colour]);
+  await page.mouse.move(2, 500);   // off any hover colour
   const shown = await page.evaluate(() => { const el = document.querySelector('[data-test-spot]'); return new Promise((r) => setTimeout(() => r(getComputedStyle(el).color), 400)); });
   const [r, g, b] = colour.slice(1).match(/../g).map((h) => parseInt(h, 16));
   assert.equal(shown, `rgb(${r}, ${g}, ${b})`, 'the thing on the page did not change colour');
@@ -92,7 +80,7 @@ async function recolour(page, selector, name, colour) {
 
 const PAGES = [
   { name: 'home', path: '/', mode: 'dark', colour: '#FFC0DD', role: 'text', on: 'h1, h2, h3, p, a, span' },
-  { name: 'post', path: '/thinking/2026-12-21-a-take-apart-brain-from-my-own-mri/', mode: 'dark', colour: '#FFB000', role: 'accent-text', on: 'main a, p a, a' },
+  { name: 'post', path: '/thinking/2026-12-21-a-take-apart-brain-from-my-own-mri/', mode: 'dark', colour: '#FFB000', role: 'muted', on: 'time, p, span, a, div, li' },
   { name: 'work-with-me', path: '/work-with-me/', mode: 'light', colour: '#7A0040', role: 'text', on: 'p, h1, h2, h3, a, div, span' },
 ];
 
@@ -105,6 +93,16 @@ try {
     const draftBefore = await role(page, wears);
     if (!(await page.locator('.la-drawer').isVisible())) await page.click('.la-open');
     await ready(page);
+    assert.match(await page.locator('[data-where]').textContent(), /This is the practice copy, not the live site/);
+    const loaded = await page.evaluate(async () => {
+      await document.fonts.ready;
+      const pictures = [...document.images].filter((p) => p.getAttribute('src'));
+      for (const p of pictures) p.loading = 'eager';
+      await Promise.all(pictures.map((p) => p.complete || new Promise((r) => { p.onload = p.onerror = r; })));
+      return { pictures: pictures.length, broken: pictures.filter((p) => !p.naturalWidth).map((p) => p.src), fonts: [...document.fonts].filter((f) => f.status === 'loaded').length, bad: [...document.fonts].filter((f) => f.status === 'error').length };
+    });
+    assert.deepEqual([loaded.broken, loaded.bad], [[], 0]);
+    assert.ok(loaded.fonts > 0 && (name === 'work-with-me' || loaded.pictures > 0), JSON.stringify(loaded));
     await page.screenshot({ path: join(shots, `${name}-open.png`) });
     await recolour(page, on, wears, colour);
     await said(page, 'Draft kept');
@@ -127,7 +125,7 @@ try {
   await again.page.click('.la-open');
   await said(again.page, 'draft is back');
   assert.equal(await role(again.page, 'text'), PAGES[0].colour);
-  assert.equal(await role(again.page, 'accent-text'), PAGES[1].colour);
+  assert.equal(await role(again.page, 'muted'), PAGES[1].colour);
   console.log('ok  the draft survives a new visit');
 
   // The drawer stays open while walking around the copy.
@@ -151,7 +149,7 @@ try {
   await said(again.page, 'practice branch');
   const saved = JSON.parse(admin.github.filesAt(admin.github.head())[LOOK]);
   assert.equal(saved.modes.dark.colors.text, PAGES[0].colour);
-  assert.equal(saved.modes.dark.colors['accent-text'], PAGES[1].colour);
+  assert.equal(saved.modes.dark.colors.muted, PAGES[1].colour);
   assert.equal(saved.modes.light.colors.text, PAGES[2].colour);
   assert.deepEqual(saved.modes.dark.overrides, { 'text-secondary': PIN });
   await again.page.screenshot({ path: join(shots, 'published.png') });
@@ -214,10 +212,10 @@ try {
   assert.equal(admin.github.head(), head);
   console.log('ok  a stale page is refused, and says so');
 
-  problems.splice(0, problems.length, ...problems.filter((p) => !/status of 409/.test(p) && !(unconverted.size && /fonts\.googleapis\.com/.test(p))));
+  problems.splice(0, problems.length, ...problems.filter((p) => !/status of 409/.test(p)));
   assert.deepEqual(problems, []);
+  assert.ok(!admin.outgoing.some(({ url }) => new URL(url).host.endsWith('ezrashively.com')), 'the live site was fetched');
   console.log('ok  no console errors, nothing blocked, nothing asked of another address');
-  if (unconverted.size) console.log(`note: not painting from roles yet, so the copy was helped along: ${[...unconverted].join(' ')}`);
 } catch (error) {
   for (const context of browser.contexts()) for (const page of context.pages()) await page.screenshot({ path: join(shots, 'failed.png') }).catch(() => {});
   console.error(error);

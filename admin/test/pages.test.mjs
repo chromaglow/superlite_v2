@@ -16,6 +16,7 @@ const page = `<!DOCTYPE html><script type="module">let own = 1</script><html dat
 let admin, seen;
 before(async () => {
   admin = await startAdmin({
+    settings: { GITHUB_BRANCH: 'main' },
     site(request) {
       seen = { url: request.url, headers: Object.fromEntries(request.headers), method: request.method };
       const { pathname } = new URL(request.url);

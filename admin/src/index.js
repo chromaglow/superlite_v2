@@ -33,7 +33,7 @@ export default {
           : send(error.message, { status: error.status });
       }
       log('crashed', { name: error?.name, at: String(error?.stack ?? '').split('\n')[1]?.trim() });
-      return send('Something went wrong. Nothing was published.', { status: 500 });
+      return send('Something went wrong. Reload the page to see which look is published.', { status: 500 });
     }
   },
 };
@@ -69,7 +69,8 @@ const API = {
   'POST /_admin/api/publish': async ({ request, env, settings }) => {
     const body = await readChange(request, settings, ['look', 'base']);
     const result = await publishLook(new GitHub(settings), body);
-    await draftStore(env).clear();
+    // The look is saved by now: a draft that lingers is no reason to say it was not.
+    await draftStore(env).clear().catch(() => log('draft-not-cleared'));
     return json(result);
   },
 
@@ -87,7 +88,7 @@ const API = {
 async function route(request, env, settings) {
   const url = new URL(request.url);
   if (url.pathname.startsWith('/cdn-cgi/')) throw new Refusal(404, 'not-found', 'There is nothing here.');
-  if (!/^\/+_admin(\/|$)/i.test(decodePath(url.pathname))) return sitePage(request);
+  if (!/^\/+_admin(\/|$)/i.test(decodePath(url.pathname))) return sitePage(request, settings, env.ASSETS);
 
   const handler = Object.hasOwn(API, `${request.method} ${url.pathname}`) ? API[`${request.method} ${url.pathname}`] : null;
   if (handler) return handler({ request, env, settings, url });

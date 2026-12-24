@@ -1,6 +1,7 @@
 // Publish, conflicts, undo and the draft, against the fake GitHub.
 import assert from 'node:assert/strict';
 import { afterEach, beforeEach, test } from 'node:test';
+import { Response } from 'miniflare';
 import { lookCss, serializeLook } from '../../src/theme/look.mjs';
 import { BRANCH, CSS, LOOK, ORIGIN, REPO, TOKEN, loudLook, lookWith, startAdmin, startLook } from './fakes.mjs';
 
@@ -298,6 +299,42 @@ test('on the live branch it says publishing, then live, or failed and where', as
     live.github.runs.set(commit, { status: 'completed', conclusion: 'cancelled' });
     assert.equal((await status()).state, 'failed');
   } finally { await live.stop(); }
+});
+
+test('once the look is saved, nothing that goes wrong afterwards says it was not', async () => {
+  // GitHub breaks down right after the branch moved.
+  let { base } = await state();
+  let moved = false;
+  github.beforeMove = () => { moved = true; };
+  github.fail = (method) => (moved && method === 'GET' ? 500 : 0);
+  let response = await admin.change('publish', { look: loudLook, base });
+  assert.equal(response.status, 200);
+  const saved = await response.json();
+  assert.equal(saved.commit, github.head());
+  github.fail = null;
+  assert.equal(saved.base, (await state()).base, 'the next publish would be called stale');
+
+  // GitHub moves the branch but answers with an error.
+  ({ base } = saved);
+  moved = false;
+  const handle = github.handle.bind(github);
+  github.handle = async (request) => {
+    const patch = request.method === 'PATCH';
+    const answer = await handle(request);
+    return patch ? new Response('{}', { status: 502 }) : answer;
+  };
+  response = await admin.change('publish', { look: lookWith('#FF8800'), base });
+  assert.equal(response.status, 200);
+  assert.equal((await response.json()).commit, github.head());
+
+  // The same, and then it cannot be asked either: say that it is not known.
+  base = (await state()).base;
+  moved = false;
+  github.fail = (method) => (moved && method === 'GET' ? 500 : 0);
+  response = await admin.change('publish', { look: lookWith('#00FF88'), base });
+  const body = await response.json();
+  assert.deepEqual([response.status, body.error], [502, 'unsure']);
+  assert.match(body.message, /may or may not be published/);
 });
 
 test('a published look is not called a failure because the key may not read the build', async () => {

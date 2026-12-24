@@ -10,7 +10,7 @@
   "preview_urls": false,
   "routes": [{ "pattern": "admin.ezrashively.com", "custom_domain": true }],
 
-  "build": { "command": "node scripts/assets.mjs" },
+  "build": { "command": "node scripts/assets.mjs --deploy" },
 
   // The Worker runs first for every request, so its login check covers these files too.
   "assets": {

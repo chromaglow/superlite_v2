@@ -49,7 +49,7 @@ async function start() {
     return;
   }
   drawer.where.textContent = state.practice
-    ? `Practice: Publish saves to the branch “${state.branch}”. The live site does not change.`
+    ? `This is the practice copy, not the live site. Publish saves to the branch “${state.branch}”; visitors see no change.`
     : 'Publish changes the live site.';
   paint(state.look);
   if (sessionStorage.getItem(OPEN_KEY) && !drawer.isOpen()) drawer.open({ focus: false });

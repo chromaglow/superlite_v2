@@ -1,16 +1,31 @@
-// The private copy of the real site: fetches a page of ezrashively.com and adds the panel to it.
-import { SITE_ORIGIN } from './config.js';
+// The private copy of the site: takes a page of ezrashively.com, or of the practice copy, and adds the panel to it.
+import { LIVE_BRANCH, SITE_ORIGIN } from './config.js';
+import { practiceFile } from './practice.js';
 import { Refusal, send } from './respond.js';
 
 const SITE_HOSTS = new Set([new URL(SITE_ORIGIN).host, `www.${new URL(SITE_ORIGIN).host}`]);
 const LINKS = ['href', 'src', 'poster', 'data', 'action'];
 
-export async function sitePage(request) {
+export async function sitePage(request, settings, assets) {
   if (request.method !== 'GET' && request.method !== 'HEAD') throw new Refusal(405, 'read-only', 'This page can only be looked at.');
   // Joined as text, not resolved: resolving "//other.example/" would leave the site.
   const target = new URL(SITE_ORIGIN + new URL(request.url).pathname);
   if (target.origin !== SITE_ORIGIN) throw new Refusal(400, 'not-the-site', 'That is not a page of the site.');
 
+  const { status = 200, type = 'application/octet-stream', body, location } = settings.GITHUB_BRANCH === LIVE_BRANCH
+    ? await liveFile(target)
+    : await practiceFile(target.pathname, request.method, assets);
+  if (location) return send(null, { status: 302, headers: { location } });
+
+  const shown = request.method === 'HEAD' ? null : body;
+  if (!/^text\/html\b/i.test(type)) return send(shown, { status, type });
+
+  const nonce = crypto.randomUUID();
+  const page = send(shown, { status, type: 'text/html; charset=utf-8', csp: pageRules(new URL(request.url).origin, nonce) });
+  return shown ? addPanel(page, target, nonce) : page;
+}
+
+async function liveFile(target) {
   let upstream;
   try {
     // Nothing of the visitor's request is passed on: no login token, no cookie, no query.
@@ -23,16 +38,10 @@ export async function sitePage(request) {
     await upstream.body?.cancel();
     const inside = insidePath(upstream.headers.get('location'), target);
     if (!inside) throw new Refusal(502, 'leaves-the-site', 'That address leads away from the site, so the admin does not follow it.');
-    return send(null, { status: 302, headers: { location: inside } });
+    return { location: inside };
   }
 
-  const type = upstream.headers.get('content-type') ?? 'application/octet-stream';
-  const body = request.method === 'HEAD' ? null : upstream.body;
-  if (!/^text\/html\b/i.test(type)) return send(body, { status: upstream.status, type });
-
-  const nonce = crypto.randomUUID();
-  const page = send(body, { status: upstream.status, type: 'text/html; charset=utf-8', csp: pageRules(new URL(request.url).origin, nonce) });
-  return body ? addPanel(page, target, nonce) : page;
+  return { status: upstream.status, type: upstream.headers.get('content-type') ?? undefined, body: upstream.body };
 }
 
 // Only scripts that were in the page when it arrived, and the panel's own files, may run.

@@ -1,12 +1,13 @@
 // Stand-ins for everything the Worker talks to. The Worker itself is the real one, run in Cloudflare's own
 // local runtime; each request it sends out is answered here, so nothing reaches the network.
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
-import { dirname, extname, join, normalize } from 'node:path';
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
 import { SignJWT, exportJWK, generateKeyPair } from 'jose';
 import { Miniflare, Response, convertV4MiniflareOptions } from 'miniflare';
+import { gather } from '../scripts/assets.mjs';
 import { lookCss, serializeLook } from '../../src/theme/look.mjs';
 
 export const adminDir = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -154,19 +155,30 @@ export async function fakeLogins() {
   return { jwks, sign, forgedKey: forged.privateKey, realPublic: real.publicKey };
 }
 
-const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.jpg': 'image/jpeg', '.gif': 'image/gif', '.woff2': 'font/woff2', '.pdf': 'application/pdf' };
+/** Writes a folder of files, and says where it is. */
+export function writeSite(name, files) {
+  const folder = join(adminDir, '.build', name);
+  rmSync(folder, { recursive: true, force: true });
+  for (const [path, content] of Object.entries(files)) {
+    mkdirSync(dirname(join(folder, path)), { recursive: true });
+    writeFileSync(join(folder, path), content);
+  }
+  return folder;
+}
 
-/** Serves a built copy of the site, the way GitHub Pages does. */
-export function folderSite(folder) {
-  return (request) => {
-    const path = normalize(decodeURIComponent(new URL(request.url).pathname));
-    for (const file of extname(path) ? [path] : [join(path, 'index.html')]) {
-      try {
-        return new Response(readFileSync(join(folder, file)), { headers: { 'content-type': TYPES[extname(file)] ?? 'application/octet-stream' } });
-      } catch { /* not there */ }
-    }
-    return new Response('<!doctype html><html><head><title>404</title></head><body>Not found</body></html>', { status: 404, headers: { 'content-type': 'text/html' } });
-  };
+export const smallSite = {
+  'index.html': '<!doctype html><html data-theme="dark"><head><title>Practice home</title></head><body><a id="abs" href="https://ezrashively.com/about/">a</a></body></html>',
+  'about/index.html': '<!doctype html><html><head></head><body>Practice about</body></html>',
+  'fonts/library/inter/a.woff2': 'font', '_astro/pic.webp': 'picture', '_astro/page.js': 'let a', 'with space/é.webp': 'odd name',
+  'CNAME': 'ezrashively.com', '.nojekyll': '', '.secret/index.html': 'hidden',
+};
+
+/** The Worker's own files with a small practice copy packed in. */
+export async function packSmallSite(name) {
+  const out = join(adminDir, '.build', `${name}-assets`);
+  rmSync(out, { recursive: true, force: true });
+  await gather({ out, site: writeSite(`${name}-site`, smallSite), branch: BRANCH });
+  return out;
 }
 
 const bundle = build({
@@ -178,7 +190,7 @@ export const goodSettings = {
   GITHUB_TOKEN: TOKEN, GITHUB_REPO: REPO, GITHUB_BRANCH: BRANCH,
 };
 
-export async function startAdmin({ settings = {}, site, logins, port, github = new FakeGitHub() } = {}) {
+export async function startAdmin({ settings = {}, site, assets = join(adminDir, 'assets'), logins, port, github = new FakeGitHub() } = {}) {
   logins ??= await fakeLogins();
   const bindings = { ...goodSettings, ...settings };
   for (const name of Object.keys(bindings)) if (bindings[name] === undefined) delete bindings[name];
@@ -191,7 +203,7 @@ export async function startAdmin({ settings = {}, site, logins, port, github = n
     bindings,
     durableObjects: { DRAFTS: { className: 'Drafts', useSQLite: true } },
     assets: {
-      directory: join(adminDir, 'assets'), binding: 'ASSETS',
+      directory: assets, binding: 'ASSETS',
       routerConfig: { invoke_user_worker_ahead_of_assets: true, has_user_worker: true },
       assetConfig: { html_handling: 'none', not_found_handling: 'none' },
     },

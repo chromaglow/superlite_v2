@@ -25,6 +25,9 @@ jobs:
       - name: Install Dependencies
         run: npm install
 
+      - name: Check the look
+        run: npm run look:check
+
       - name: Build Site
         run: npm run build
 

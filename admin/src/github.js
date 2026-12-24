@@ -84,10 +84,18 @@ export class GitHub {
     });
     const id = commitId(commit.data?.sha);
     // force:false makes GitHub itself refuse if anyone else committed since `head` was read.
-    const moved = await this.call('move the branch', `/git/refs/heads/${this.branch.split('/').map(encodeURIComponent).join('/')}`, {
-      method: 'PATCH', body: { sha: id, force: false }, allow: [409, 422],
-    });
-    return moved.data ? id : null;
+    try {
+      const moved = await this.call('move the branch', `/git/refs/heads/${this.branch.split('/').map(encodeURIComponent).join('/')}`, {
+        method: 'PATCH', body: { sha: id, force: false }, allow: [409, 422],
+      });
+      return moved.data ? id : null;
+    } catch (error) {
+      // An error here can still mean the branch moved, so look before saying anything.
+      const now = await this.head().catch(() => null);
+      if (now === id) return id;
+      if (now === head) throw error;
+      throw new Refusal(502, 'unsure', 'GitHub stopped answering while the look was being saved, so it may or may not be published. Reload the page to see.');
+    }
   }
 
   async history() {

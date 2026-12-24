@@ -56,14 +56,22 @@ async function commit(github, made, base, message) {
     const id = await github.commitLook(head, made, message);
     if (id) {
       log('published', { commit: id });
-      return { commit: id, ...(await publishedBase(github, id)) };
+      return { commit: id, base: await baseOf(made) };
     }
     // Someone committed something else in between. Look again: if the look itself is untouched, go on.
   }
   throw new Refusal(409, 'busy', 'The project is being changed by something else right now. Nothing was published. Try again in a minute.');
 }
 
-const publishedBase = async (github, id) => ({ base: (await github.lookAt(id)).base });
+/** The base GitHub will report for this look. Worked out here, so that nothing can fail once the look is saved. */
+async function baseOf({ json, css }) {
+  const ids = await Promise.all([json, css].map(async (text) => {
+    const body = new TextEncoder().encode(text);
+    const hash = await crypto.subtle.digest('SHA-1', await new Blob([`blob ${body.length}\0`, body]).arrayBuffer());
+    return [...new Uint8Array(hash)].map((byte) => byte.toString(16).padStart(2, '0')).join('');
+  }));
+  return ids.join('.');
+}
 
 /** @returns {{ state: 'practice'|'publishing'|'live'|'failed'|'unknown', message: string, link?: string }} */
 export async function publishStatus(github, id) {
