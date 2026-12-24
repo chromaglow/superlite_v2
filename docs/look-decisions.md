@@ -12,7 +12,7 @@ Made without stopping to ask, as the brief wanted. December 23, 2026. Each can b
 - **Post text and links stay white,** as they render today. The accent blue is in the recipe but paints nothing yet.
 - **Logos never follow the look.** The Army of Me logo on About switches to its all-red version on a light background.
 - **Work With Me keeps the system font** while the site is in Inter. Pick any other font and it follows.
-- **All of Fournee's fonts ship with the site** (6.4 MB), so any of them can be published. Visitors download only the ones in use.
+- **All of Fournee's fonts ship with the site** (about 6 MB), so any of them can be published. Visitors download only the ones in use.
 - **Words wait a moment for the right font** instead of flashing in a stand-in.
 - **Old faults were kept** so the look matches: the Pugs "Call or Text" words are white on white, and the About phone box does not copy.
 

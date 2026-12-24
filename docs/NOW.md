@@ -1,6 +1,6 @@
 # Now
 
-Last updated 2026-12-23. Read this first, then `CLAUDE.md`.
+Last updated 2026-12-23. Read this first, then `CLAUDE.md`. Why things are the way they are: `docs/look-decisions.md`.
 
 ## Where things stand
 
@@ -12,7 +12,7 @@ Last updated 2026-12-23. Read this first, then `CLAUDE.md`.
 
 ## Next, in order
 
-1. Owner puts the admin online (the script in the resume project's `_for-ezra` folder), or says yes to the deploy.
+1. Owner puts the admin online (`03-put-admin-online.cmd` in the resume project's `_for-ezra` folder), or says yes to the deploy.
 2. Check from outside the owner's computer that the address asks for a login.
 3. Owner signs in and tries the panel. Publishing goes to `look-practice`, not the live site.
 4. Owner looks at the side by side: `scripts/look-check/reports/side-by-side/index.html`.
