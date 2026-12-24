@@ -240,7 +240,7 @@ function shareOfText(gray, ground, text) {
 const solidQuiet = ([, role, percent, other]) => (other ? `color-mix(in srgb, var(--fr-${role}) ${percent}%, var(--fr-${other}))` : `var(--fr-${role})`);
 
 /* Browsers draw letters in a see-through white heavier than the same letters in a solid gray. The site's quiet text has
-   always been see-through, so it is painted that way wherever that gives the look's gray exactly, and solid elsewhere.
+   always been see-through, so it is painted that way wherever that gives the look's gray, to within a level, and solid elsewhere.
    A gradient ground has no one colour to work from, so text on it is solid. */
 function quietText(colours, fills = {}) {
   return Object.fromEntries(Object.entries(QUIET).map(([name, mix]) => {

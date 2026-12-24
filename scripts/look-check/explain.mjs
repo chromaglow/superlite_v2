@@ -51,6 +51,7 @@ async function explain(folder) {
   console.log(`The check says: ${line}`);
   console.log(`${elements} differences in wording, colour, position or type.`);
   console.log(`${fits + other} pixels differ, by up to ${most} levels: ${fits} explained (two see-through letters touching), ${other} not.`);
+  console.log("Explained means touching letters can make that change. It is not proof for each pixel.");
   for (const text of unexplained.slice(0, 40)) console.log(`  not explained: ${text}`);
   if (unexplained.length > 40) console.log(`  and ${unexplained.length - 40} more`);
 }
