@@ -5,10 +5,11 @@
 //   node scripts/assets.mjs                    refreshes _admin and leaves a packed practice copy as it is
 //   node scripts/assets.mjs <built site>       also packs that folder as the practice copy
 //   node scripts/assets.mjs --deploy           what wrangler runs: stops if a practice copy is needed and missing
-import { cpSync, copyFileSync, existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { cpSync, existsSync, lstatSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { build } from 'esbuild';
+import { lookCss } from '../../src/theme/look.mjs';
 
 const admin = join(dirname(fileURLToPath(import.meta.url)), '..');
 const panel = join(admin, '../src/theme/panel');
@@ -24,7 +25,7 @@ export async function gather({ out = join(admin, 'assets'), site, branch = confi
   rmSync(own, { recursive: true, force: true });
   mkdirSync(own, { recursive: true });
   cpSync(panel, join(own, 'panel'), { recursive: true });
-  copyFileSync(join(admin, 'client/admin.css'), join(own, 'admin.css'));
+  writeFileSync(join(own, 'admin.css'), `${readFileSync(join(admin, 'client/admin.css'), 'utf8')}\n${panelColours()}`);
   await build({
     entryPoints: [join(admin, 'client/admin.js')],
     outfile: join(own, 'admin.js'),
@@ -44,6 +45,23 @@ export async function gather({ out = join(admin, 'assets'), site, branch = confi
   const files = filesIn(out);
   check(files, out, limits);
   return { files: files.length, practice: existsSync(practice) };
+}
+
+/* The panel's controls wear one fixed look (client/panel-look.json), whatever is being tried on the page: a draft nobody
+   can read must not take away the controls that put it right. The few places in the panel that show the draft get it back. */
+const SHOWS_THE_DRAFT = '.fd-pal__preview, .mise-cmpx, .mise-spec__sample, .mise-pass__sample, .mise-pointmenu__sw';
+
+export function panelColours() {
+  const css = lookCss(JSON.parse(readFileSync(join(admin, 'client/panel-look.json'), 'utf8')));
+  const own = /\[data-theme="dark"\] \{\n([^}]*)\}/.exec(css)[1].match(/--fr-[a-z0-9-]+: [^;]+;/g);
+  const roles = own.map((line) => line.slice(5, line.indexOf(':')));
+  // A look can also give a colour a gradient, under the same name with "-fill". The controls have none.
+  const names = [...roles, ...roles.map((role) => `${role}-fill`)];
+  return [
+    `:root { ${names.map((name) => `--page-${name}: var(--fr-${name});`).join(' ')} }`,
+    `[data-fournee-panel] { ${own.join(' ')} ${roles.map((role) => `--fr-${role}-fill: none;`).join(' ')} }`,
+    `:is(${SHOWS_THE_DRAFT}) { ${names.map((name) => `--fr-${name}: var(--page-${name});`).join(' ')} color: var(--fr-text); }`,
+  ].join('\n') + '\n';
 }
 
 function filesIn(folder) {

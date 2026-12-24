@@ -309,6 +309,40 @@ try {
   }
   console.log('ok  the logo on About switches with the background, without a reload');
 
+  // A look nobody could read, on the page being changed: the panel keeps its own colours, and what shows the draft shows it.
+  await again.page.goto(`${origin}/work-with-me/`);
+  await ready(again.page);
+  const wears = (selector, property) => again.page.evaluate(([s, p]) => getComputedStyle(document.querySelector(s))[p], [selector, property]);
+  const controls = [['.la-drawer', 'backgroundColor'], ['.la-drawer', 'color'], ['[data-hex="bg"]', 'backgroundColor'], ['[data-hex="bg"]', 'color'], ['.la-status', 'color']];
+  const look = () => Promise.all(controls.map(([s, p]) => wears(s, p)));
+  const calm = await look();
+  for (const [name, colour] of [['bg', '#6D6D6D'], ['text', '#B40404']]) {
+    await again.page.locator(`[data-hex="${name}"]`).fill(colour);
+    await again.page.locator(`[data-hex="${name}"]`).press('Enter');
+  }
+  await again.page.waitForFunction(() => getComputedStyle(document.documentElement).getPropertyValue('--fr-text').trim().toUpperCase() === '#B40404');
+  assert.deepEqual(await look(), calm, 'the panel took on the draft');
+  const shows = await again.page.evaluate(() => ['fd-pal__preview', 'mise-pointmenu__sw'].map((name) => {
+    const box = Object.assign(document.createElement('div'), { className: name });
+    document.querySelector('.la-body').append(box);
+    const style = getComputedStyle(box), seen = [style.getPropertyValue('--fr-bg').trim().toUpperCase(), style.color];
+    box.remove();
+    return seen;
+  }));
+  assert.deepEqual(shows, [['#6D6D6D', 'rgb(180, 4, 4)'], ['#6D6D6D', 'rgb(180, 4, 4)']]);
+  const spot = await again.page.evaluate(() => { const r = document.querySelector('main p, p').getBoundingClientRect(); return [20, Math.min(innerHeight - 40, Math.max(r.top, 600))]; });
+  await again.page.mouse.click(...spot, { button: 'right' });
+  const pop = again.page.locator('[data-fr-picker]');
+  await pop.or(again.page.locator('[data-pointrole="bg"]')).first().waitFor();
+  if (!await pop.count()) await again.page.locator('[data-pointrole="bg"]').click();
+  await pop.waitFor();
+  assert.deepEqual([await wears('.fr-pick', 'backgroundColor') === 'rgb(109, 109, 109)', await wears('.fr-pick__title', 'color') === 'rgb(180, 4, 4)'], [false, false]);
+  const { height } = await pop.boundingBox();
+  assert.ok(height < 420, `the colour picker is ${height} pixels tall`);
+  await again.page.screenshot({ path: join(shots, 'unreadable-draft.png') });
+  await again.page.keyboard.press('Escape');
+  console.log('ok  the panel stays readable while the page wears a look nobody can read');
+
   problems.splice(0, problems.length, ...problems.filter((p) => !/status of (409|502)|ERR_FAILED/.test(p)));
   assert.deepEqual(problems, []);
   assert.ok(!admin.outgoing.some(({ url }) => new URL(url).host.endsWith('ezrashively.com')), 'the live site was fetched');

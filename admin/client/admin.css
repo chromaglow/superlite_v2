@@ -1,4 +1,5 @@
-/* The admin's own button and drawer. Colours are Frosting roles, type is Fontdant variables; nothing under 12px. */
+/* The admin's own button and drawer. Colours are Frosting roles, type is Fontdant variables; nothing under 12px.
+   Inside the panel the roles hold fixed colours, not the draft's: see panelColours in scripts/assets.mjs. */
 .la-root { font-family: var(--fd-face-text); color: var(--fr-text); }
 /* The site gives every element its own colour (a bare `*` rule). Inside the panel, words take the colour of what they sit on. */
 :where(.la-root, [data-fournee-panel]) :where(*) { color: inherit; }
@@ -43,3 +44,6 @@
   background: linear-gradient(to right, transparent 0.1875rem, var(--fr-border) 0.1875rem, var(--fr-border) 0.3125rem, transparent 0.3125rem); }
 .la-edge:hover, .la-edge:focus-visible, .la-drawer[data-dragging] .la-edge { outline: none;
   background: linear-gradient(to right, transparent 0.125rem, var(--fr-accent) 0.125rem, var(--fr-accent) 0.375rem, transparent 0.375rem); }
+
+/* A colour that fails many checks lists them all; keep the picker's own controls in view. */
+.fr-pick__status { max-height: 7.5rem; overflow-y: auto; }

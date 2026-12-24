@@ -6,6 +6,7 @@ This shows your site with the Fournee settings panel on top. Change the look, se
 
 - **Look at any page.** It shows the page with a button at the top right. While you practise, that is a copy of the site packed into the admin; once you go live, it is the live page. Links keep you inside the private copy, Work With Me included.
 - **Change the look.** Use the panel, or right-click something on the page to recolour it.
+- **The panel keeps its own colours.** They do not follow the look you are trying, so you can always read the controls. Swatches and previews do follow it. The colours are in `client/panel-look.json`.
 - **Keep a draft.** Changes are kept as you make them and are there on your next visit. Closing the panel shows the published look; opening it brings the draft back.
 - **Publish.** Saves two files to GitHub in one step: `src/theme/look.json` and `src/theme/look.css`. Nothing else can be written.
 - **Go back.** "Earlier looks" lists every published look by date. See one on the page first, then publish it again.
