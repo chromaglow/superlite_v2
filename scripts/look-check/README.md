@@ -82,3 +82,26 @@ change when opacity becomes a real colour, so they do not fail the check.
 - Other browsers, and printing.
 
 Tests for the comparison rules: `npm test` in this folder.
+
+## The owner's side by side
+
+Takes two builds: today's site and the new one. Makes a page with Home, About, one post and Work With Me (computer and
+phone), a close-up of the gray header words, and the loud test look. Run it again whenever the new build changes.
+
+```
+node scripts/look-check/side-by-side.mjs --old <today's dist> --new <new dist>
+```
+
+Open `scripts/look-check/reports/side-by-side/index.html`. `--post <folder name>` picks another post (the default is the
+last one, by name, that both builds have). `--out <folder>` changes where it goes.
+
+## The loud test look
+
+Lists every colour and font that stays the same when the loud test look is put on a build. About two minutes in all;
+`--part 1/3`, `2/3`, `3/3` splits it.
+
+```
+node scripts/look-check/loud-scan.mjs --dist <built site folder>
+```
+
+`reports/` is not in git.
