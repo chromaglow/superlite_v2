@@ -7,8 +7,8 @@ Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the w
 - The rebuilt site is **live** since 2026-12-24 (`30403cd` on `main`): colour and type come from one saved look (Fournee), with the approved post fixes and picture descriptions. Every live page and file was compared with a build of the same commit: identical.
 - The admin page is online behind its login. Its panel, a publish and an undo were tried on the real address, on the practice branch.
 - The admin publishes to `main`, the live site. The owner has published a look there and gone back to the starting one; the live site was checked after both.
-- The admin online now is the one from `ca1187c`: it names a draft's changes to pages out of sight, and asks before publishing them.
-- Fournée 1.9.0 is on `main`. Public pages are the same as before it. The admin gets it when the owner next runs the update script; its panel then has "build a look from a picture". The "web address" box is switched off there, because the admin page may only talk to itself.
+- The admin online now is the one from `42bc53d` (Fournée 1.9.0), checked on the real address. It names a draft's changes to pages out of sight, and asks before publishing them.
+- Fournée 1.9.0 is on `main`. Public pages are the same as before it. The admin panel has "build a look from a picture". The "web address" box is switched off there, because the admin page may only talk to itself.
 - The site before the rebuild is `e5a2b8b`.
 
 ## Next, in order
