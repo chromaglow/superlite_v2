@@ -1,6 +1,6 @@
 // Runs on every page of the private copy: the toast button, the drawer with Fournée's panel, the draft,
-// Publish and the earlier looks. It paints with the same code the site is built with, so the preview is
-// what gets published.
+// Publish and the earlier looks. It paints with the same code the site is built with, so the colours and type are
+// what gets published. Only quiet text differs while the panel is open: same shade, slightly thinner letters.
 import { htmlAttrs, lookCss, modeRecipe, withRecipe } from '../../src/theme/look.mjs';
 import { api } from './api.js';
 import { buildDrawer } from './drawer.js';
