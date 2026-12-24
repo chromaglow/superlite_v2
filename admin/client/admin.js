@@ -120,7 +120,7 @@ async function mount() {
   const store = panelStore();
   const published = panelValues(state.look);
   steps = window.KitchenSteps.mount(holder, {
-    colours: { store: window.FrostingStore.createStore(store, published.colours), target: html },
+    colours: { store: window.FrostingStore.createStore(store, published.colours), target: html, siteColours: false },   // no "web address" box: the page may only talk to itself (connect-src in src/site.js)
     type: { store: window.FontdantPanel.createStore(store, published.type), client: 'ezrashively.com', baseUrl: FONTS, metricsUrl: `${PANEL}metrics.js` },
     sprinkles: window.KitchenSprinkles.store(store),
     name: state.look.name, client: 'ezrashively.com',

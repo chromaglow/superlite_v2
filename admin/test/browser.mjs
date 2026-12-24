@@ -405,6 +405,24 @@ try {
     console.log('ok  a draft for pages out of sight is named, and Publish asks before sending it');
   }
 
+  // Build a look from a picture. The "web address" box stays away: the page may not ask another address for anything.
+  {
+    const { page } = again;
+    await clearDraft();
+    await page.goto(origin + '/');
+    await ready(page);
+    await page.locator('[data-drop]').waitFor();
+    assert.ok(await page.locator('[data-site]').isHidden());
+    const buffer = Buffer.from('<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200"><rect width="200" height="200" fill="#fff"/><rect x="40" y="40" width="120" height="120" fill="#C82E23"/></svg>');
+    await page.locator('[data-file]').setInputFiles({ name: 'mark.svg', mimeType: 'image/svg+xml', buffer });
+    await said(page, 'Draft kept');
+    await page.locator('[data-varpick]').first().waitFor();
+    assert.match(await page.locator('[data-found]').innerHTML(), /#C82E23/i);
+    await page.screenshot({ path: join(shots, 'picture.png') });
+    await clearDraft();
+    console.log('ok  a look is built from a picture');
+  }
+
   problems.splice(0, problems.length, ...problems.filter((p) => !/status of (409|502)|ERR_FAILED/.test(p)));
   assert.deepEqual(problems, []);
   assert.ok(!admin.outgoing.some(({ url }) => new URL(url).host.endsWith('ezrashively.com')), 'the live site was fetched');
