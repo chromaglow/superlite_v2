@@ -102,6 +102,13 @@ test("the look's name never reaches the CSS, and the CSS loads only this site's 
   }
 });
 
+test("each mode says whether its ground is light, for things with a version per ground such as a logo", () => {
+  const dark = (look) => block(lookCss(look), ':root,\n[data-theme="dark"]');
+  assert.match(dark(today()), /--site-if-light: initial;/);
+  assert.match(block(lookCss(today()), '[data-theme="light"]'), /--site-if-light: ;/);
+  assert.match(dark(loud()), /--site-if-light: ;/);
+});
+
 test("both modes are complete, and a strip can take the other mode", () => {
   const css = lookCss(today());
   const dark = block(css, ':root,\n[data-theme="dark"]');

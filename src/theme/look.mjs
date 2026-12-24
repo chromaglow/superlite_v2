@@ -233,6 +233,8 @@ export function lookCss(input) {
     const values = Object.fromEntries(ROLES.map((role) => [`--fr-${role}`, shown[role]]));
     for (const [name, value] of Object.entries(DERIVED)) values[`--fr-${name}`] = value;
     Object.assign(values, FrostingColor.channelVars(shown, "fr"));
+    // A switch for things with a version per ground, such as a logo: "var(--site-if-light) x" is x on a light ground, nothing on a dark one.
+    values["--site-if-light"] = FrostingColor.isDark(shown.bg) ? "initial" : "";
     for (const role of filled) values[`--fr-${role}-fill`] = "none";
     Object.assign(values, FrostingFills.declarations(recipes[mode].frosting.fills ?? {}, "fr"));
     return rule(SELECTOR[mode], values);

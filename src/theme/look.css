@@ -189,6 +189,7 @@
   --fr-accent-h: 210.8;
   --fr-accent-s: 100%;
   --fr-accent-l: 77.8%;
+  --site-if-light: initial;
 }
 
 [data-theme="light"] {
@@ -245,6 +246,7 @@
   --fr-accent-h: 210.8;
   --fr-accent-s: 100%;
   --fr-accent-l: 43.9%;
+  --site-if-light: ;
 }
 
 @media (prefers-contrast: more) {
