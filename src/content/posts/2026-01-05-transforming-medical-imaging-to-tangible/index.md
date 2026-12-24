@@ -7,7 +7,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./my_remarkable_companion_e.webp"
-    alt: "PXL_20230121_175046166"
+    alt: "My remarkable companion Edie"
 tags: ["medical-3d-printing", "point-of-treatment", "dicom-medical-imaging", "3d-slicer", "anatomical-models", "customized-surgical-guides-and-splints", "specialized-surgical-instruments", "dicom", "customized-surgical-guides", "dicom-format", "medical-care-delivery", "project"]
 ---
 
@@ -29,19 +29,19 @@ It opened up an idea for a business I’d love to start with the right partner, 
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/my_remarkable_companion_e.webp" alt="PXL_20230121_175046166" />
+    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/my_remarkable_companion_e.webp" alt="My remarkable companion Edie" />
     <figcaption>My remarkable companion Edie</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/a_1_1_model_of_her_skull.webp" alt="photo_2026-01-05_19-06-22" />
+    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/a_1_1_model_of_her_skull.webp" alt="A 1:1 model of her skull" />
     <figcaption>A 1:1 model of her skull</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/creating_volumes__segment.webp" alt="edie skull" />
+    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/creating_volumes__segment.webp" alt="Creating volumes, segmenting, and exporting from DICOM data" />
     <figcaption>Creating volumes, segmenting, and exporting from DICOM data</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/fresh_off_the_print_bed.webp" alt="photo_2026-01-05_19-06-19" />
+    <img src="/posts/2026-01-05-transforming-medical-imaging-to-tangible/fresh_off_the_print_bed.webp" alt="Fresh off the print bed" />
     <figcaption>Fresh off the print bed</figcaption>
   </figure>
 </div>

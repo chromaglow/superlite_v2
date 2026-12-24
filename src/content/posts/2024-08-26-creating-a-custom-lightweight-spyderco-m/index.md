@@ -7,7 +7,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./the_beast.webp"
-    alt: "PXL_20240825_135254780"
+    alt: "The beast"
 tags: ["spyderco", "manix-2", "custom-scales", "edc-tool", "weight-reduction", "spyderco-manix-2", "edc-customization", "3d-printing", "layered-design", "lightening", "everyday-carry", "customization", "layered-approach", "project"]
 ---
 
@@ -25,51 +25,51 @@ I now have many many versions, a pattern and color for every day of the week and
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/the_beast.webp" alt="PXL_20240825_135254780" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/the_beast.webp" alt="The beast" />
     <figcaption>The beast</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/a_scale.webp" alt="PXL_20240827_191147459" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/a_scale.webp" alt="A scale" />
     <figcaption>A scale</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/quick_solid_model.webp" alt="PXL_20240825_183920275" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/quick_solid_model.webp" alt="Quick solid model" />
     <figcaption>Quick solid model</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/on_the_slicer.webp" alt="PXL_20240825_183954928" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/on_the_slicer.webp" alt="On the slicer" />
     <figcaption>On the slicer</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/infill_will_make_this_fun.webp" alt="PXL_20240826_203754577" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/infill_will_make_this_fun.webp" alt="Infill will make this fun" />
     <figcaption>Infill will make this fun</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/the_tactical_look.webp" alt="PXL_20240825_184306230" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/the_tactical_look.webp" alt="The tactical look" />
     <figcaption>The tactical look</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/light_or_dark_side_.webp" alt="PXL_20240826_194953345" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/light_or_dark_side_.webp" alt="Light or dark side?" />
     <figcaption>Light or dark side?</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/taste_the_rainbow.webp" alt="PXL_20240827_185704820" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/taste_the_rainbow.webp" alt="Taste the rainbow" />
     <figcaption>Taste the rainbow</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/a_color_for_every_occasio.webp" alt="PXL_20240904_000226540" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/a_color_for_every_occasio.webp" alt="A color for every occasion" />
     <figcaption>A color for every occasion</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/large_hex_clip_side.webp" alt="PXL_20240904_000306912" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/large_hex_clip_side.webp" alt="Large hex clip side" />
     <figcaption>Large hex clip side</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/axis_lock_side.webp" alt="PXL_20240904_000333848" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/axis_lock_side.webp" alt="Ball bearing lock side" />
     <figcaption>Ball bearing lock side</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/15_grams_lighter__.webp" alt="PXL_20250612_175422611" />
+    <img src="/posts/2024-08-26-creating-a-custom-lightweight-spyderco-m/15_grams_lighter__.webp" alt="15 grams lighter!!" />
     <figcaption>15 grams lighter!!</figcaption>
   </figure>
 </div>

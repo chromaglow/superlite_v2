@@ -6,7 +6,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./valentine_gallery.webp"
-    alt: "valentine_gallery"
+    alt: "My 3D printed Valentines"
 tags: ["nfc", "valentine", "interactive-card", "web-audio", "static-hosting", "context-aware", "real-time-content", "3-d-printed", "valentine's-card", "personalization", "glitch"]
 ---
 
@@ -40,7 +40,7 @@ The code and CAD files are on [GitHub](https://github.com/ezrashivelystjarna/Val
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2026-02-06-outsmarting-the-impatient-a-personalized/valentine_gallery.webp" alt="valentine_gallery" />
+    <img src="/posts/2026-02-06-outsmarting-the-impatient-a-personalized/valentine_gallery.webp" alt="My 3D printed Valentines" />
     <figcaption>The printed valentines</figcaption>
   </figure>
 </div>

@@ -65,7 +65,7 @@ I was  looking for a more effective way to use my inline exhaust fans. For the f
     <figcaption>Initial fitting the motor and weather stripping</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_9.webp" alt="I designed and built a desktop / workspace ventilation system" />
+    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_9.webp" alt="Exhaust fan going in" />
     <figcaption></figcaption>
   </figure>
   <figure>
@@ -93,7 +93,7 @@ I was  looking for a more effective way to use my inline exhaust fans. For the f
     <figcaption>Front grill and structure reinforced</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_17.webp" alt="I designed and built a desktop / workspace ventilation system" />
+    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_17.webp" alt="Connecting the duct" />
     <figcaption>Connecting the duct</figcaption>
   </figure>
   <figure>

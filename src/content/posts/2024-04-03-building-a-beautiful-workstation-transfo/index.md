@@ -46,63 +46,63 @@ Coasters are compulsory.
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/time_to_bring_my_a_game_f.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/time_to_bring_my_a_game_f.webp" alt="Time to bring my A game for cord management next" />
     <figcaption>Time to bring my A game for cord management next</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/struck_by_inspiration.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/struck_by_inspiration.webp" alt="Struck by inspiration" />
     <figcaption>Struck by inspiration</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/the_finalists_.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/the_finalists_.webp" alt="The finalists" />
     <figcaption>The finalists</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/english_elm_was_the_winne.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/english_elm_was_the_winne.webp" alt="English elm was the winner" />
     <figcaption>English elm was the winner</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/run_through_the_helical_p.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/run_through_the_helical_p.webp" alt="Run through the helical planer, and sanded to 300 grit" />
     <figcaption>Run through the helical planer, and sanded to 300 grit</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/beauty_marks.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/beauty_marks.webp" alt="Beauty marks" />
     <figcaption>Beauty marks</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/lightly_sanded_and_tacked.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/lightly_sanded_and_tacked.webp" alt="lightly sanded and tacked between coats of shellac" />
     <figcaption>lightly sanded and tacked between coats of shellac</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/increasing_depth_with_eac.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/increasing_depth_with_eac.webp" alt="Increasing depth with each coat" />
     <figcaption>Increasing depth with each coat</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/how_do_you_even_choose_a_.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/how_do_you_even_choose_a_.webp" alt="How do you even choose a side for the top" />
     <figcaption>How do you even choose a side for the top</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/shellac_on_both_sides_to_.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/shellac_on_both_sides_to_.webp" alt="Shellac on both sides to prevent warping" />
     <figcaption>Shellac on both sides to prevent warping</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/a_joy_to_touch.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/a_joy_to_touch.webp" alt="A joy to touch" />
     <figcaption>A joy to touch</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/warm_vibes.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/warm_vibes.webp" alt="Warm vibes" />
     <figcaption>Warm vibes</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/the_whole_room_is_brighte.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/the_whole_room_is_brighte.webp" alt="The whole room is brighter now" />
     <figcaption>The whole room is brighter now</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/coasters_are_a_must.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/coasters_are_a_must.webp" alt="Coasters are a must" />
     <figcaption>Coasters are a must</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/cute_pup_tax.webp" alt="I rebuilt my standing desk by woodworking a live edge slab of English Elm into desk top." />
+    <img src="/posts/2024-04-03-building-a-beautiful-workstation-transfo/cute_pup_tax.webp" alt="Cute pup tax" />
     <figcaption>Cute pup tax</figcaption>
   </figure>
 </div>

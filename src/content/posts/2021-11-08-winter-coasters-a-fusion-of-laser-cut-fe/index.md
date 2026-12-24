@@ -6,7 +6,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./the_one_and_only_ever_pro.webp"
-    alt: "PXL_20241023_134256007"
+    alt: "The one and only ever produced"
 tags: ["laser-cut-felt", "snowflake-coasters", "winter-themed", "felt-crafting", "laser-cutter-troubleshooting", "gift-giving", "material-considerations", "project-planning", "project"]
 ---
 
@@ -32,15 +32,15 @@ At some point I’ll find someone online who can die cut the felt, or who’ll d
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/the_one_and_only_ever_pro.webp" alt="PXL_20241023_134256007" />
+    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/the_one_and_only_ever_pro.webp" alt="The one and only ever produced" />
     <figcaption>The one and only ever produced</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/initial_thought.webp" alt="IMG_0940" />
+    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/initial_thought.webp" alt="Initial thought" />
     <figcaption>Initial thought</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/permutations.webp" alt="IMG_0942" />
+    <img src="/posts/2021-11-08-winter-coasters-a-fusion-of-laser-cut-fe/permutations.webp" alt="Permutations" />
     <figcaption>Permutations</figcaption>
   </figure>
 </div>

@@ -43,39 +43,39 @@ The grey in the photos was the test print. It came out so well that I reprinted 
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/in_action.gif" alt="optimized_IMG_1154" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/in_action.gif" alt="In action" />
     <figcaption>In action</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/the_water_bottle_in_quest.webp" alt="IMG_1147" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/the_water_bottle_in_quest.webp" alt="The water bottle in question" />
     <figcaption>The water bottle in question</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/the_final_solidworks_mode.webp" alt="bottle sleeve " />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/the_final_solidworks_mode.webp" alt="The final solidworks model" />
     <figcaption>The final solidworks model</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/single_piece_print_with_n.webp" alt="IMG_1146" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/single_piece_print_with_n.webp" alt="Single piece print with no supports" />
     <figcaption>Single piece print with no supports</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/fits_like_a_glove.webp" alt="IMG_1148" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/fits_like_a_glove.webp" alt="Fits like a glove" />
     <figcaption>Fits like a glove</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/please_standby_.webp" alt="IMG_1151" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/please_standby_.webp" alt="Please Standby" />
     <figcaption>Please Standby</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/feels_great_in_hand.webp" alt="IMG_1152" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/feels_great_in_hand.webp" alt="Feels great in hand" />
     <figcaption>Feels great in hand</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/bumper_protection.webp" alt="IMG_1149" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/bumper_protection.webp" alt="Bumper protection" />
     <figcaption>Bumper protection</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/cad_drawing_for_reference.webp" alt="Screenshot 2026-04-04 054952" />
+    <img src="/posts/2026-04-04-one-day-project-weyland-yutani-water-bot/cad_drawing_for_reference.webp" alt="CAD drawing for reference" />
     <figcaption>CAD drawing for reference</figcaption>
   </figure>
 </div>
