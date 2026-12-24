@@ -7,7 +7,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./v13_s_form_is_a_simple_so.webp"
-    alt: "incense experiament v7_2"
+    alt: "V13, just a soft square"
 tags: ["modernizing-art-incense-burning", "contemporary-incense-burner", "incense-burning-experience", "incense-combustion", "wall-mounted-incense-burner", "minimalist-design", "optimizing-incense-burning", "material-upgrade", "modernizing", "incense-burning", "contemporary-design", "functional-design", "iterative-design", "project"]
 ---
 
@@ -29,39 +29,39 @@ It’s a printed prototype, good enough to use and test before I commit to a fin
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_s_form_is_a_simple_so.webp" alt="incense experiament v7_2" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_s_form_is_a_simple_so.webp" alt="V13, just a soft square" />
     <figcaption>V13's form is a simple soft square</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/cad_front_3_4_.webp" alt="front_strip" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/cad_front_3_4_.webp" alt="CAD front 3/4" />
     <figcaption>CAD front 3/4 </figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/cad_rear_3_4.webp" alt="back_stripped" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/cad_rear_3_4.webp" alt="CAD rear 3/4" />
     <figcaption>CAD rear 3/4</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/side_view.webp" alt="side" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/side_view.webp" alt="Side view" />
     <figcaption>Side view</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/parting_line_for_both_hal.webp" alt="cracked_open" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/parting_line_for_both_hal.webp" alt="Parting line for both halves" />
     <figcaption>Parting line for both halves</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/internal_storage.webp" alt="open" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/internal_storage.webp" alt="Internal storage" />
     <figcaption>Internal storage</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_front_tray_out.webp" alt="tray out" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_front_tray_out.webp" alt="V13 front tray out" />
     <figcaption>V13 front tray out</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_front_assembled_.webp" alt="front" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_front_assembled_.webp" alt="V13 front assembled" />
     <figcaption>V13 front assembled </figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_walnut_concept.webp" alt="incense experiament v7_3" />
+    <img src="/posts/2024-11-10-reimagining-the-art-of-incense-burning/v13_walnut_concept.webp" alt="V13 walnut concept" />
     <figcaption>V13 walnut concept</figcaption>
   </figure>
 </div>

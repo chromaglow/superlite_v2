@@ -57,7 +57,7 @@ It hasn’t let me down yet.
   </figure>
   <figure>
     <img src="/posts/2024-07-19-building-my-studio-workstation/gallery_image_4.webp" alt="New build this week." />
-    <figcaption>Gallery Image 4</figcaption>
+    <figcaption>Down to the frame</figcaption>
   </figure>
   <figure>
     <img src="/posts/2024-07-19-building-my-studio-workstation/building_aio.webp" alt="Building AIO" />

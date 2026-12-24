@@ -1,6 +1,6 @@
 ---
 title: "Flare, a Stylus Drawn From Sailboats"
-description: "Fountain pens have their premium makers and the stylus has none. Flare is my concept for one, drawn from the lines of sailboats."
+description: "Every kind of pen has its premium makers. The stylus, not so much. Flare is my concept for one, drawn from the lines of sailboats."
 pubDate: '2022-07-04T21:22:00.000Z'
 datePosted: '2026-03-04'
 author: Ezra
@@ -56,23 +56,23 @@ It’s still a concept, but it has its tagline. Tack Through Your Day.
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/beauty___function_in_hand.webp" alt="imgur.com" />
+    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/beauty___function_in_hand.webp" alt="Beauty &amp; Function In Hand" />
     <figcaption>Beauty & Function In Hand</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/concept_sketch.webp" alt="imgur.com" />
+    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/concept_sketch.webp" alt="Concept Sketch" />
     <figcaption>Concept Sketch</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/translation_to_form.webp" alt="imgur.com" />
+    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/translation_to_form.webp" alt="Translation To Form" />
     <figcaption>Translation To Form</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/weighted_to_rest_dramatic.webp" alt="imgur.com" />
+    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/weighted_to_rest_dramatic.webp" alt="Weighted To Rest Dramatically On Your Desk" />
     <figcaption>Weighted To Rest Dramatically On Your Desk</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/tack_through_your_day.webp" alt="imgur.com" />
+    <img src="/posts/2022-07-04-bring-flair-into-your-day-with-a-premium/tack_through_your_day.webp" alt="Tack Through Your Day" />
     <figcaption>Tack Through Your Day</figcaption>
   </figure>
 </div>

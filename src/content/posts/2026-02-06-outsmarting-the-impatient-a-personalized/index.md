@@ -6,8 +6,8 @@ author: "Ezra"
 type: "project"
 image:
     url: "./valentine_gallery.webp"
-    alt: "valentine_gallery"
-tags: ["text", "content", "nfc", "valentine", "interactive-card", "web-audio", "static-hosting", "context-aware", "real-time-content", "3-d-printed", "valentine's-card", "personalization", "glitch"]
+    alt: "My 3D printed Valentines"
+tags: ["nfc", "valentine", "interactive-card", "web-audio", "static-hosting", "context-aware", "real-time-content", "3-d-printed", "valentine's-card", "personalization", "glitch"]
 ---
 
 Despite the fact that I don’t believe in Valentine’s Day, I’ve made elaborate Valentines for years and sent them out.
@@ -22,7 +22,7 @@ NFC had been on the list of things I’m excited to learn for a long time, so yo
 
 &nbsp;
 
-Then it escalated. A tap opened a cinematic entrance. Then there was music, a jukebox of songs to pick from, and quotes about love. Each card got its own greeting. Tap it before February 14th and it pushes back: “Patience is a virtue. Try again on Valentine’s Day.” Keep trying and it gets to “So help me, if you don’t stop this, I’ll turn this Valentine around and send it home.” On the actual day, the screen glitches out like you bricked your phone, then the music drops into the real experience.
+Then it escalated. A tap opened a cinematic entrance. Then there was music, a jukebox of songs to pick from, and quotes about love. Each card got its own greeting. Tap it before February 14th and it pushes back: “Patience is a virtue. Try again on Valentine’s Day.” Keep trying and it gets to “So help me, if you don’t stop this, I’ll turn this Valentine around and send it home.” On the actual day, the screen glitches out like you bricked your phone, then the music drops and the real one opens.
 
 &nbsp;
 
@@ -30,17 +30,17 @@ The personalized messages live in a database I control, so once the cards were i
 
 &nbsp;
 
-The card itself is translucent PLA with opaque shapes floating in red, and Braille on the back that says “Love is blind.” The whole project was about setting an expectation and then breaking it. It also turned into a study in using NFC and IoT for a marketing campaign.
+The card itself is translucent PLA with opaque shapes floating in red, and Braille on the back that says “Love is blind.” It also turned into a study in using NFC and IoT for a marketing campaign.
 
 &nbsp;
 
-The code and CAD files are on [GitHub](https://github.com/chromaglow/Valentines-day-fun).
+The code and CAD files are on [GitHub](https://github.com/ezrashivelystjarna/Valentines-day-fun).
 
 ## Reference Images
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2026-02-06-outsmarting-the-impatient-a-personalized/valentine_gallery.webp" alt="valentine_gallery" />
-    <figcaption>valentine_gallery</figcaption>
+    <img src="/posts/2026-02-06-outsmarting-the-impatient-a-personalized/valentine_gallery.webp" alt="My 3D printed Valentines" />
+    <figcaption>The printed valentines</figcaption>
   </figure>
 </div>

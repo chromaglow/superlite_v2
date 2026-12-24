@@ -32,7 +32,7 @@ I made decent progress in correcting the room and learned about sound reflection
     <figcaption>The completed project</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/i_have_wanted_to_add_plan.webp" alt="I have wanted to add plants to my room for a long time. I have limited space with the best canidate being on the wall behind my stereo. 
+    <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/i_have_wanted_to_add_plan.webp" alt="I have wanted to add plants to my room for a long time. I have limited space with the best candidate being on the wall behind my stereo. 
 
 Because of proximity to the stereo and room conditions the plants need to be low maintenance (no watering on site) the design needs to be flexible to accommodate many types of plants, customizable to provide fun interaction and functional for the sound in the space.
 
@@ -136,7 +136,7 @@ Plants, flexibility and attractive sound performance enhancer." />
     <figcaption>All complete</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/the_day_came_when_it_arri.webp" alt="The day came when it arrived and I never " felt" better" />
+    <img src="/posts/2020-05-04-my-hanging-plant-wall-transforms-sound-a/the_day_came_when_it_arri.webp" alt="The felt arriving" />
     <figcaption>The day came when it arrived and I never " felt" better</figcaption>
   </figure>
   <figure>

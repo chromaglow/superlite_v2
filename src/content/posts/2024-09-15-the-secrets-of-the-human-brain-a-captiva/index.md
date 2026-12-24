@@ -7,7 +7,7 @@ author: "Ezra"
 type: "project"
 image:
     url: "./i_guess_this_is_me__.webp"
-    alt: "PXL_20240916_013147255"
+    alt: "I Guess This Is Me??"
 tags: ["3d-printing", "brain", "diy", "medical-imaging", "neuroscience", "segmentation", "mri", "human-brain", "3d-slicer", "stl-file", "3d-printer", "human-body", "abstract-to-tangible", "diy-3d-printing", "3d-modeling", "brain-segmentation", "tangible-representation", "body-exploration", "project"]
 ---
 
@@ -33,43 +33,43 @@ I exported it as an STL file and printed it. It was a bit wild the first time ho
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/i_guess_this_is_me__.webp" alt="PXL_20240916_013147255" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/i_guess_this_is_me__.webp" alt="I Guess This Is Me??" />
     <figcaption>I Guess This Is Me??</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/a_conversation_piece.webp" alt="PXL_20240916_131403833" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/a_conversation_piece.webp" alt="A Conversation Piece" />
     <figcaption>A Conversation Piece</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/look_at_those_ridges_and_.webp" alt="PXL_20240916_131352106" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/look_at_those_ridges_and_.webp" alt="Look At Those Ridges And Lobes" />
     <figcaption>Look At Those Ridges And Lobes</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/digital_me.webp" alt="Screenshot 2026-03-04 104457" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/digital_me.webp" alt="Digital Me" />
     <figcaption>Digital Me</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/vascular_connections.webp" alt="Screenshot 2026-03-04 104111" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/vascular_connections.webp" alt="Vascular Connections" />
     <figcaption>Vascular Connections</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/the_inner_workings_of_me.webp" alt="Screenshot 2026-03-04 104204" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/the_inner_workings_of_me.webp" alt="The Inner Workings Of Me" />
     <figcaption>The Inner Workings Of Me</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/my_optic_nerves.webp" alt="Screenshot 2026-03-04 104315" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/my_optic_nerves.webp" alt="My Optic Nerves" />
     <figcaption>My Optic Nerves</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/on_the_printer_bed_with_s.webp" alt="PXL_20240914_181535574" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/on_the_printer_bed_with_s.webp" alt="On The Printer Bed With Supports" />
     <figcaption>On The Printer Bed With Supports</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/cooling_off.webp" alt="PXL_20250311_135730374" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/cooling_off.webp" alt="Cooling Off" />
     <figcaption>Cooling Off</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/wild.webp" alt="PXL_20250311_135737239" />
+    <img src="/posts/2024-09-15-the-secrets-of-the-human-brain-a-captiva/wild.webp" alt="Wild" />
     <figcaption>Wild</figcaption>
   </figure>
 </div>

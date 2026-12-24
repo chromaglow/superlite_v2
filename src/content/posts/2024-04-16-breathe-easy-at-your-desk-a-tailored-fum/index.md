@@ -33,7 +33,7 @@ I was  looking for a more effective way to use my inline exhaust fans. For the f
     <figcaption>Exhaust output connection</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/my_idea_mounts_over_the_b.webp" alt="My idea mounts over the back do the desk and allows for independent control over air intake from the desktop and below where the glowforge is." />
+    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/my_idea_mounts_over_the_b.webp" alt="My idea mounts over the back of the desk and allows for independent control over air intake from the desktop and below where the glowforge is." />
     <figcaption>My idea mounts over the back of the desk and allows for independent control over air intake from the desktop and below where the Glowforge is.</figcaption>
   </figure>
   <figure>
@@ -65,7 +65,7 @@ I was  looking for a more effective way to use my inline exhaust fans. For the f
     <figcaption>Initial fitting the motor and weather stripping</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_9.webp" alt="I designed and built a desktop / workspace ventilation system" />
+    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_9.webp" alt="Exhaust fan going in" />
     <figcaption></figcaption>
   </figure>
   <figure>
@@ -93,8 +93,8 @@ I was  looking for a more effective way to use my inline exhaust fans. For the f
     <figcaption>Front grill and structure reinforced</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_17.webp" alt="I designed and built a desktop / workspace ventilation system" />
-    <figcaption>Gallery</figcaption>
+    <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/gallery_image_17.webp" alt="Connecting the duct" />
+    <figcaption>Connecting the duct</figcaption>
   </figure>
   <figure>
     <img src="/posts/2024-04-16-breathe-easy-at-your-desk-a-tailored-fum/fully_assembled.webp" alt="Fully assembled" />

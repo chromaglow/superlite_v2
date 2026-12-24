@@ -218,14 +218,14 @@ export const pugsPageContent = {
   },
   dogs: [
     {
-      name: "Dog Name 1",
+      name: "Edith",
       breed: "Pug",
       description: "Placeholder, add description here.",
       color: "Placeholder",
       notes: "Placeholder, add any medical or behavioral notes here.",
     },
     {
-      name: "Dog Name 2",
+      name: "Eleanor",
       breed: "Pug",
       description: "Placeholder, add description here.",
       color: "Placeholder",

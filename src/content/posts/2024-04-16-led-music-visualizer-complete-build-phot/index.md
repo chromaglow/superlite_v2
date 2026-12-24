@@ -43,87 +43,87 @@ Next time I’ll buy a pre-built matrix. All those solder joints will be lost in
 
 <div class="gallery-grid">
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/in_action.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/in_action.webp" alt="In action..." />
     <figcaption>In action...</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/my_initial_sketch.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/my_initial_sketch.webp" alt="My Initial Sketch" />
     <figcaption>My Initial Sketch</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_first_of_what_would_b.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_first_of_what_would_b.webp" alt="The first of what would be many power diagrams" />
     <figcaption>The first of what would be many power diagrams</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_blank_chipboard_i_sta.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_blank_chipboard_i_sta.webp" alt="The blank chipboard I started with" />
     <figcaption>The blank chipboard I started with</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_first_few_rows_took_f.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_first_few_rows_took_f.webp" alt="The first few rows took forever" />
     <figcaption>The first few rows took forever</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/a_quick_test_tells_me_i_a.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/a_quick_test_tells_me_i_a.webp" alt="A quick test tells me I am on the right track" />
     <figcaption>A quick test tells me I am on the right track</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/slow_going.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/slow_going.webp" alt="Slow going" />
     <figcaption>Slow going</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/next_time_i_will_buy_a_pr.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/next_time_i_will_buy_a_pr.webp" alt="Next time I will buy a pre-built matrix" />
     <figcaption>Next time I will buy a pre-built matrix</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/victory__.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/victory__.webp" alt="Victory!!" />
     <figcaption>Victory!!</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_matrix_stands_off_the.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/the_matrix_stands_off_the.webp" alt="The matrix stands off the backboard" />
     <figcaption>The matrix stands off the backboard</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/shadow_box_channel_frame_.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/shadow_box_channel_frame_.webp" alt="Shadow box channel frame is 65mm tall" />
     <figcaption>Shadow box channel frame is 65mm tall</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/connecting_the_sound_inpu.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/connecting_the_sound_inpu.webp" alt="Connecting the sound input expansion board to the system" />
     <figcaption>Connecting the sound input expansion board to the system</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/i_love_shrink_tube.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/i_love_shrink_tube.webp" alt="I LOVE shrink tube" />
     <figcaption>I LOVE shrink tube</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/power_and_data_distributi.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/power_and_data_distributi.webp" alt="Power and data distribution on the back of the visualizer" />
     <figcaption>Power and data distribution on the back of the visualizer</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/back_view.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/back_view.webp" alt="Back view" />
     <figcaption>Back view</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/all_data_and_power_works_.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/all_data_and_power_works_.webp" alt="All data and power works!!" />
     <figcaption>All data and power works!!</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/we_have_lift_off_.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/we_have_lift_off_.webp" alt="We have lift off!" />
     <figcaption>We have lift off!</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/diffusor_installed_and_ma.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/diffusor_installed_and_ma.webp" alt="Diffuser installed and mango for scale, I didn't have a banana :)" />
     <figcaption>Diffuser installed and mango for scale, I didn't have a banana :)</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/installed_on_the_hi_fi_ra.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/installed_on_the_hi_fi_ra.webp" alt="Installed on the hi-fi rack" />
     <figcaption>Installed on the hi-fi rack</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/so_many_options_for_prett.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/so_many_options_for_prett.webp" alt="So many options for pretty colors" />
     <figcaption>So many options for pretty colors</figcaption>
   </figure>
   <figure>
-    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/if_you_made_it_this_far_y.webp" alt="LED music visualizer complete build photos" />
+    <img src="/posts/2024-04-16-led-music-visualizer-complete-build-phot/if_you_made_it_this_far_y.webp" alt="If you made it this far your reward is my cute puppers!" />
     <figcaption>If you made it this far your reward is my cute puppers!</figcaption>
   </figure>
 </div>
