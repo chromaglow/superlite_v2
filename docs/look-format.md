@@ -78,6 +78,7 @@ While someone drags a colour, the panel sets `--fr-*` on `<html>`. The page's ow
 
 - Dark colours are on `:root` and `[data-theme="dark"]`, light ones on `[data-theme="light"]`. The mode is set in the page. The visitor's system setting is never read.
 - **A strip in the other mode:** put `data-theme="dark"` on it, and paint its own `background` and `color`, because an inherited `color` is already worked out.
+- **Things with a version per ground, such as a logo:** each mode sets `--site-if-light`. `var(--site-if-light) x` is `x` on a light background and nothing on a dark one. The Army of Me logo in `about.astro` is the example. It comes with `lookCss`, so a preview must repaint that after a background change; `--fr-*` alone does not move it.
 - `color-scheme` is not set, because the site has none today and it would change scrollbars and focus rings.
 - Visitors who ask their system for more contrast get Fournée's slightly stronger quiet gray.
 

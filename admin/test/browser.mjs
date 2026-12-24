@@ -1,13 +1,13 @@
 // Opens the admin in a real browser over a packed build of the site, and uses it on Home, a post and Work With Me.
 //   node test/browser.mjs [folder of a built site]     pictures go to .build/
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { join, resolve } from 'node:path';
 import { chromium } from 'playwright-core';
 import { lookCss, serializeLook } from '../../src/theme/look.mjs';
 import { gather } from '../scripts/assets.mjs';
-import { CSS, LOOK, adminDir, fakeLogins, startAdmin, startLook } from './fakes.mjs';
+import { CSS, LOOK, adminDir, fakeLogins, loudLook, startAdmin, startLook } from './fakes.mjs';
 
 const dist = resolve(process.argv[2] ?? join(adminDir, '../dist'));
 if (!existsSync(join(dist, 'index.html'))) throw new Error(`No built site in ${dist}. Run "npm run build" in the site folder first.`);
@@ -264,6 +264,50 @@ try {
     assert.equal(await role(again.page, 'text'), savedText().toUpperCase());
   }
   console.log('ok  saved, but the answer is lost: says it is not known, and a reload shows the truth');
+
+  // Every page of the build: with a draft that changes every colour, no text and no ground keeps its published colour.
+  const every = readdirSync(dist, { recursive: true }).map((f) => f.replaceAll('\\', '/')).filter((f) => /(^|\/)index\.html$/.test(f))
+    .filter((f) => !/http-equiv="refresh"/.test(readFileSync(join(dist, f), 'utf8')))   // only sends you to another site
+    .map((f) => `/${f.slice(0, -10)}`);
+  await again.page.evaluate(() => fetch('/_admin/api/draft/clear', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' }));
+  const { base } = await again.page.evaluate(async () => (await fetch('/_admin/api/state')).json());
+  const colours = (page) => page.evaluate(() => [...document.querySelectorAll('body, body *')].filter((el) => !el.closest('.la-root, svg, noscript, script, style')).map((el) => {
+    const style = getComputedStyle(el);
+    const text = [...el.childNodes].some((n) => n.nodeType === 3 && n.nodeValue.trim()) && el.getClientRects().length;
+    return { what: `${el.tagName.toLowerCase()}.${el.getAttribute('class') ?? ''} ${el.textContent.trim().slice(0, 30)}`, text: text ? style.color : null, ground: style.backgroundColor === 'rgba(0, 0, 0, 0)' ? null : style.backgroundColor };
+  }));
+  const kept = [];
+  await again.page.evaluate(() => sessionStorage.removeItem('look-admin.open'));
+  for (const path of every) {
+    const { page } = again;
+    await page.goto(origin + path);
+    await page.waitForFunction(() => document.querySelector('[data-where]')?.textContent);
+    const plain = await colours(page);
+    await page.evaluate((body) => fetch('/_admin/api/draft', { method: 'POST', headers: { 'content-type': 'application/json' }, body }), JSON.stringify({ look: loudLook, base }));
+    await page.reload();
+    await page.click('.la-open');
+    await said(page, 'draft is back');
+    const painted = await colours(page);
+    assert.equal(painted.length, plain.length, path);
+    painted.forEach((now, i) => { for (const k of ['text', 'ground']) if (now[k] && now[k] === plain[i][k]) kept.push(`${path} ${k} ${now[k]} ${now.what}`); });
+    await page.evaluate(() => { sessionStorage.removeItem('look-admin.open'); return fetch('/_admin/api/draft/clear', { method: 'POST', headers: { 'content-type': 'application/json' }, body: '{}' }); });
+  }
+  // The white tiles behind company logos are part of the logos.
+  assert.deepEqual(kept.filter((line) => !/ ground rgb\(255, 255, 255\) img\./.test(line)), []);
+  console.log(`ok  recolouring reaches every text and ground on all ${every.length} pages`);
+
+  // A logo with a version per ground follows a background change while the panel is open.
+  await again.page.goto(`${origin}/about/`);
+  await again.page.click('.la-open');
+  await ready(again.page);
+  const logo = () => again.page.evaluate(() => getComputedStyle(document.querySelector('img[src*="army-of-me"]')).backgroundImage.slice(0, 4));
+  assert.equal(await logo(), 'none');
+  for (const [colour, shows] of [['#FAFAF0', 'url('], ['#101010', 'none']]) {
+    await again.page.locator('[data-hex="bg"]').fill(colour);
+    await again.page.locator('[data-hex="bg"]').press('Enter');
+    await again.page.waitForFunction((want) => getComputedStyle(document.querySelector('img[src*="army-of-me"]')).backgroundImage.startsWith(want), shows);
+  }
+  console.log('ok  the logo on About switches with the background, without a reload');
 
   problems.splice(0, problems.length, ...problems.filter((p) => !/status of (409|502)|ERR_FAILED/.test(p)));
   assert.deepEqual(problems, []);

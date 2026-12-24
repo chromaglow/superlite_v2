@@ -200,6 +200,7 @@ async function saveDraft() {
     state.draft = { look, base };
     draft = look;
     await api('draft', { look, base });
+    if (steps && draft === look) paint(look);   // the panel moves only its own variables; the rest of the look's CSS follows here
     if (!publishing) drawer.say('Draft kept. Visitors do not see it until you publish.');
   } catch (error) {
     settled = '';
