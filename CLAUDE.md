@@ -154,3 +154,20 @@ The reasoning behind it (voice, facts, numbers, what was cut and why) is in `Web
 - The flicker mechanism (`setAttribute` not `style.opacity`)
 - The approved copy — any wording changes need explicit approval
 - The service order: AI adoption → Operations → Design research
+
+## Updating Fournee
+
+This app carries a copy of Fournee (colour, type and the settings panel) in `src/theme/fournee/`, `src/theme/panel/`. Never edit those files: change Fournee, then update.
+
+- **Update:** `npm run theme:update` (named in `package.json` under `fournee`).
+- **Test after updating:** `npm run look:check && npm run look:test`.
+- **Easiest:** from the Fournee checkout run `node scripts/upgrade-apps.mjs` and pick this app. It updates on a new branch in a temp worktree, runs the tests and commits; it never pushes.
+
+Keep these true, or the next upgrade breaks (they all broke once on 2026-12-24):
+
+1. The update script reads Fournee from `FOURNEE_DIR` first, and only falls back to the `fournee` folder beside this repo.
+2. Updating leaves `FOURNEE_VERSION` (or `FOURNEE-VERSION.txt`) and `panel-files.json` in place. A build step that empties the panel folder must copy the panel in again.
+3. The test command passes in a fresh checkout after installing dependencies; it builds anything else it needs itself.
+4. If you change the build or test scripts, update the commands above and in `package.json`.
+
+Full rules: `docs/app-reference.md` in the Fournee repo.
