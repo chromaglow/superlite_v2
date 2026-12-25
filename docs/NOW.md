@@ -4,7 +4,6 @@ Last updated 2026-12-25. Read this first, then `CLAUDE.md`. Why things are the w
 
 ## Not done
 
-- **Fournée 1.9.1 is on local `main`, not live yet.** Auto mode blocks Claude from pushing `main` because it goes live. Unblock: run `_for-ezra/01-go-live.cmd`. It checks the look and the build, pushes, and waits for the deploy. Checked 2026-12-25: look 0 failing, 145/145 values match the live site, 34 pages built.
 - **Branch `docs/handoff-2026-12-21` not merged on purpose:** `docs/NOW.md` replaces it, and its `npm ci` advice conflicts with main. Delete it when convenient.
 - **CI still runs `npm install`, not `npm ci`** (`.github/workflows/deploy.yml`), because `npm ci` fails on the current lock file.
 
@@ -14,7 +13,8 @@ Last updated 2026-12-25. Read this first, then `CLAUDE.md`. Why things are the w
 - The admin page is online behind its login. Its panel, a publish and an undo were tried on the real address, on the practice branch.
 - The admin publishes to `main`, the live site. The owner has published a look there and gone back to the starting one; the live site was checked after both.
 - The admin online now is the one from `42bc53d` (Fournée 1.9.0), checked on the real address. It names a draft's changes to pages out of sight, and asks before publishing them.
-- Fournée 1.9.0 is on `main`. Public pages are the same as before it. The admin panel has "build a look from a picture". The "web address" box is switched off there, because the admin page may only talk to itself.
+- Fournée 1.9.1 is live since 2026-12-25 (`0d30057`). To put later changes on `main` live, run `_for-ezra/01-go-live.cmd`.
+- Fournée 1.9.0 came first. Public pages are the same as before it. The admin panel has "build a look from a picture". The "web address" box is switched off there, because the admin page may only talk to itself.
 - The site before the rebuild is `e5a2b8b`.
 
 ## Next, in order
