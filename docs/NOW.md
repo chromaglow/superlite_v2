@@ -1,6 +1,12 @@
 # Now
 
-Last updated 2026-12-24. Read this first, then `CLAUDE.md`. Why things are the way they are: `docs/look-decisions.md`.
+Last updated 2026-12-25. Read this first, then `CLAUDE.md`. Why things are the way they are: `docs/look-decisions.md`.
+
+## Not done
+
+- **Fournée 1.9.1 is on local `main`, not live yet.** Auto mode blocks Claude from pushing `main` because it goes live. Unblock: run `_for-ezra/01-go-live.cmd`. It checks the look and the build, pushes, and waits for the deploy. Checked 2026-12-25: look 0 failing, 145/145 values match the live site, 34 pages built.
+- **Branch `docs/handoff-2026-12-21` not merged on purpose:** `docs/NOW.md` replaces it, and its `npm ci` advice conflicts with main. Delete it when convenient.
+- **CI still runs `npm install`, not `npm ci`** (`.github/workflows/deploy.yml`), because `npm ci` fails on the current lock file.
 
 ## Where things stand
 
